@@ -1,5 +1,8 @@
 # Bucketlist 2027 · Jahresplaner
 
+Public calendar: https://turanu77.github.io/bucketlist-2027/
+Repository: https://github.com/TuranU77/bucketlist-2027
+
 Mobile-first year calendar based on two Dot Pages, with twelve month grids, an enlarged month view, marked multi-day ranges, optional alternatives and full details on click. Wishes without a precise day stay separate. No accounts, trackers, external fonts or runtime dependencies. Public content is a versioned snapshot, not a live connection to personal Pages.
 
 ## Preview and checks
