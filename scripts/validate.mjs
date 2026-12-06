@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+const data=JSON.parse(await readFile('data/source-pages.json','utf8'));
+assert(Number.isFinite(Date.parse(data.syncedAt)),'syncedAt must be an ISO timestamp');
+assert(Array.isArray(data.pages)&&data.pages.length>=2,'Both source Pages must be present');
+assert(Array.isArray(data.experiences)&&data.experiences.length>0,'Experience cards missing');
+assert(new Set(data.experiences.map(item=>item.id)).size===data.experiences.length,'Duplicate experience IDs');
+for(const item of data.experiences){
+  for(const field of ['match','id','title','category','date','status','art','description'])assert(typeof item[field]==='string'&&item[field].length,'Invalid card field: '+field);
+  assert(Number.isInteger(item.month)&&item.month>=0&&item.month<=12,'Invalid card month');
+}
+for(const page of data.pages){
+  assert(page.id&&page.title&&page.url&&Array.isArray(page.blocks),'Page metadata missing');
+  assert(page.url.startsWith('https://chatgpt.com/space/'),'Unexpected source URL');
+  assert(page.blocks.length>0,'Empty source Page');
+  for(const block of page.blocks)assert(typeof block.id==='string'&&typeof block.markdown==='string','Invalid block');
+}
+assert(data.pages[0].blocks.some(b=>b.markdown.startsWith('# ')),'Bucketlist needs sections');
+const html=await readFile('index.html','utf8');
+for(const filename of ['app.js','styles.css','assets/icon.svg']){assert(html.includes(filename));await readFile(filename);}
+console.log('Content structure and site assets validated.');

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#182e2c">
+  <meta name="description" content="Kunst, Berge und kleine Auszeiten. Die Bucketlist für 2027 mit Ideen, Zeitfenstern und Reiseplänen.">
+  <title>Raus ins Leben · Bucketlist 2027</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#entdecken">Zum Inhalt</a>
+  <header class="topbar"><a class="brand" href="#"><span class="brand-mark" aria-hidden="true">✳</span> RAUS INS LEBEN<span class="brand-year">/ 2027</span></a><a class="top-link" href="#jahresblick">Das Jahr im Blick</a></header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy"><p class="eyebrow">DIE BUCKETLIST 2027</p><h1 id="hero-title">Weniger irgendwann.<br>Mehr <em>mittendrin.</em></h1><p class="hero-description">Neue Perspektiven. Große Berge. Gute Geschichten.<br>Ein Jahr voller Dinge, an die man sich erinnert.</p><a class="button primary" href="#entdecken">Erlebnisse entdecken</a><p class="hero-note">The goal is to die with memories. Not with dreams.</p></div>
+      <div class="hero-art" aria-hidden="true"><div class="sun"></div><svg viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice"><defs><pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M0 0V10" stroke="#e9e9d8" stroke-width="1" opacity=".16"/></pattern></defs><path d="M-30 470 122 210 203 315 360 70 690 510Z" fill="#8ba89b"/><path d="m360 70-67 214 67-35 45 60 40-28Z" fill="#e5e9d8"/><path d="M-30 520 156 327 228 393 377 235 690 520Z" fill="#426f65"/><path d="m377 235-70 167 71-24 47 33 32-35Z" fill="#b2c4ac"/><path d="M-20 520 110 430 185 470 325 360 440 450 530 350 680 520Z" fill="#203f39"/><path d="M-20 520 110 430 185 470 325 360 440 450 530 350 680 520Z" fill="url(#lines)"/><path d="M337 518c-46-34-68-35-46-57s57-11 38-41" fill="none" stroke="#dfb482" stroke-width="3" stroke-dasharray="6 7"/></svg><span class="art-label">DOLOMITEN · SEPTEMBER 2027</span><span class="art-caption">Draußen wartet mehr.</span></div>
+    </section>
+    <section class="intro-strip" aria-label="Planungsübersicht"><div><strong id="experience-count">7</strong><span>Erlebnisse im Kopf</span></div><div><strong>1</strong><span>Jahr voller Vorfreude</span></div><p>Eine Idee ist ein Anfang.<br><b>Ein Plan macht sie greifbar.</b></p></section>
+    <section id="jahresblick" class="year-section"><div class="section-heading"><div><p class="eyebrow">VORFREUDE HAT EINEN PLATZ</p><h2>Das Jahr im Blick.</h2></div><p>Vorgemerkt heißt noch nicht gebucht.</p></div><nav id="months" class="month-strip" aria-label="Monatsübersicht"></nav></section>
+    <section id="entdecken" class="experiences"><div class="section-heading"><div><p class="eyebrow">RAUM FÜR ERINNERUNGEN</p><h2>Das steht auf der Liste.</h2></div><span class="edition">AUSGABE 2027</span></div><div class="tools"><div id="filters" class="filters" aria-label="Erlebnisse filtern"><button class="chip selected" data-filter="all" aria-pressed="true">Alle</button><button class="chip" data-filter="Kunst & Kultur" aria-pressed="false">Kunst & Kultur</button><button class="chip" data-filter="Draußen" aria-pressed="false">Draußen</button><button class="chip" data-filter="Wissen" aria-pressed="false">Wissen</button><button class="chip" data-filter="Sport" aria-pressed="false">Sport</button></div><label class="search"><span class="sr-only">Erlebnisse durchsuchen</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><input id="search" type="search" placeholder="Erlebnis suchen …" autocomplete="off"></label></div><p id="results" class="sr-only" role="status" aria-live="polite"></p><div id="cards" class="cards"><p class="loading">Die Vorfreude wird geladen …</p></div><noscript><p>Bitte JavaScript aktivieren, um die Erlebnisse und Tourenpläne anzuzeigen.</p></noscript></section>
+    <aside class="closing"><span aria-hidden="true">✳</span><div><p class="eyebrow">PLATZ FÜR MEHR</p><h2>Die besten Geschichten<br>beginnen mit „Lass uns …“</h2><p>Diese Liste darf wachsen. Und sich verändern.</p></div></aside>
+  </main>
+  <footer><a class="brand" href="#">RAUS INS LEBEN / 2027</a><p id="updated">Stand wird geladen</p><p>Planung aus Dot · Alle Angaben als Planungsstand</p></footer>
+  <dialog id="detail" aria-labelledby="detail-title"><div class="dialog-bar"><span>DEIN ERLEBNIS IM DETAIL</span><button id="close-detail" class="close" aria-label="Details schließen">✕</button></div><div id="detail-body"></div></dialog>
+</body>
+</html>
