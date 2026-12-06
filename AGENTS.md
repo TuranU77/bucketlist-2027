@@ -25,3 +25,5 @@ Calendar ranges use high-contrast diagonal stripes. Give each event an optional 
 ## Shared behavior
 
 Keep the German mobile-first layout, minimum 16px detail text, accessible native dialog, keyboard navigation, and reduced-motion behavior. No analytics, paid services or additional frameworks required. Calendar navigation and search stay local. Pages are sources, not a public editing interface. Do not claim automatic source synchronization unless an actual supported automation has been set up and verified.
+
+Visual refinement: keep date numbers at fixed identical coordinates in marked and unmarked cells. Year grid rows have fixed height regardless of overlap count. Use thin solid color lanes; do not restore diagonal hatching or large color fields. Single-day circles must share the same 22px number slot and baseline as plain dates.

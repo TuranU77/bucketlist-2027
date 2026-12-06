@@ -26,3 +26,33 @@
 @media print{.day-band,.day-event-name{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 /* Keep every stripe visible below the date, even in narrow mobile cells. */
 .days>.day{min-height:calc(24px + var(--range-lanes,1)*8px)}.day.event{min-height:calc(24px + var(--range-lanes,1)*8px);justify-content:flex-start;padding-top:1px}.day-bands{top:24px;bottom:1px;gap:2px}.day-number{background:transparent;box-shadow:none}.month-view .days>.day{min-height:110px}.month-view .day.event{padding:8px}.legend .range-swatch{display:inline-block;width:11px;height:11px;border-radius:2px;background:repeating-linear-gradient(135deg,var(--range-soft) 0 2px,var(--range-color) 2px 4px);border:1px solid var(--range-color)}@media(max-width:650px){.month-view .day.event{padding:4px}.legend{max-width:235px;gap:6px 10px}.legend .range-swatch{width:9px;height:9px}}
+/* Airier date grid with quieter day numbers. */
+.year-grid:not(.month-view) .days{row-gap:5px}
+.year-grid:not(.month-view) .day,.year-grid:not(.month-view) .day-number{font-size:12px;font-weight:400}
+.year-grid:not(.month-view) .days>.day{min-height:calc(27px + var(--range-lanes,1)*8px)}
+.year-grid:not(.month-view) .day-number{min-width:18px;height:20px}
+@media(max-width:650px){.year-grid:not(.month-view) .days{row-gap:6px}.year-grid:not(.month-view) .day,.year-grid:not(.month-view) .day-number{font-size:11px}}
+/* Single-day plans use a color circle; multi-day plans retain striped ranges. */
+.year-grid:not(.month-view) .day-band.single{display:none}
+.day-number.day-circle{width:24px;height:24px;min-width:24px;border-radius:50%;color:#fff;font-weight:600;box-shadow:none;padding:0}
+.day-number.day-circle>span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;text-shadow:0 1px 2px #0005}
+.day-number.day-circle:has(+.day-event-name){z-index:1}
+.day-number.day-circle:hover{filter:brightness(.9)}
+.year-grid:not(.month-view) .day-number.day-circle{font-size:12px;font-weight:600}
+.month-view .day-number.day-circle{color:#fff;background-color:var(--range-color)}
+@media(max-width:650px){.day-number.day-circle{width:22px;height:22px;min-width:22px}.year-grid:not(.month-view) .day-number.day-circle{font-size:11px}}
+.year-grid:not(.month-view) .day-number.day-circle{width:24px;height:24px;min-width:24px}@media(max-width:650px){.year-grid:not(.month-view) .day-number.day-circle{width:22px;height:22px;min-width:22px}}
+
+/* Fixed date positions; quiet, thin color lanes never resize the calendar. */
+.year-grid:not(.month-view) .days{grid-auto-rows:36px;row-gap:5px}
+.year-grid:not(.month-view) .days>.day,.year-grid:not(.month-view) .day.event{height:36px;min-height:36px;padding:0;display:block}
+.year-grid:not(.month-view) .day-label,.year-grid:not(.month-view) .day-number,.year-grid:not(.month-view) .day-number.day-circle{position:absolute;top:2px;left:50%;transform:translateX(-50%);width:22px;min-width:22px;height:22px;display:grid;place-items:center;line-height:1;font-weight:400;padding:0;margin:0}
+.year-grid:not(.month-view) .day-number.day-circle{font-weight:500}
+.year-grid:not(.month-view) .day-bands{top:auto;bottom:1px;height:8px;gap:1px}
+.day-band{background:var(--range-color);box-shadow:none;opacity:.72}
+.day-band.alternative{outline-width:1px;opacity:.45}
+.event-row .event-dot,.legend .range-swatch{background:var(--range-color);border:0;width:4px;border-radius:2px}
+.month-view .day-event-name{background:var(--range-soft);border:0;border-left:2px solid var(--range-color);font-weight:500}
+.multi-choice{background:#fafafa;border-left-width:3px}
+.month-view .day-label,.month-view .day-number,.month-view .day-number.day-circle{display:grid;place-items:center;width:22px;min-width:22px;height:22px;flex-shrink:0;padding:0;line-height:1}
+@media(max-width:650px){.year-grid:not(.month-view) .days{row-gap:5px}.year-grid:not(.month-view) .day-label,.year-grid:not(.month-view) .day-number,.year-grid:not(.month-view) .day-number.day-circle{font-size:11px}}
