@@ -341,5 +341,104 @@
       "word": "Licht.<br>Spiel.",
       "description": "Eine Doku, ein nordischer Spielfilm, dazwischen Altstadt. Ein kleiner Ausflug in andere Welten."
     }
+  ],
+  "calendarEvents": [
+    {
+      "id": "kosmotalk",
+      "experienceId": "planetarium",
+      "title": "KosmoTalk",
+      "start": "2027-03-18",
+      "end": "2027-03-18",
+      "time": "19:30",
+      "kind": "primary",
+      "status": "Kandidat"
+    },
+    {
+      "id": "nordart-main",
+      "experienceId": "nordart",
+      "title": "NordArt",
+      "start": "2027-06-12",
+      "end": "2027-06-12",
+      "time": "11:00",
+      "kind": "primary",
+      "status": "Vorgemerkt"
+    },
+    {
+      "id": "nordart-alt",
+      "experienceId": "nordart",
+      "title": "NordArt",
+      "start": "2027-06-20",
+      "end": "2027-06-20",
+      "kind": "alternative",
+      "status": "Alternative"
+    },
+    {
+      "id": "documenta-main",
+      "experienceId": "documenta",
+      "title": "documenta",
+      "start": "2027-07-23",
+      "end": "2027-07-25",
+      "kind": "primary",
+      "status": "Planungsfenster"
+    },
+    {
+      "id": "documenta-alt",
+      "experienceId": "documenta",
+      "title": "documenta",
+      "start": "2027-07-09",
+      "end": "2027-07-11",
+      "kind": "alternative",
+      "status": "Alternative"
+    },
+    {
+      "id": "dolomiten-main",
+      "experienceId": "dolomiten",
+      "title": "Dolomiten",
+      "start": "2027-09-05",
+      "end": "2027-09-12",
+      "kind": "primary",
+      "status": "Planungsfenster"
+    },
+    {
+      "id": "dolomiten-alt",
+      "experienceId": "dolomiten",
+      "title": "Dolomiten",
+      "start": "2027-08-22",
+      "end": "2027-08-29",
+      "kind": "alternative",
+      "status": "Alternative"
+    },
+    {
+      "id": "filmtage-main",
+      "experienceId": "filmtage",
+      "title": "Nordische Filmtage",
+      "start": "2027-11-06",
+      "end": "2027-11-06",
+      "kind": "primary",
+      "status": "Vorläufig"
+    },
+    {
+      "id": "filmtage-alt",
+      "experienceId": "filmtage",
+      "title": "Nordische Filmtage",
+      "start": "2027-11-07",
+      "end": "2027-11-07",
+      "kind": "alternative",
+      "status": "Alternative"
+    }
+  ],
+  "flexibleEvents": [
+    {
+      "experienceId": "planetarium",
+      "title": "Planetarium · zweiter Besuch",
+      "window": "Oktober / November",
+      "description": "Neue Astronomie-Show; konkreter Termin offen."
+    },
+    {
+      "experienceId": "stealers",
+      "title": "Hamburg Stealers",
+      "window": "Spielplan ausstehend",
+      "description": "Heimspiele 2027, sobald die Termine feststehen."
+    }
   ]
 }

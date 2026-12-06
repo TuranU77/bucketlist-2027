@@ -8,10 +8,18 @@ Canonical sources:
 
 When asked to update the website from Dot, read both Pages in their current state using the Pages connector, then update `data/source-pages.json`. Keep `pages[0]` as the bucketlist and `pages[1]` as the tour detail. Each Page has `id`, `title`, `url`, `updatedAt`, `sequence`, and `blocks` with each block's `id` and `markdown`. Preserve complete text, all planning qualifications, alternatives, costs, and safety notes. Omit visualize/image blocks that cannot render publicly. Set `syncedAt` to the actual ISO timestamp. Never fabricate confirmed reservations or new verification.
 
-The same JSON file also contains `experiences`: card descriptors with `match` (source heading prefix), `id`, `title`, `place`, `category`, `month` (0 if unknown), optional `months`, `date`, `status`, `art`, `word`, and `description`. Update these when source dates, summaries, statuses or categories change; card dates must agree with the snapshot. New level-one headings become cards automatically; add intentional descriptors and art. Available art: `kunst`, `documenta`, `berge`, `wissen`, `sport`, `film`. Prefer using these existing options. One JSON file is sufficient for ordinary content updates. If a single source section includes two experiences, preserve that distinction in the count.
+The same JSON file also contains `experiences`: experience descriptors with `match` (source heading prefix), `id`, `title`, `place`, `category`, `month` (0 if unknown), optional `months`, `date`, `status`, `art`, `word`, and `description`. Update these when source dates, summaries, statuses or categories change; card dates must agree with the snapshot. New source headings require experience descriptors and, when there are dates, corresponding calendar events. Category colors come from the experience category. Legacy art fields are unused by the calendar. One JSON file is sufficient for ordinary content updates. If a single source section includes two experiences, preserve that distinction in the count.
 
 Check `node scripts/validate.mjs`, `node --check app.js`, and `node scripts/build.mjs` before publishing. Commit to `main` only when publication is requested or already authorized. GitHub Actions deploys automatically. Use the GitHub connector to edit the same file when local files are unavailable; read the current file first and use its current SHA. Do not copy credentials, calendar internals, or private access tokens into public files.
 
-## Design and behavior
+## Calendar data and design
 
-Keep the German mobile-first layout, minimum 16px body text, accessible native dialog, keyboard navigation, and reduced-motion behavior. No analytics, paid services or additional frameworks required. Browser search/category/month filters stay local. Pages are sources, not a public editing interface. Do not claim automatic source synchronization unless an actual supported automation has been set up and verified.
+The calendar is the core product. Preserve the twelve-month year grid, optional month view, Monday-first weekday alignment, and event details on click. Do not replace it with a landing page or experience cards.
+
+`calendarEvents` in the same JSON file contains `id`, `experienceId`, `title`, `start` and `end` (inclusive ISO dates), optional `time`, `kind` (`primary` or `alternative`), and `status`. Update this along with the source snapshot. Keep alternatives separate; their visibility is a user-controlled toggle. Keep every date and planning qualifier faithful to the source Pages.
+
+`flexibleEvents` contains `experienceId`, `title`, `window`, and `description`. Use this list for wishes with no specific day, rather than inventing calendar dates. Link each item to an existing experience. Do not mark whole search windows as booked days. Precise candidate dates may be shown with candidate status.
+
+## Shared behavior
+
+Keep the German mobile-first layout, minimum 16px detail text, accessible native dialog, keyboard navigation, and reduced-motion behavior. No analytics, paid services or additional frameworks required. Calendar navigation and search stay local. Pages are sources, not a public editing interface. Do not claim automatic source synchronization unless an actual supported automation has been set up and verified.

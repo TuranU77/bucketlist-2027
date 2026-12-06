@@ -1,13 +1,42 @@
-/* Content comes exclusively from the versioned Dot Page snapshot. No live Page access. */
 'use strict';
-const $ = selector => document.querySelector(selector);
+const $=selector=>document.querySelector(selector);
+const monthNames=['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
+let snapshot,items=[],year=2027,month=0,view='year',showAlternatives=false,query='',lastTrigger=null;
+const colorFor=category=>({'Kunst & Kultur':'kultur','Draußen':'berge','Wissen':'wissen','Sport':'sport'}[category]||'kultur');
+const pad=value=>String(value).padStart(2,'0');
+const isoDate=(y,m,d)=>`${y}-${pad(m+1)}-${pad(d)}`;
+function dateLabel(event){const start=new Date(event.start+'T12:00:00Z'),end=new Date(event.end+'T12:00:00Z');const opts={day:'numeric',month:'long',year:'numeric',timeZone:'UTC'};return event.start===event.end?start.toLocaleDateString('de-DE',opts):start.toLocaleDateString('de-DE',{day:'numeric',month:'long',timeZone:'UTC'})+' – '+end.toLocaleDateString('de-DE',opts);}
+function visibleEvents(){return(snapshot?.calendarEvents||[]).filter(event=>(showAlternatives||event.kind!=='alternative')&&`${event.title} ${items.find(i=>i.id===event.experienceId)?.place||''}`.toLocaleLowerCase('de').includes(query));}
+function monthEvents(m){const first=isoDate(year,m,1),last=isoDate(year,m,new Date(Date.UTC(year,m+1,0)).getUTCDate());return visibleEvents().filter(e=>e.start<=last&&e.end>=first).sort((a,b)=>a.start.localeCompare(b.start));}
+function eventColor(event){return `color-${colorFor(items.find(i=>i.id===event.experienceId)?.category)}-event`;}
+function eventRow(event){const start=new Date(event.start+'T12:00:00Z'),end=new Date(event.end+'T12:00:00Z');const days=event.start===event.end?String(start.getUTCDate()):`${start.getUTCDate()}–${end.getUTCDate()}`;return `<button class="event-row ${eventColor(event)} ${event.kind==='alternative'?'alternative':''}" data-event-id="${escapeHTML(event.id)}" aria-label="${escapeHTML(event.title+', '+dateLabel(event)+', '+event.status)}"><i class="event-dot" aria-hidden="true"></i><span class="event-day">${days}</span><span class="event-name">${escapeHTML(event.title)}</span></button>`;}
+function monthHTML(m){
+  const first=new Date(Date.UTC(year,m,1)),offset=(first.getUTCDay()+6)%7,total=new Date(Date.UTC(year,m+1,0)).getUTCDate(),events=monthEvents(m);
+  const today=new Date(),todayISO=isoDate(today.getFullYear(),today.getMonth(),today.getDate());
+  let days='';
+  for(let cell=0;cell<42;cell++){
+    const day=cell-offset+1;if(day<1||day>total){days+='<span class="day empty" aria-hidden="true"></span>';continue;}
+    const iso=isoDate(year,m,day),hits=events.filter(e=>e.start<=iso&&e.end>=iso),weekend=cell%7>=5?'weekend':'',todayClass=iso===todayISO?'today':'';
+    if(!hits.length){days+=`<span class="day ${weekend} ${todayClass}"${iso===todayISO?' aria-current="date"':''}><span>${day}</span></span>`;continue;}
+    const e=hits[0],single=e.start===e.end?'single':'',start=e.start===iso||cell%7===0?'range-start':'',end=e.end===iso||cell%7===6?'range-end':'';
+    days+=`<button class="day event ${weekend} ${todayClass} ${eventColor(e)} ${single} ${start} ${end} ${e.kind==='alternative'?'alternative':''}" data-day="${iso}" aria-label="${day}. ${monthNames[m]} ${year}: ${escapeHTML(hits.map(hit=>hit.title+', '+hit.status).join('; '))}"><span>${day}</span>${hits.map(hit=>`<span class="day-event-name ${eventColor(hit)}">${escapeHTML(hit.title)}</span>`).join('')}</button>`;
+  }
+  return `<article class="month" id="month-${m+1}" aria-label="${monthNames[m]} ${year}"><div class="month-header"><button class="month-title" data-month="${m}" aria-label="${monthNames[m]} ${year} in Monatsansicht öffnen">${monthNames[m]}</button>${events.length?`<span class="month-count">${events.length} ${events.length===1?'Plan':'Pläne'}</span>`:''}</div><div class="weekdays" aria-hidden="true">${['Mo','Di','Mi','Do','Fr','Sa','So'].map((day,index)=>`<span class="weekday ${index>4?'weekend':''}">${day}</span>`).join('')}</div><div class="days">${days}</div><div class="month-events">${events.map(eventRow).join('')||'<p class="no-events">Keine Pläne</p>'}</div></article>`;
+}
+function render(){
+  $('#period-label').textContent=view==='year'?year:`${monthNames[month]} ${year}`;
+  $('#calendar').classList.toggle('month-view',view==='month');$('#calendar').setAttribute('aria-label',`${view==='year'?'Jahreskalender':'Monatskalender'} ${view==='year'?'':monthNames[month]+' '}${year}`);
+  $('#calendar').innerHTML=(view==='year'?Array.from({length:12},(_,i)=>i):[month]).map(monthHTML).join('');
+  $('#previous').setAttribute('aria-label',view==='year'?'Vorheriges Jahr':'Vorheriger Monat');$('#next').setAttribute('aria-label',view==='year'?'Nächstes Jahr':'Nächster Monat');
+  document.querySelectorAll('[data-view]').forEach(button=>{const active=button.dataset.view===view;button.classList.toggle('active',active);button.setAttribute('aria-pressed',String(active));});
+  $('#results').textContent=`${visibleEvents().filter(e=>e.start.startsWith(String(year))||e.end.startsWith(String(year))).length} Zeitfenster im Kalender ${year}${query?' für '+query:''}`;
+  const flexible=year===2027?(snapshot.flexibleEvents||[]).filter(e=>`${e.title} ${e.window}`.toLocaleLowerCase('de').includes(query)):[];
+  $('.flexible-section').hidden=!flexible.length;
+  $('#flexible').innerHTML=flexible.map(e=>{const item=items.find(i=>i.id===e.experienceId);return `<button class="flexible-event color-${colorFor(item?.category)}-event" data-detail="${escapeHTML(e.experienceId)}"><i class="event-dot" aria-hidden="true"></i><div><strong>${escapeHTML(e.title)}</strong><small>${escapeHTML(e.window)}</small><p>${escapeHTML(e.description)}</p></div></button>`;}).join('');
+}
+function openEvent(event,trigger){openDetail(event.experienceId,trigger,event);}
+function openDay(iso,trigger){const hits=visibleEvents().filter(e=>e.start<=iso&&e.end>=iso);if(hits.length===1){openEvent(hits[0],trigger);return;}lastTrigger=trigger;$('#detail-body').innerHTML=`<h2 id="detail-title">${new Date(iso+'T12:00:00Z').toLocaleDateString('de-DE',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}</h2>${hits.map(e=>`<button class="multi-choice ${eventColor(e)}" data-event-id="${escapeHTML(e.id)}">${escapeHTML(e.title)} · ${escapeHTML(e.status)}</button>`).join('')}`;$('#detail').showModal();document.body.classList.add('modal-open');$('#close-detail').focus();}
 
-const illustrations={
-  berge:'<svg viewBox="0 0 400 180" aria-hidden="true"><circle cx="300" cy="42" r="24" fill="#e6c695"/><path d="M0 180 100 50 155 115 220 16 400 180" fill="#4c7768"/><path d="m220 16-40 95 39-21 25 25 12-29Z" fill="#d5e0c9"/><path d="M0 180 120 125 177 155 280 83 400 180" fill="#294e43"/><path d="M190 180q-35-30 6-37t12-27" fill="none" stroke="#e6bf8c" stroke-width="2" stroke-dasharray="5 5"/></svg>',
-  wissen:'<svg viewBox="0 0 400 180" aria-hidden="true"><g fill="#d9c79e"><circle cx="37" cy="38" r="1.5"/><circle cx="340" cy="36" r="2"/><circle cx="315" cy="140" r="1.5"/><circle cx="88" cy="139" r="2"/><circle cx="260" cy="21" r="1"/><circle cx="137" cy="24" r="1.5"/></g><ellipse cx="201" cy="92" rx="115" ry="34" transform="rotate(-22 201 92)" fill="none" stroke="#e5c597"/><circle cx="201" cy="92" r="53" fill="#c5a17e"/><path d="M202 39a53 53 0 0 1 0 106c19-20 27-66 0-106" fill="#967b70"/><path d="M94 133c27 11 95-1 157-26s89-49 57-58" fill="none" stroke="#e5c597" stroke-width="2"/></svg>',
-  sport:'<svg viewBox="0 0 400 180" aria-hidden="true"><path d="M90 180 200 30 310 180" fill="#698c71"/><path d="m200 145 38-38-38-38-38 38Z" fill="#d6bd93"/><path d="m200 145 38-38-38-38-38 38Z" fill="none" stroke="#f7f5e8" stroke-width="2"/><circle cx="200" cy="107" r="5" fill="#6a896c"/><circle cx="316" cy="55" r="25" fill="#f2f1e4"/><path d="M305 34q21 21 0 43m22-43q-21 21 0 43" fill="none" stroke="#b45d46" stroke-width="2"/></svg>'
-};
-let snapshot,items=[],selected='all',query='',monthFilter=null,lastTrigger=null;
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function safeURL(url){try{const u=new URL(url);return /^https?:$/.test(u.protocol)?u.href:'#';}catch{return '#';}}
 function inlineMarkdown(text){
@@ -18,36 +47,28 @@ function inlineMarkdown(text){
 }
 function prose(blocks){return blocks.map(block=>{const md=block.markdown;if(/^#{1,3} /.test(md))return `<h3>${inlineMarkdown(md.replace(/^#{1,3} /,''))}</h3>`;return `<p>${inlineMarkdown(md)}</p>`;}).join('');}
 function sections(blocks){const result=[];for(const b of blocks){if(b.markdown.startsWith('# ')){result.push({title:b.markdown.slice(2),blocks:[]});}else if(result.length&&!b.markdown.startsWith('Private Jahreskarte'))result[result.length-1].blocks.push(b);}return result;}
-function render(){
-  const visible=items.filter(item=>(selected==='all'||item.category===selected)&&(!monthFilter||(item.months||[item.month]).includes(monthFilter))&&`${item.title} ${item.place} ${item.description} ${item.date} ${item.blocks.map(b=>b.markdown).join(' ')}`.toLocaleLowerCase('de').includes(query));
-  $('#cards').innerHTML=visible.map(item=>`<article id="${item.id}" class="card"><div class="card-art art-${item.art}">${illustrations[item.art]||`<span class="art-word" aria-hidden="true">${item.word}</span>`}</div><div class="card-content"><div class="card-meta"><span>${escapeHTML(item.category)}</span><span>${escapeHTML(item.place)}</span></div><h3>${escapeHTML(item.title)}</h3><p class="card-date">${escapeHTML(item.date)}</p><p class="card-description">${escapeHTML(item.description)}</p><div class="card-bottom"><span class="status">${escapeHTML(item.status)}</span><button class="details-button" data-detail="${item.id}" aria-label="Plan für ${escapeHTML(item.title)} ansehen">Plan ansehen</button></div></div></article>`).join('')||'<p class="empty">Dazu gibt es gerade kein Erlebnis. Probiere einen anderen Suchbegriff oder <button class="chip" id="reset-filters">zeige alle Pläne</button>.</p>';
-  $('#results').textContent=`${visible.length} Pläne angezeigt${monthFilter?' · '+monthNames[monthFilter-1]:''}`;
-  document.querySelectorAll('[data-detail]').forEach(button=>button.addEventListener('click',()=>openDetail(button.dataset.detail,button)));
-  $('#reset-filters')?.addEventListener('click',resetFilters);
-}
-const monthNames=['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
-const monthShort=['Jan','Feb','Mär','Apr','Mai','Jun','Jul','Aug','Sep','Okt','Nov','Dez'];
-function renderMonths(){
-  $('#months').innerHTML=monthShort.map((m,i)=>{const plans=items.filter(item=>(item.months||[item.month]).includes(i+1));return `<a class="month ${plans.length?'active':''}" href="#entdecken" data-month="${i+1}" aria-label="${monthNames[i]}: ${plans.length?plans.map(p=>p.title).join(', '):'noch keine Pläne'}" ${monthFilter===i+1?'aria-current="true"':''}>${m}${plans.length?'<span aria-hidden="true"></span>':''}</a>`;}).join('');
-  document.querySelectorAll('[data-month]').forEach(link=>link.addEventListener('click',()=>{monthFilter=Number(link.dataset.month);selected='all';query='';$('#search').value='';updateChips();render();renderMonths();}));
-}
-function updateChips(){document.querySelectorAll('[data-filter]').forEach(button=>{const active=button.dataset.filter===selected;button.classList.toggle('selected',active);button.setAttribute('aria-pressed',String(active));});}
-function resetFilters(){selected='all';query='';monthFilter=null;$('#search').value='';updateChips();renderMonths();render();}
-function openDetail(id,trigger){
+function openDetail(id,trigger,calendarEvent){
   const item=items.find(i=>i.id===id);if(!item)return;lastTrigger=trigger;
   const route=snapshot.pages[1];
-  $('#detail-body').innerHTML=`<p class="detail-kicker">${escapeHTML(item.place)} · ${escapeHTML(item.date)}</p><h2 id="detail-title">${escapeHTML(item.title)}</h2><div class="prose">${prose(item.blocks)}</div>${id==='dolomiten'?`<details class="route-details"><summary>Vollständiger Tourenplan: Etappen, Hütten & Alternativen</summary><div class="prose">${prose(route.blocks)}</div></details>`:''}<p class="source-note">Aus der Bucketlist-Planung · Stand ${new Date(snapshot.syncedAt).toLocaleDateString('de-DE',{day:'numeric',month:'long',year:'numeric'})}. Die genannten Zeitfenster sind keine Buchungsbestätigungen. Preise, Fahrpläne und Verfügbarkeit vor einer Buchung erneut prüfen.</p>`;
-  $('#detail').showModal();$('#detail').scrollTop=0;document.body.classList.add('modal-open');$('#close-detail').focus();
+  $('#detail-body').innerHTML=`<p class="detail-kicker">${escapeHTML(item.place)} · ${escapeHTML(calendarEvent?dateLabel(calendarEvent)+(calendarEvent.time?' · '+calendarEvent.time+' Uhr':'')+' · '+calendarEvent.status:item.date)}</p><h2 id="detail-title">${escapeHTML(item.title)}</h2><div class="prose">${prose(item.blocks)}</div>${id==='dolomiten'?`<details class="route-details"><summary>Vollständiger Tourenplan: Etappen, Hütten & Alternativen</summary><div class="prose">${prose(route.blocks)}</div></details>`:''}<p class="source-note">Aus der Bucketlist-Planung · Stand ${new Date(snapshot.syncedAt).toLocaleDateString('de-DE',{day:'numeric',month:'long',year:'numeric'})}. Die genannten Zeitfenster sind keine Buchungsbestätigungen. Preise, Fahrpläne und Verfügbarkeit vor einer Buchung erneut prüfen.</p>`;
+  if(!$('#detail').open)$('#detail').showModal();$('#detail').scrollTop=0;document.body.classList.add('modal-open');$('#close-detail').focus();
   document.querySelectorAll('[data-open-route]').forEach(link=>link.addEventListener('click',event=>{event.preventDefault();const details=$('.route-details');if(details){details.open=true;details.scrollIntoView({block:'start'});details.querySelector('summary').focus();}}));
 }
 $('#close-detail').addEventListener('click',()=>$('#detail').close());
 $('#detail').addEventListener('close',()=>{document.body.classList.remove('modal-open');lastTrigger?.focus();});
 $('#detail').addEventListener('click',event=>{if(event.target===$('#detail')){const r=$('#detail').getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)$('#detail').close();}});
-document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListener('click',()=>{selected=button.dataset.filter;monthFilter=null;updateChips();renderMonths();render();}));
+document.addEventListener('click',event=>{
+  const monthButton=event.target.closest('[data-month]');if(monthButton){month=Number(monthButton.dataset.month);view='month';render();window.scrollTo({top:0});return;}
+  const eventButton=event.target.closest('[data-event-id]');if(eventButton){const e=snapshot.calendarEvents.find(e=>e.id===eventButton.dataset.eventId);if(e)openEvent(e,eventButton);return;}
+  const day=event.target.closest('[data-day]');if(day){openDay(day.dataset.day,day);return;}
+  const detail=event.target.closest('[data-detail]');if(detail)openDetail(detail.dataset.detail,detail);
+});
+document.querySelectorAll('[data-view]').forEach(button=>button.addEventListener('click',()=>{view=button.dataset.view;render();}));
+function navigate(direction){if(view==='year')year+=direction;else{month+=direction;if(month<0){month=11;year--;}if(month>11){month=0;year++;}}render();}
+$('#previous').addEventListener('click',()=>navigate(-1));$('#next').addEventListener('click',()=>navigate(1));$('#reset-year').addEventListener('click',()=>{year=2027;month=0;render();});
+$('#alternatives').addEventListener('change',event=>{showAlternatives=event.target.checked;render();});
 $('#search').addEventListener('input',event=>{query=event.target.value.trim().toLocaleLowerCase('de');render();});
 fetch('data/source-pages.json',{cache:'no-cache'}).then(response=>{if(!response.ok)throw new Error('Content unavailable');return response.json();}).then(data=>{
-  snapshot=data;const descriptors=data.experiences;const content=sections(data.pages[0].blocks);items=content.map((section,index)=>{const descriptor=descriptors.find(d=>section.title.startsWith(d.match));return {...(descriptor||{id:'erlebnis-'+index,title:section.title,place:'',category:'Kunst & Kultur',month:0,date:'Termin noch offen',status:'In Planung',art:'kunst',word:'Neu.',description:'Ein neues Erlebnis auf der Bucketlist.'}),blocks:section.blocks};});
-  $('#experience-count').textContent=items.reduce((count,item)=>count+(item.id==='planetarium'?2:1),0);
-  $('#updated').textContent='Zuletzt aktualisiert: '+new Date(data.syncedAt).toLocaleDateString('de-DE',{day:'2-digit',month:'2-digit',year:'numeric'});
-  renderMonths();render();
-}).catch(()=>{$('#cards').innerHTML='<p class="empty">Die Erlebnisse konnten gerade nicht geladen werden. Bitte lade die Seite erneut.</p>';$('#updated').textContent='Inhalte momentan nicht verfügbar';});
+ snapshot=data;const content=sections(data.pages[0].blocks);items=content.map((section,index)=>({...data.experiences.find(d=>section.title.startsWith(d.match)),id:data.experiences.find(d=>section.title.startsWith(d.match))?.id||'erlebnis-'+index,blocks:section.blocks}));
+ $('#updated').textContent='Stand '+new Date(data.syncedAt).toLocaleDateString('de-DE',{day:'2-digit',month:'2-digit',year:'numeric'});render();
+}).catch(()=>{$('#calendar').innerHTML='<p>Der Kalender konnte nicht geladen werden. Bitte lade die Seite erneut.</p>';$('#updated').textContent='Inhalte momentan nicht verfügbar';});

@@ -16,6 +16,20 @@ for(const page of data.pages){
   for(const block of page.blocks)assert(typeof block.id==='string'&&typeof block.markdown==='string','Invalid block');
 }
 assert(data.pages[0].blocks.some(b=>b.markdown.startsWith('# ')),'Bucketlist needs sections');
+assert(Array.isArray(data.calendarEvents),'Calendar events missing');
+const ids=new Set(data.experiences.map(e=>e.id));
+const eventIds=new Set();
+for(const event of data.calendarEvents){
+  assert(ids.has(event.experienceId),'Calendar event has no experience');
+  assert(!eventIds.has(event.id),'Duplicate calendar event ID');eventIds.add(event.id);
+  for(const field of ['start','end']){
+    assert(/^\d{4}-\d{2}-\d{2}$/.test(event[field]),'Invalid ISO date');
+    assert(new Date(event[field]+'T12:00:00Z').toISOString().slice(0,10)===event[field],'Impossible calendar date');
+  }
+  assert(event.start<=event.end,'Calendar range is reversed');
+  assert(['primary','alternative'].includes(event.kind),'Unknown calendar event kind');
+}
+for(const event of data.flexibleEvents||[])assert(ids.has(event.experienceId),'Flexible item has no experience');
 const html=await readFile('index.html','utf8');
 for(const filename of ['app.js','styles.css','assets/icon.svg']){assert(html.includes(filename));await readFile(filename);}
 console.log('Content structure and site assets validated.');
