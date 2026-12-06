@@ -14,11 +14,13 @@ Check `node scripts/validate.mjs`, `node --check app.js`, and `node scripts/buil
 
 ## Calendar data and design
 
-The calendar is the core product. Preserve the twelve-month year grid, optional month view, Monday-first weekday alignment, and event details on click. Do not replace it with a landing page or experience cards.
+The planner is exclusively for 2027. Do not add year navigation. Month navigation must stop at January and December 2027. The calendar is the core product. Preserve the twelve-month year grid, optional month view, Monday-first weekday alignment, and event details on click. Do not replace it with a landing page or experience cards.
 
 `calendarEvents` in the same JSON file contains `id`, `experienceId`, `title`, `start` and `end` (inclusive ISO dates), optional `time`, `kind` (`primary` or `alternative`), and `status`. Update this along with the source snapshot. Keep alternatives separate; their visibility is a user-controlled toggle. Keep every date and planning qualifier faithful to the source Pages.
 
 `flexibleEvents` contains `experienceId`, `title`, `window`, and `description`. Use this list for wishes with no specific day, rather than inventing calendar dates. Link each item to an existing experience. Do not mark whole search windows as booked days. Precise candidate dates may be shown with candidate status.
+
+Calendar ranges use high-contrast diagonal stripes. Give each event an optional `color`: `violet`, `green`, `blue`, `orange`, `pink`, or `teal`. Reuse an experience's color for its alternatives. Choose different colors for overlapping ranges where possible. Add any number of ranges as separate `calendarEvents`; the calendar assigns non-overlapping lanes and shows every simultaneous range, with each stripe clickable. Never merge overlaps into one event or discard all but the first. Days with several events also offer a chooser when clicking the date number. Month-view event labels open the corresponding details directly. This supports Dot-authored ranges through the existing JSON update workflow; it does not create a live Dot synchronization.
 
 ## Shared behavior
 

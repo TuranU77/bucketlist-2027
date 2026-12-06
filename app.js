@@ -1,33 +1,39 @@
 'use strict';
 const $=selector=>document.querySelector(selector);
 const monthNames=['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
-let snapshot,items=[],year=2027,month=0,view='year',showAlternatives=false,query='',lastTrigger=null;
+const year=2027;
+let snapshot,items=[],month=0,view='year',showAlternatives=false,query='',lastTrigger=null;
 const colorFor=category=>({'Kunst & Kultur':'kultur','Draußen':'berge','Wissen':'wissen','Sport':'sport'}[category]||'kultur');
 const pad=value=>String(value).padStart(2,'0');
 const isoDate=(y,m,d)=>`${y}-${pad(m+1)}-${pad(d)}`;
 function dateLabel(event){const start=new Date(event.start+'T12:00:00Z'),end=new Date(event.end+'T12:00:00Z');const opts={day:'numeric',month:'long',year:'numeric',timeZone:'UTC'};return event.start===event.end?start.toLocaleDateString('de-DE',opts):start.toLocaleDateString('de-DE',{day:'numeric',month:'long',timeZone:'UTC'})+' – '+end.toLocaleDateString('de-DE',opts);}
 function visibleEvents(){return(snapshot?.calendarEvents||[]).filter(event=>(showAlternatives||event.kind!=='alternative')&&`${event.title} ${items.find(i=>i.id===event.experienceId)?.place||''}`.toLocaleLowerCase('de').includes(query));}
 function monthEvents(m){const first=isoDate(year,m,1),last=isoDate(year,m,new Date(Date.UTC(year,m+1,0)).getUTCDate());return visibleEvents().filter(e=>e.start<=last&&e.end>=first).sort((a,b)=>a.start.localeCompare(b.start));}
-function eventColor(event){return `color-${colorFor(items.find(i=>i.id===event.experienceId)?.category)}-event`;}
+const rangeColors=['violet','green','blue','orange','pink','teal'];
+function eventColor(event){const experience=items.find(i=>i.id===event.experienceId);const fallback=({'Kunst & Kultur':'violet','Draußen':'green','Wissen':'blue','Sport':'orange'}[experience?.category]||rangeColors[Math.max(0,items.indexOf(experience))%rangeColors.length]);return `range-${rangeColors.includes(event.color)?event.color:fallback}`;}
+function assignLanes(events){const ends=[];return events.map(event=>{let lane=ends.findIndex(end=>end<event.start);if(lane<0)lane=ends.length;ends[lane]=event.end;return {...event,lane};});}
 function eventRow(event){const start=new Date(event.start+'T12:00:00Z'),end=new Date(event.end+'T12:00:00Z');const days=event.start===event.end?String(start.getUTCDate()):`${start.getUTCDate()}–${end.getUTCDate()}`;return `<button class="event-row ${eventColor(event)} ${event.kind==='alternative'?'alternative':''}" data-event-id="${escapeHTML(event.id)}" aria-label="${escapeHTML(event.title+', '+dateLabel(event)+', '+event.status)}"><i class="event-dot" aria-hidden="true"></i><span class="event-day">${days}</span><span class="event-name">${escapeHTML(event.title)}</span></button>`;}
 function monthHTML(m){
-  const first=new Date(Date.UTC(year,m,1)),offset=(first.getUTCDay()+6)%7,total=new Date(Date.UTC(year,m+1,0)).getUTCDate(),events=monthEvents(m);
+  const first=new Date(Date.UTC(year,m,1)),offset=(first.getUTCDay()+6)%7,total=new Date(Date.UTC(year,m+1,0)).getUTCDate(),events=assignLanes(monthEvents(m));
+  const laneCount=Math.max(1,...events.map(e=>e.lane+1));
   const today=new Date(),todayISO=isoDate(today.getFullYear(),today.getMonth(),today.getDate());
   let days='';
   for(let cell=0;cell<42;cell++){
     const day=cell-offset+1;if(day<1||day>total){days+='<span class="day empty" aria-hidden="true"></span>';continue;}
     const iso=isoDate(year,m,day),hits=events.filter(e=>e.start<=iso&&e.end>=iso),weekend=cell%7>=5?'weekend':'',todayClass=iso===todayISO?'today':'';
     if(!hits.length){days+=`<span class="day ${weekend} ${todayClass}"${iso===todayISO?' aria-current="date"':''}><span>${day}</span></span>`;continue;}
-    const e=hits[0],single=e.start===e.end?'single':'',start=e.start===iso||cell%7===0?'range-start':'',end=e.end===iso||cell%7===6?'range-end':'';
-    days+=`<button class="day event ${weekend} ${todayClass} ${eventColor(e)} ${single} ${start} ${end} ${e.kind==='alternative'?'alternative':''}" data-day="${iso}" aria-label="${day}. ${monthNames[m]} ${year}: ${escapeHTML(hits.map(hit=>hit.title+', '+hit.status).join('; '))}"><span>${day}</span>${hits.map(hit=>`<span class="day-event-name ${eventColor(hit)}">${escapeHTML(hit.title)}</span>`).join('')}</button>`;
+    const bands=hits.map(e=>{const single=e.start===e.end?'single':'',start=e.start===iso||cell%7===0?'range-start':'',end=e.end===iso||cell%7===6?'range-end':'';return `<button class="day-band ${eventColor(e)} ${single} ${start} ${end} ${e.kind==='alternative'?'alternative':''}" style="grid-row:${e.lane+1}" data-event-id="${escapeHTML(e.id)}" aria-label="${escapeHTML(e.title+', '+dateLabel(e)+', '+e.status)}" title="${escapeHTML(e.title+' · '+e.status)}"></button>`;}).join('');
+    days+=`<div class="day event ${weekend} ${todayClass}" style="--range-lanes:${laneCount}"><div class="day-bands" aria-label="Markierte Zeiträume">${bands}</div><button class="day-number" data-day="${iso}" aria-label="${day}. ${monthNames[m]} ${year}: ${escapeHTML(hits.map(hit=>hit.title+', '+hit.status).join('; '))}">${day}</button>${hits.map(hit=>`<button class="day-event-name ${eventColor(hit)} ${hit.kind==='alternative'?'alternative':''}" data-event-id="${escapeHTML(hit.id)}">${escapeHTML(hit.title)}</button>`).join('')}</div>`;
+
   }
-  return `<article class="month" id="month-${m+1}" aria-label="${monthNames[m]} ${year}"><div class="month-header"><button class="month-title" data-month="${m}" aria-label="${monthNames[m]} ${year} in Monatsansicht öffnen">${monthNames[m]}</button>${events.length?`<span class="month-count">${events.length} ${events.length===1?'Plan':'Pläne'}</span>`:''}</div><div class="weekdays" aria-hidden="true">${['Mo','Di','Mi','Do','Fr','Sa','So'].map((day,index)=>`<span class="weekday ${index>4?'weekend':''}">${day}</span>`).join('')}</div><div class="days">${days}</div><div class="month-events">${events.map(eventRow).join('')||'<p class="no-events">Keine Pläne</p>'}</div></article>`;
+  return `<article class="month" id="month-${m+1}" aria-label="${monthNames[m]} ${year}"><div class="month-header"><button class="month-title" data-month="${m}" aria-label="${monthNames[m]} ${year} in Monatsansicht öffnen">${monthNames[m]}</button>${events.length?`<span class="month-count">${events.length} ${events.length===1?'Plan':'Pläne'}</span>`:''}</div><div class="weekdays" aria-hidden="true">${['Mo','Di','Mi','Do','Fr','Sa','So'].map((day,index)=>`<span class="weekday ${index>4?'weekend':''}">${day}</span>`).join('')}</div><div class="days" style="--range-lanes:${laneCount}">${days}</div><div class="month-events">${events.map(eventRow).join('')||'<p class="no-events">Keine Pläne</p>'}</div></article>`;
 }
 function render(){
   $('#period-label').textContent=view==='year'?year:`${monthNames[month]} ${year}`;
+  const legendEvents=[...new Map(visibleEvents().map(event=>[event.experienceId,event])).values()];$('.legend').innerHTML=legendEvents.map(event=>`<span><i class="range-swatch ${eventColor(event)}" aria-hidden="true"></i>${escapeHTML(event.title)}</span>`).join('');
   $('#calendar').classList.toggle('month-view',view==='month');$('#calendar').setAttribute('aria-label',`${view==='year'?'Jahreskalender':'Monatskalender'} ${view==='year'?'':monthNames[month]+' '}${year}`);
   $('#calendar').innerHTML=(view==='year'?Array.from({length:12},(_,i)=>i):[month]).map(monthHTML).join('');
-  $('#previous').setAttribute('aria-label',view==='year'?'Vorheriges Jahr':'Vorheriger Monat');$('#next').setAttribute('aria-label',view==='year'?'Nächstes Jahr':'Nächster Monat');
+  $('.navigation').hidden=view==='year';$('#previous').disabled=month===0;$('#next').disabled=month===11;
   document.querySelectorAll('[data-view]').forEach(button=>{const active=button.dataset.view===view;button.classList.toggle('active',active);button.setAttribute('aria-pressed',String(active));});
   $('#results').textContent=`${visibleEvents().filter(e=>e.start.startsWith(String(year))||e.end.startsWith(String(year))).length} Zeitfenster im Kalender ${year}${query?' für '+query:''}`;
   const flexible=year===2027?(snapshot.flexibleEvents||[]).filter(e=>`${e.title} ${e.window}`.toLocaleLowerCase('de').includes(query)):[];
@@ -64,8 +70,8 @@ document.addEventListener('click',event=>{
   const detail=event.target.closest('[data-detail]');if(detail)openDetail(detail.dataset.detail,detail);
 });
 document.querySelectorAll('[data-view]').forEach(button=>button.addEventListener('click',()=>{view=button.dataset.view;render();}));
-function navigate(direction){if(view==='year')year+=direction;else{month+=direction;if(month<0){month=11;year--;}if(month>11){month=0;year++;}}render();}
-$('#previous').addEventListener('click',()=>navigate(-1));$('#next').addEventListener('click',()=>navigate(1));$('#reset-year').addEventListener('click',()=>{year=2027;month=0;render();});
+function navigate(direction){if(view!=='month')return;month=Math.max(0,Math.min(11,month+direction));render();}
+$('#previous').addEventListener('click',()=>navigate(-1));$('#next').addEventListener('click',()=>navigate(1));
 $('#alternatives').addEventListener('change',event=>{showAlternatives=event.target.checked;render();});
 $('#search').addEventListener('input',event=>{query=event.target.value.trim().toLocaleLowerCase('de');render();});
 fetch('data/source-pages.json',{cache:'no-cache'}).then(response=>{if(!response.ok)throw new Error('Content unavailable');return response.json();}).then(data=>{

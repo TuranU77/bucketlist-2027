@@ -28,6 +28,7 @@ for(const event of data.calendarEvents){
   }
   assert(event.start<=event.end,'Calendar range is reversed');
   assert(['primary','alternative'].includes(event.kind),'Unknown calendar event kind');
+  if(event.color)assert(['violet','green','blue','orange','pink','teal'].includes(event.color),'Unsupported range color');
 }
 for(const event of data.flexibleEvents||[])assert(ids.has(event.experienceId),'Flexible item has no experience');
 const html=await readFile('index.html','utf8');

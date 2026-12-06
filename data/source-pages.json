@@ -351,7 +351,8 @@
       "end": "2027-03-18",
       "time": "19:30",
       "kind": "primary",
-      "status": "Kandidat"
+      "status": "Kandidat",
+      "color": "blue"
     },
     {
       "id": "nordart-main",
@@ -361,7 +362,8 @@
       "end": "2027-06-12",
       "time": "11:00",
       "kind": "primary",
-      "status": "Vorgemerkt"
+      "status": "Vorgemerkt",
+      "color": "violet"
     },
     {
       "id": "nordart-alt",
@@ -370,7 +372,8 @@
       "start": "2027-06-20",
       "end": "2027-06-20",
       "kind": "alternative",
-      "status": "Alternative"
+      "status": "Alternative",
+      "color": "violet"
     },
     {
       "id": "documenta-main",
@@ -379,7 +382,8 @@
       "start": "2027-07-23",
       "end": "2027-07-25",
       "kind": "primary",
-      "status": "Planungsfenster"
+      "status": "Planungsfenster",
+      "color": "orange"
     },
     {
       "id": "documenta-alt",
@@ -388,7 +392,8 @@
       "start": "2027-07-09",
       "end": "2027-07-11",
       "kind": "alternative",
-      "status": "Alternative"
+      "status": "Alternative",
+      "color": "orange"
     },
     {
       "id": "dolomiten-main",
@@ -397,7 +402,8 @@
       "start": "2027-09-05",
       "end": "2027-09-12",
       "kind": "primary",
-      "status": "Planungsfenster"
+      "status": "Planungsfenster",
+      "color": "green"
     },
     {
       "id": "dolomiten-alt",
@@ -406,7 +412,8 @@
       "start": "2027-08-22",
       "end": "2027-08-29",
       "kind": "alternative",
-      "status": "Alternative"
+      "status": "Alternative",
+      "color": "green"
     },
     {
       "id": "filmtage-main",
@@ -415,7 +422,8 @@
       "start": "2027-11-06",
       "end": "2027-11-06",
       "kind": "primary",
-      "status": "Vorläufig"
+      "status": "Vorläufig",
+      "color": "pink"
     },
     {
       "id": "filmtage-alt",
@@ -424,7 +432,8 @@
       "start": "2027-11-07",
       "end": "2027-11-07",
       "kind": "alternative",
-      "status": "Alternative"
+      "status": "Alternative",
+      "color": "pink"
     }
   ],
   "flexibleEvents": [
