@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-06T21:04:16.030Z",
+  "syncedAt": "2026-12-06T22:50:31.480055+00:00",
   "pages": [
     {
       "id": "page_7da21e14c7ec8191b3f186f713cf6b41",
@@ -8,6 +8,74 @@
       "updatedAt": "2026-12-06T18:52:57.852523Z",
       "sequence": 26,
       "blocks": [
+        {
+          "id": "public-hito-steyerl-heading",
+          "markdown": "# Januar: Hito Steyerl – Deine Mudda macht Show"
+        },
+        {
+          "id": "public-hito-steyerl-detail-1",
+          "markdown": "**Donnerstag, 7. Januar 2027 · 18–21 Uhr (Europe/Berlin).** Vorgemerkt, nicht gebucht. Hito Steyerl – Deine Mudda macht Show in den Deichtorhallen, Halle für aktuelle Kunst, Hamburg."
+        },
+        {
+          "id": "public-hito-steyerl-detail-2",
+          "markdown": "Rauminstallationen über Bilder, Macht und Algorithmen. **Langer Donnerstag: Eintritt frei.**"
+        },
+        {
+          "id": "public-hito-steyerl-detail-3",
+          "markdown": "[Ausstellung bei den Deichtorhallen](https://www.deichtorhallen.de/de/ausstellungen/hito-steyerl/) · [Besuch der Halle für aktuelle Kunst](https://www.deichtorhallen.de/de/besuch/besuch-halle-fuer-aktuelle-kunst/)"
+        },
+        {
+          "id": "public-stabi-kubanische-posterkunst-heading",
+          "markdown": "# Januar: Die Revolution plakatieren – Kubanische Posterkunst der 1960er und 1970er"
+        },
+        {
+          "id": "public-stabi-kubanische-posterkunst-detail-1",
+          "markdown": "**Flexibler Besuchsvorschlag: Samstag, 9. Januar 2027, ca. 15 Uhr (Europe/Berlin).** Vorgemerkt, nicht gebucht. Das Datum ist kein fester Veranstaltungstermin und kann verschoben werden."
+        },
+        {
+          "id": "public-stabi-kubanische-posterkunst-detail-2",
+          "markdown": "**Die Revolution plakatieren – Kubanische Posterkunst der 1960er und 1970er**, Stabi am Dammtor. Grafische Poster aus Zeitschriftenbeilagen. **Eintritt frei.**"
+        },
+        {
+          "id": "public-stabi-kubanische-posterkunst-detail-3",
+          "markdown": "[Ausstellung im Stabi-Blog](https://blog.sub.uni-hamburg.de/?p=43461)"
+        },
+        {
+          "id": "public-powerpoint-karaoke-haus73-heading",
+          "markdown": "# Januar: PowerPoint-Karaoke im Haus 73"
+        },
+        {
+          "id": "public-powerpoint-karaoke-haus73-detail-1",
+          "markdown": "**Dienstag, 19. Januar 2027 · 20–22 Uhr (Europe/Berlin).** Vorgemerkt, nicht gebucht. PowerPoint-Karaoke im Haus 73, Schulterblatt 73, Hamburg."
+        },
+        {
+          "id": "public-powerpoint-karaoke-haus73-detail-2",
+          "markdown": "Unbekannte Folien live improvisieren. **Einlass: 19:15 Uhr. Eintritt: 10 € im Vorverkauf / 12 € an der Abendkasse.**"
+        },
+        {
+          "id": "public-powerpoint-karaoke-haus73-detail-3",
+          "markdown": "[Programm im Haus 73](https://www.dreiundsiebzig.de/programm/2027-01-19-powerpoint-karaoke)"
+        },
+        {
+          "id": "public-re-remembering-sootboern-heading",
+          "markdown": "# Januar: Re-remembering! · Bojana Fužinato Stamenković"
+        },
+        {
+          "id": "public-re-remembering-sootboern-detail-1",
+          "markdown": "**Samstag, 30. Januar 2027 · ab 15 Uhr (Europe/Berlin).** Vorgemerkt, nicht gebucht. Re-remembering! von Bojana Fužinato Stamenković im Künstlerhaus Sootbörn, Niendorf."
+        },
+        {
+          "id": "public-re-remembering-sootboern-detail-2",
+          "markdown": "Bestickter Teppich und traditionelle Webmuster. **Eintrittspreis nicht angegeben.**"
+        },
+        {
+          "id": "public-re-remembering-sootboern-detail-3",
+          "markdown": "**Weitere Besuchsinformationen:** Eröffnung am Freitag, 29. Januar, um 19 Uhr. Alternative Besuchszeiten samstags und sonntags 15–18 Uhr bis 14. Februar 2027. Diese Zeiten sind nur Informationen, keine zusätzlichen vorgemerkten Termine."
+        },
+        {
+          "id": "public-re-remembering-sootboern-detail-4",
+          "markdown": "[Ausstellung im Künstlerhaus Sootbörn](https://kuenstlerhaus-sootboern.de/re-remembering/)"
+        },
         {
           "id": "85848e7e-d248-4921-9c1d-030c227cdf4c",
           "markdown": "# Juni: NordArt in Büdelsdorf"
@@ -340,6 +408,58 @@
       "art": "film",
       "word": "Licht.<br>Spiel.",
       "description": "Eine Doku, ein nordischer Spielfilm, dazwischen Altstadt. Ein kleiner Ausflug in andere Welten."
+    },
+    {
+      "match": "Januar: Hito Steyerl – Deine Mudda macht Show",
+      "id": "hito-steyerl",
+      "title": "Hito Steyerl – Deine Mudda macht Show",
+      "place": "Deichtorhallen · Halle für aktuelle Kunst, Hamburg",
+      "category": "Kunst & Kultur",
+      "month": 1,
+      "date": "7. Januar 2027 · 18–21 Uhr",
+      "status": "Vorgemerkt · nicht gebucht",
+      "art": "kunst",
+      "word": "",
+      "description": "Rauminstallationen über Bilder, Macht und Algorithmen. Langer Donnerstag, Eintritt frei."
+    },
+    {
+      "match": "Januar: Die Revolution plakatieren – Kubanische Posterkunst der 1960er und 1970er",
+      "id": "stabi-kubanische-posterkunst",
+      "title": "Die Revolution plakatieren – Kubanische Posterkunst der 1960er und 1970er",
+      "place": "Stabi am Dammtor, Hamburg",
+      "category": "Kunst & Kultur",
+      "month": 1,
+      "date": "9. Januar 2027 · ca. 15 Uhr · flexibler Besuchsvorschlag",
+      "status": "Flexibler Besuchsvorschlag · vorgemerkt, nicht gebucht",
+      "art": "kunst",
+      "word": "",
+      "description": "Grafische Poster aus Zeitschriftenbeilagen. Eintritt frei; der 9. Januar ist ein flexibler Besuchsvorschlag."
+    },
+    {
+      "match": "Januar: PowerPoint-Karaoke im Haus 73",
+      "id": "powerpoint-karaoke-haus73",
+      "title": "PowerPoint-Karaoke im Haus 73",
+      "place": "Haus 73 · Schulterblatt 73, Hamburg",
+      "category": "Kunst & Kultur",
+      "month": 1,
+      "date": "19. Januar 2027 · 20–22 Uhr",
+      "status": "Vorgemerkt · nicht gebucht",
+      "art": "kunst",
+      "word": "",
+      "description": "Unbekannte Folien live improvisieren. Einlass 19:15 Uhr, 10 € VVK / 12 € AK."
+    },
+    {
+      "match": "Januar: Re-remembering! · Bojana Fužinato Stamenković",
+      "id": "re-remembering-sootboern",
+      "title": "Re-remembering! · Bojana Fužinato Stamenković",
+      "place": "Künstlerhaus Sootbörn · Niendorf, Hamburg",
+      "category": "Kunst & Kultur",
+      "month": 1,
+      "date": "30. Januar 2027 · ab 15 Uhr",
+      "status": "Vorgemerkt · nicht gebucht",
+      "art": "kunst",
+      "word": "",
+      "description": "Bestickter Teppich und traditionelle Webmuster im Künstlerhaus Sootbörn. Eintrittspreis nicht angegeben."
     }
   ],
   "calendarEvents": [
@@ -433,6 +553,54 @@
       "end": "2027-11-07",
       "kind": "alternative",
       "status": "Alternative",
+      "color": "pink"
+    },
+    {
+      "id": "hito-steyerl-2027",
+      "experienceId": "hito-steyerl",
+      "title": "Hito Steyerl",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "time": "18:00–21:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "primary",
+      "status": "Vorgemerkt · nicht gebucht",
+      "color": "violet"
+    },
+    {
+      "id": "stabi-kubanische-posterkunst-2027",
+      "experienceId": "stabi-kubanische-posterkunst",
+      "title": "Kubanische Posterkunst",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "time": "ca. 15:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "primary",
+      "status": "Flexibler Besuchsvorschlag · vorgemerkt, nicht gebucht",
+      "color": "orange"
+    },
+    {
+      "id": "powerpoint-karaoke-haus73-2027",
+      "experienceId": "powerpoint-karaoke-haus73",
+      "title": "PowerPoint-Karaoke",
+      "start": "2027-01-19",
+      "end": "2027-01-19",
+      "time": "20:00–22:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "primary",
+      "status": "Vorgemerkt · nicht gebucht",
+      "color": "blue"
+    },
+    {
+      "id": "re-remembering-sootboern-2027",
+      "experienceId": "re-remembering-sootboern",
+      "title": "Re-remembering!",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "time": "ab 15:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "primary",
+      "status": "Vorgemerkt · nicht gebucht",
       "color": "pink"
     }
   ],
