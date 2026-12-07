@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-07T13:59:01.509421+00:00",
+  "syncedAt": "2026-12-07T17:00:55.275463Z",
   "pages": [
     {
       "id": "page_7da21e14c7ec8191b3f186f713cf6b41",
@@ -290,7 +290,7 @@
         },
         {
           "id": "public-liether-kalkgrube-detail-2",
-          "markdown": "Liether Kalkgrube in Klein Nordende, Zugang Heideweg 14. Ca. **1,7 km Rundweg** mit Blick auf die rot-grauen Gesteinsschichten."
+          "markdown": "Liether Kalkgrube in Klein Nordende. Start am **Besucherparkplatz, Zufahrt über Langengang** (vom Heideweg abbiegen). Ca. **1,7 km Rundweg** mit Blick auf die rot-grauen Gesteinsschichten. [Zufahrt zum Besucherparkplatz](https://www.ggh.uni-hamburg.de/tagesexkursion-nationaler-geotop-liether-kalkgrube/)"
         },
         {
           "id": "public-liether-kalkgrube-detail-3",
@@ -359,6 +359,230 @@
         {
           "id": "public-ith-felsklettern-juni-2027-detail-3",
           "markdown": "[Vogelschutz bei der IG Klettern Niedersachsen](https://ig-klettern-niedersachsen.de/vogelschutz/)"
+        },
+        {
+          "id": "public-besenhorster-sandberge-2027-04-17-heading",
+          "markdown": "# 2027-04-17: Besenhorster Sandberge"
+        },
+        {
+          "id": "public-besenhorster-sandberge-2027-04-17-detail-1",
+          "markdown": "**Samstag, 17. April 2027 · ca. 13 Uhr (Europe/Berlin).** Flexible Vormerkung, nicht gebucht. **Alternative: Sonntag, 18. April.**"
+        },
+        {
+          "id": "public-besenhorster-sandberge-2027-04-17-detail-2",
+          "markdown": "**5,1 km / etwa 1½ Stunden Rundweg** ab Parkplatz Am Schleusenkanal, Geesthacht. Sanddünen, lichte Kiefern und sichtbare Fabrikreste am Weg."
+        },
+        {
+          "id": "public-besenhorster-sandberge-2027-04-17-detail-3",
+          "markdown": "[Wanderweg Besenhorster Sandberge](https://www.geesthacht-tourismus.de/tour/wanderweg-besenhorster-sandberge)"
+        },
+        {
+          "id": "public-estetal-alte-burg-2027-05-08-heading",
+          "markdown": "# 2027-05-08: Estetal zur Alten Burg"
+        },
+        {
+          "id": "public-estetal-alte-burg-2027-05-08-detail-1",
+          "markdown": "**Samstag, 8. Mai 2027 · ca. 13 Uhr (Europe/Berlin).** Flexible Vormerkung, nicht gebucht. **Alternative: Sonntag, 9. Mai.**"
+        },
+        {
+          "id": "public-estetal-alte-burg-2027-05-08-detail-2",
+          "markdown": "**Ca. 5 km / 1¼–1½ Stunden hin und zurück** ab Schulparkplatz Am Stinnberg, Hollenstedt. Auf dem ausgeschilderten Estewanderweg zum Ringwall der Alten Burg und zurück."
+        },
+        {
+          "id": "public-estetal-alte-burg-2027-05-08-detail-3",
+          "markdown": "[Der Estewanderweg beim Heimatverein Estetal](https://www.heimatverein-estetal.de/der-estewanderweg-zwischen-botersheim-und-moisburg/)"
+        },
+        {
+          "id": "public-hahnheide-langer-otto-2027-10-23-heading",
+          "markdown": "# 2027-10-23: Hahnheide und Langer Otto"
+        },
+        {
+          "id": "public-hahnheide-langer-otto-2027-10-23-detail-1",
+          "markdown": "**Samstag, 23. Oktober 2027 · ca. 13 Uhr (Europe/Berlin).** Flexible Vormerkung, nicht gebucht. **Alternative: Sonntag, 24. Oktober.**"
+        },
+        {
+          "id": "public-hahnheide-langer-otto-2027-10-23-detail-2",
+          "markdown": "**Ca. 5 km / etwa 1½ Stunden Wald-Runde** ab Waldparkplatz Hasenberg, 22929 Hamfelde. Aussichtsturm „Langer Otto“ optional; Zugang wetter- und zustandsabhängig."
+        },
+        {
+          "id": "public-hahnheide-langer-otto-2027-10-23-detail-3",
+          "markdown": "[Wald-Runde in der Hahnheide](https://umlandscout.de/ort/hahnheide/) · [Langer Otto bei Tourismus Stormarn](https://tourismus-stormarn.de/de/naturerlebnis/aussichtsturm-langer-otto--6)"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-01-07-heading",
+          "markdown": "# 2027-01-07: Kunsthalle gratis"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-01-07-detail-1",
+          "markdown": "**2027-01-07 · 18–21 Uhr (Europe/Berlin).** Fester öffentlicher Gratisabend. Zeitfenster statt Pflichtstart; nichts gebucht."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-01-07-detail-2",
+          "markdown": "Eintritt in Sammlung und Ausstellungen für alle frei. Kein Ticket nötig."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-01-07-detail-3",
+          "markdown": "[Offizielle Gratisabende der Hamburger Kunsthalle](https://www.hamburger-kunsthalle.de/de/der-erste-donnerstag-geht-auf-uns)"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-02-04-heading",
+          "markdown": "# 2027-02-04: Kunsthalle gratis"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-02-04-detail-1",
+          "markdown": "**2027-02-04 · 18–21 Uhr (Europe/Berlin).** Fester öffentlicher Gratisabend. Zeitfenster statt Pflichtstart; nichts gebucht."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-02-04-detail-2",
+          "markdown": "Eintritt in Sammlung und Ausstellungen für alle frei. Kein Ticket nötig."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-02-04-detail-3",
+          "markdown": "[Offizielle Gratisabende der Hamburger Kunsthalle](https://www.hamburger-kunsthalle.de/de/der-erste-donnerstag-geht-auf-uns)"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-03-04-heading",
+          "markdown": "# 2027-03-04: Kunsthalle gratis"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-03-04-detail-1",
+          "markdown": "**2027-03-04 · 18–21 Uhr (Europe/Berlin).** Fester öffentlicher Gratisabend. Zeitfenster statt Pflichtstart; nichts gebucht."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-03-04-detail-2",
+          "markdown": "Eintritt in Sammlung und Ausstellungen für alle frei. Kein Ticket nötig."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-03-04-detail-3",
+          "markdown": "[Offizielle Gratisabende der Hamburger Kunsthalle](https://www.hamburger-kunsthalle.de/de/der-erste-donnerstag-geht-auf-uns)"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-04-01-heading",
+          "markdown": "# 2027-04-01: Kunsthalle gratis"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-04-01-detail-1",
+          "markdown": "**2027-04-01 · 18–21 Uhr (Europe/Berlin).** Fester öffentlicher Gratisabend. Zeitfenster statt Pflichtstart; nichts gebucht."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-04-01-detail-2",
+          "markdown": "Eintritt in Sammlung und Ausstellungen für alle frei. Kein Ticket nötig."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-04-01-detail-3",
+          "markdown": "[Offizielle Gratisabende der Hamburger Kunsthalle](https://www.hamburger-kunsthalle.de/de/der-erste-donnerstag-geht-auf-uns)"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-06-03-heading",
+          "markdown": "# 2027-06-03: Kunsthalle gratis"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-06-03-detail-1",
+          "markdown": "**2027-06-03 · 18–21 Uhr (Europe/Berlin).** Fester öffentlicher Gratisabend. Zeitfenster statt Pflichtstart; nichts gebucht."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-06-03-detail-2",
+          "markdown": "Eintritt in Sammlung und Ausstellungen für alle frei. Kein Ticket nötig."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-06-03-detail-3",
+          "markdown": "[Offizielle Gratisabende der Hamburger Kunsthalle](https://www.hamburger-kunsthalle.de/de/der-erste-donnerstag-geht-auf-uns)"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-07-01-heading",
+          "markdown": "# 2027-07-01: Kunsthalle gratis"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-07-01-detail-1",
+          "markdown": "**2027-07-01 · 18–21 Uhr (Europe/Berlin).** Fester öffentlicher Gratisabend. Zeitfenster statt Pflichtstart; nichts gebucht."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-07-01-detail-2",
+          "markdown": "Eintritt in Sammlung und Ausstellungen für alle frei. Kein Ticket nötig."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-07-01-detail-3",
+          "markdown": "[Offizielle Gratisabende der Hamburger Kunsthalle](https://www.hamburger-kunsthalle.de/de/der-erste-donnerstag-geht-auf-uns)"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-08-05-heading",
+          "markdown": "# 2027-08-05: Kunsthalle gratis"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-08-05-detail-1",
+          "markdown": "**2027-08-05 · 18–21 Uhr (Europe/Berlin).** Fester öffentlicher Gratisabend. Zeitfenster statt Pflichtstart; nichts gebucht."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-08-05-detail-2",
+          "markdown": "Eintritt in Sammlung und Ausstellungen für alle frei. Kein Ticket nötig."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-08-05-detail-3",
+          "markdown": "[Offizielle Gratisabende der Hamburger Kunsthalle](https://www.hamburger-kunsthalle.de/de/der-erste-donnerstag-geht-auf-uns)"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-09-02-heading",
+          "markdown": "# 2027-09-02: Kunsthalle gratis"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-09-02-detail-1",
+          "markdown": "**2027-09-02 · 18–21 Uhr (Europe/Berlin).** Fester öffentlicher Gratisabend. Zeitfenster statt Pflichtstart; nichts gebucht."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-09-02-detail-2",
+          "markdown": "Eintritt in Sammlung und Ausstellungen für alle frei. Kein Ticket nötig."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-09-02-detail-3",
+          "markdown": "[Offizielle Gratisabende der Hamburger Kunsthalle](https://www.hamburger-kunsthalle.de/de/der-erste-donnerstag-geht-auf-uns)"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-10-07-heading",
+          "markdown": "# 2027-10-07: Kunsthalle gratis"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-10-07-detail-1",
+          "markdown": "**2027-10-07 · 18–21 Uhr (Europe/Berlin).** Fester öffentlicher Gratisabend. Zeitfenster statt Pflichtstart; nichts gebucht."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-10-07-detail-2",
+          "markdown": "Eintritt in Sammlung und Ausstellungen für alle frei. Kein Ticket nötig."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-10-07-detail-3",
+          "markdown": "[Offizielle Gratisabende der Hamburger Kunsthalle](https://www.hamburger-kunsthalle.de/de/der-erste-donnerstag-geht-auf-uns)"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-11-04-heading",
+          "markdown": "# 2027-11-04: Kunsthalle gratis"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-11-04-detail-1",
+          "markdown": "**2027-11-04 · 18–21 Uhr (Europe/Berlin).** Fester öffentlicher Gratisabend. Zeitfenster statt Pflichtstart; nichts gebucht."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-11-04-detail-2",
+          "markdown": "Eintritt in Sammlung und Ausstellungen für alle frei. Kein Ticket nötig."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-11-04-detail-3",
+          "markdown": "[Offizielle Gratisabende der Hamburger Kunsthalle](https://www.hamburger-kunsthalle.de/de/der-erste-donnerstag-geht-auf-uns)"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-12-02-heading",
+          "markdown": "# 2027-12-02: Kunsthalle gratis"
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-12-02-detail-1",
+          "markdown": "**2027-12-02 · 18–21 Uhr (Europe/Berlin).** Fester öffentlicher Gratisabend. Zeitfenster statt Pflichtstart; nichts gebucht."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-12-02-detail-2",
+          "markdown": "Eintritt in Sammlung und Ausstellungen für alle frei. Kein Ticket nötig."
+        },
+        {
+          "id": "public-kunsthalle-gratis-2027-12-02-detail-3",
+          "markdown": "[Offizielle Gratisabende der Hamburger Kunsthalle](https://www.hamburger-kunsthalle.de/de/der-erste-donnerstag-geht-auf-uns)"
         }
       ]
     },
@@ -484,7 +708,13 @@
       "status": "Vorgemerkt",
       "art": "kunst",
       "word": "Kunst.",
-      "description": "Zwischen Carlshütte und Skulpturenpark. Ein Tag für große Kunst und neue Perspektiven."
+      "description": "Zwischen Carlshütte und Skulpturenpark. Ein Tag für große Kunst und neue Perspektiven.",
+      "locations": [
+        {
+          "label": "Eingang Nord · Vorwerksallee, Büdelsdorf",
+          "query": "NordArt Eingang Nord, Vorwerksallee, Büdelsdorf"
+        }
+      ]
     },
     {
       "match": "Juli:",
@@ -498,7 +728,13 @@
       "art": "documenta",
       "word": "d16",
       "description": "Ein Wochenende zeitgenössische Kunst. Zwei Ausstellungstage, zwei Nächte und Zeit zum Entdecken.",
-      "listCategory": "Reisen"
+      "listCategory": "Reisen",
+      "locations": [
+        {
+          "label": "Welcome Center · Friedrichsplatz 19, Kassel",
+          "query": "documenta Welcome Center, Friedrichsplatz 19, Kassel"
+        }
+      ]
     },
     {
       "match": "September:",
@@ -512,7 +748,13 @@
       "art": "berge",
       "word": "",
       "description": "Sechs Bergtage, fünf Hüttennächte. Vajolet-Türme, stille Hochtäler und ein optionaler 3.000er.",
-      "listCategory": "Reisen"
+      "listCategory": "Reisen",
+      "locations": [
+        {
+          "label": "Region Rosengarten · Schlern · Einstieg offen",
+          "query": "Rosengarten Schlern Dolomiten"
+        }
+      ]
     },
     {
       "match": "Flexibel:",
@@ -531,7 +773,13 @@
       "status": "Flexibel · 2 Besuche",
       "art": "wissen",
       "word": "",
-      "description": "Neue Astronomie mit Tiefgang. Im Frühjahr ein erster KosmoTalk-Kandidat, im Herbst Raum für eine echte Neuheit."
+      "description": "Neue Astronomie mit Tiefgang. Im Frühjahr ein erster KosmoTalk-Kandidat, im Herbst Raum für eine echte Neuheit.",
+      "locations": [
+        {
+          "label": "Planetarium Hamburg · Linnering 1",
+          "query": "Planetarium Hamburg, Linnering 1, Hamburg"
+        }
+      ]
     },
     {
       "match": "Hamburg Stealers:",
@@ -544,7 +792,13 @@
       "status": "Termine ausstehend",
       "art": "sport",
       "word": "",
-      "description": "Stealers-Heimspiele der ersten Mannschaft. Datum, Uhrzeit und Gegner kommen mit dem offiziellen Spielplan."
+      "description": "Stealers-Heimspiele der ersten Mannschaft. Datum, Uhrzeit und Gegner kommen mit dem offiziellen Spielplan.",
+      "locations": [
+        {
+          "label": "Jackie Robinson Ballpark · Langenhorst 4, Hamburg",
+          "query": "Jackie Robinson Ballpark, Langenhorst 4, Hamburg"
+        }
+      ]
     },
     {
       "match": "November:",
@@ -557,7 +811,13 @@
       "status": "Vorläufig",
       "art": "film",
       "word": "Licht.<br>Spiel.",
-      "description": "Eine Doku, ein nordischer Spielfilm, dazwischen Altstadt. Ein kleiner Ausflug in andere Welten."
+      "description": "Eine Doku, ein nordischer Spielfilm, dazwischen Altstadt. Ein kleiner Ausflug in andere Welten.",
+      "locations": [
+        {
+          "label": "Lübeck · Stadt, Kino noch offen",
+          "query": "Lübeck"
+        }
+      ]
     },
     {
       "match": "Januar: Hito Steyerl – Deine Mudda macht Show",
@@ -570,7 +830,13 @@
       "status": "Vorgemerkt · nicht gebucht",
       "art": "kunst",
       "word": "",
-      "description": "Rauminstallationen über Bilder, Macht und Algorithmen. Langer Donnerstag, Eintritt frei."
+      "description": "Rauminstallationen über Bilder, Macht und Algorithmen. Langer Donnerstag, Eintritt frei.",
+      "locations": [
+        {
+          "label": "Deichtorhallen · Halle für aktuelle Kunst, Hamburg",
+          "query": "Deichtorhallen Halle für aktuelle Kunst, Hamburg"
+        }
+      ]
     },
     {
       "match": "Januar: Die Revolution plakatieren – Kubanische Posterkunst der 1960er und 1970er",
@@ -583,7 +849,13 @@
       "status": "Flexibler Besuchsvorschlag · vorgemerkt, nicht gebucht",
       "art": "kunst",
       "word": "",
-      "description": "Grafische Poster aus Zeitschriftenbeilagen. Eintritt frei; der 9. Januar ist ein flexibler Besuchsvorschlag."
+      "description": "Grafische Poster aus Zeitschriftenbeilagen. Eintritt frei; der 9. Januar ist ein flexibler Besuchsvorschlag.",
+      "locations": [
+        {
+          "label": "Stabi am Dammtor · Hamburg",
+          "query": "Staats- und Universitätsbibliothek Hamburg am Dammtor"
+        }
+      ]
     },
     {
       "match": "Januar: PowerPoint-Karaoke im Haus 73",
@@ -596,7 +868,13 @@
       "status": "Vorgemerkt · nicht gebucht",
       "art": "kunst",
       "word": "",
-      "description": "Unbekannte Folien live improvisieren. Einlass 19:15 Uhr, 10 € VVK / 12 € AK."
+      "description": "Unbekannte Folien live improvisieren. Einlass 19:15 Uhr, 10 € VVK / 12 € AK.",
+      "locations": [
+        {
+          "label": "Haus 73 · Schulterblatt 73, Hamburg",
+          "query": "Haus 73, Schulterblatt 73, Hamburg"
+        }
+      ]
     },
     {
       "match": "Januar: Re-remembering! · Bojana Fužinato Stamenković",
@@ -609,7 +887,13 @@
       "status": "Vorgemerkt · nicht gebucht",
       "art": "kunst",
       "word": "",
-      "description": "Bestickter Teppich und traditionelle Webmuster im Künstlerhaus Sootbörn. Eintrittspreis nicht angegeben."
+      "description": "Bestickter Teppich und traditionelle Webmuster im Künstlerhaus Sootbörn. Eintrittspreis nicht angegeben.",
+      "locations": [
+        {
+          "label": "Künstlerhaus Sootbörn · Hamburg-Niendorf",
+          "query": "Künstlerhaus Sootbörn, Hamburg Niendorf"
+        }
+      ]
     },
     {
       "id": "schmiedekurs-karlshoehe",
@@ -622,7 +906,13 @@
       "description": "Schmiedekurs auf Gut Karlshöhe. 338 € inklusive Material; Plätze nur auf Anfrage.",
       "match": "März: Schmiedekurs auf Gut Karlshöhe",
       "art": "kunst",
-      "word": ""
+      "word": "",
+      "locations": [
+        {
+          "label": "Gut Karlshöhe · Karlshöhe 60d, Hamburg",
+          "query": "Gut Karlshöhe, Karlshöhe 60d, Hamburg"
+        }
+      ]
     },
     {
       "id": "tag-zu-zweit-juni",
@@ -636,7 +926,9 @@
       "match": "26. Juni: Ein Tag zu zweit",
       "art": "kunst",
       "word": "",
-      "listCategory": "Freizeit"
+      "listCategory": "Freizeit",
+      "locations": [],
+      "replanEligible": true
     },
     {
       "id": "tag-zu-zweit-juli",
@@ -650,7 +942,9 @@
       "match": "17. Juli: Ein Tag zu zweit",
       "art": "kunst",
       "word": "",
-      "listCategory": "Freizeit"
+      "listCategory": "Freizeit",
+      "locations": [],
+      "replanEligible": true
     },
     {
       "id": "wattwandern-oland",
@@ -663,12 +957,28 @@
       "description": "Geführter Ausflug zu Fuß hin und zurück. Optional eine Nacht auf Oland mit Rückfahrt per Gastgeber-Lore.",
       "match": "August: Wattwanderung nach Hallig Oland",
       "art": "kunst",
-      "word": ""
+      "word": "",
+      "locations": [
+        {
+          "label": "Treffpunkt: Strandparkplatz neben Am Badedeich 11, Dagebüll",
+          "query": "Strandparkplatz, Am Badedeich 11, Dagebüll"
+        },
+        {
+          "label": "Ziel: Hallig Oland",
+          "query": "Hallig Oland"
+        },
+        {
+          "label": "Optionale Übernachtung: Langhaus Aussichtsreich · Hallig Oland",
+          "query": "Langhaus Aussichtsreich, Hallig Oland"
+        }
+      ],
+      "replanEligible": true,
+      "dateMode": "window"
     },
     {
       "id": "liether-kalkgrube",
       "title": "Liether Kalkgrube",
-      "place": "Heideweg 14 · Klein Nordende",
+      "place": "Besucherparkplatz Liether Kalkgrube · Zufahrt Langengang, Klein Nordende",
       "month": 1,
       "date": "16. Januar 2027 · gegen 13 Uhr · flexibel",
       "description": "Ca. 1,7 km Rundweg mit Blick auf die rot-grauen Gesteinsschichten.",
@@ -676,7 +986,14 @@
       "status": "Flexible Vormerkung · nicht gebucht",
       "category": "Draußen",
       "art": "berge",
-      "word": ""
+      "word": "",
+      "locations": [
+        {
+          "label": "Start: Besucherparkplatz Liether Kalkgrube · Zufahrt über Langengang, Klein Nordende",
+          "query": "Besucherparkplatz Liether Kalkgrube, Langengang, Klein Nordende"
+        }
+      ],
+      "replanEligible": true
     },
     {
       "id": "hoeltigbaum",
@@ -689,7 +1006,14 @@
       "status": "Flexible Vormerkung · nicht gebucht",
       "category": "Draußen",
       "art": "berge",
-      "word": ""
+      "word": "",
+      "locations": [
+        {
+          "label": "Start: Haus der Wilden Weiden · Eichberg 63, Hamburg",
+          "query": "Haus der Wilden Weiden, Eichberg 63, Hamburg"
+        }
+      ],
+      "replanEligible": true
     },
     {
       "id": "ahrensburger-tunneltal",
@@ -702,7 +1026,14 @@
       "status": "Flexible Vormerkung · nicht gebucht",
       "category": "Draußen",
       "art": "berge",
-      "word": ""
+      "word": "",
+      "locations": [
+        {
+          "label": "Start: U1 Ahrensburg Ost",
+          "query": "U-Bahnhof Ahrensburg Ost"
+        }
+      ],
+      "replanEligible": true
     },
     {
       "id": "ith-felsklettern-mai-2027",
@@ -716,7 +1047,14 @@
       "category": "Draußen",
       "art": "berge",
       "word": "",
-      "listCategory": "Sport"
+      "listCategory": "Sport",
+      "locations": [
+        {
+          "label": "Gebiet Ith · Sektor und Zustieg offen",
+          "query": "Ith Niedersachsen"
+        }
+      ],
+      "replanEligible": true
     },
     {
       "id": "ith-felsklettern-juni-2027",
@@ -730,7 +1068,291 @@
       "category": "Draußen",
       "art": "berge",
       "word": "",
-      "listCategory": "Sport"
+      "listCategory": "Sport",
+      "locations": [
+        {
+          "label": "Gebiet Ith · Sektor und Zustieg offen",
+          "query": "Ith Niedersachsen"
+        }
+      ],
+      "replanEligible": true
+    },
+    {
+      "id": "besenhorster-sandberge-2027-04-17",
+      "match": "2027-04-17: Besenhorster Sandberge",
+      "title": "Besenhorster Sandberge",
+      "place": "Parkplatz Am Schleusenkanal, Geesthacht",
+      "category": "Draußen",
+      "month": 4,
+      "date": "17. April 2027 · ca. 13 Uhr · flexibel",
+      "status": "Flexible Vormerkung · nicht gebucht",
+      "art": "berge",
+      "word": "",
+      "description": "5,1 km / 1½ Std. Rundweg durch Dünen und lichte Kiefern.",
+      "locations": [
+        {
+          "label": "Start: Parkplatz Am Schleusenkanal, Geesthacht",
+          "query": "Parkplatz Am Schleusenkanal, Geesthacht"
+        }
+      ],
+      "replanEligible": true
+    },
+    {
+      "id": "estetal-alte-burg-2027-05-08",
+      "match": "2027-05-08: Estetal zur Alten Burg",
+      "title": "Estetal zur Alten Burg",
+      "place": "Schulparkplatz Am Stinnberg, Hollenstedt",
+      "category": "Draußen",
+      "month": 5,
+      "date": "8. Mai 2027 · ca. 13 Uhr · flexibel",
+      "status": "Flexible Vormerkung · nicht gebucht",
+      "art": "berge",
+      "word": "",
+      "description": "Ca. 5 km auf dem Estewanderweg zum Ringwall und zurück.",
+      "locations": [
+        {
+          "label": "Start: Schulparkplatz Am Stinnberg, Hollenstedt",
+          "query": "Schulparkplatz Am Stinnberg, Hollenstedt"
+        },
+        {
+          "label": "Ziel: Ringwall Alte Burg · Hollenstedt",
+          "query": "Alte Burg, Hollenstedt"
+        }
+      ],
+      "replanEligible": true
+    },
+    {
+      "id": "hahnheide-langer-otto-2027-10-23",
+      "match": "2027-10-23: Hahnheide und Langer Otto",
+      "title": "Hahnheide und Langer Otto",
+      "place": "Waldparkplatz Hasenberg, 22929 Hamfelde (Stormarn)",
+      "category": "Draußen",
+      "month": 10,
+      "date": "23. Oktober 2027 · ca. 13 Uhr · flexibel",
+      "status": "Flexible Vormerkung · nicht gebucht",
+      "art": "berge",
+      "word": "",
+      "description": "Ca. 5 km / 1½ Std. Wald-Runde; Aussichtsturm optional.",
+      "locations": [
+        {
+          "label": "Start: Waldparkplatz Hasenberg, 22929 Hamfelde (Stormarn)",
+          "query": "Waldparkplatz Hasenberg, 22929 Hamfelde (Stormarn)"
+        },
+        {
+          "label": "Optionales Ziel: Aussichtsturm Langer Otto · Hahnheide",
+          "query": "Aussichtsturm Langer Otto, Hahnheide"
+        }
+      ],
+      "replanEligible": true
+    },
+    {
+      "id": "kunsthalle-gratis-2027-01-07",
+      "match": "2027-01-07: Kunsthalle gratis",
+      "title": "Kunsthalle gratis",
+      "place": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+      "category": "Kunst & Kultur",
+      "month": 1,
+      "date": "7. Januar 2027 · 18–21 Uhr",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "art": "kunst",
+      "word": "",
+      "description": "Eintritt in Sammlung und Ausstellungen für alle frei; kein Ticket nötig.",
+      "locations": [
+        {
+          "label": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+          "query": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg"
+        }
+      ]
+    },
+    {
+      "id": "kunsthalle-gratis-2027-02-04",
+      "match": "2027-02-04: Kunsthalle gratis",
+      "title": "Kunsthalle gratis",
+      "place": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+      "category": "Kunst & Kultur",
+      "month": 2,
+      "date": "4. Februar 2027 · 18–21 Uhr",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "art": "kunst",
+      "word": "",
+      "description": "Eintritt in Sammlung und Ausstellungen für alle frei; kein Ticket nötig.",
+      "locations": [
+        {
+          "label": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+          "query": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg"
+        }
+      ]
+    },
+    {
+      "id": "kunsthalle-gratis-2027-03-04",
+      "match": "2027-03-04: Kunsthalle gratis",
+      "title": "Kunsthalle gratis",
+      "place": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+      "category": "Kunst & Kultur",
+      "month": 3,
+      "date": "4. März 2027 · 18–21 Uhr",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "art": "kunst",
+      "word": "",
+      "description": "Eintritt in Sammlung und Ausstellungen für alle frei; kein Ticket nötig.",
+      "locations": [
+        {
+          "label": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+          "query": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg"
+        }
+      ]
+    },
+    {
+      "id": "kunsthalle-gratis-2027-04-01",
+      "match": "2027-04-01: Kunsthalle gratis",
+      "title": "Kunsthalle gratis",
+      "place": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+      "category": "Kunst & Kultur",
+      "month": 4,
+      "date": "1. April 2027 · 18–21 Uhr",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "art": "kunst",
+      "word": "",
+      "description": "Eintritt in Sammlung und Ausstellungen für alle frei; kein Ticket nötig.",
+      "locations": [
+        {
+          "label": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+          "query": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg"
+        }
+      ]
+    },
+    {
+      "id": "kunsthalle-gratis-2027-06-03",
+      "match": "2027-06-03: Kunsthalle gratis",
+      "title": "Kunsthalle gratis",
+      "place": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+      "category": "Kunst & Kultur",
+      "month": 6,
+      "date": "3. Juni 2027 · 18–21 Uhr",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "art": "kunst",
+      "word": "",
+      "description": "Eintritt in Sammlung und Ausstellungen für alle frei; kein Ticket nötig.",
+      "locations": [
+        {
+          "label": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+          "query": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg"
+        }
+      ]
+    },
+    {
+      "id": "kunsthalle-gratis-2027-07-01",
+      "match": "2027-07-01: Kunsthalle gratis",
+      "title": "Kunsthalle gratis",
+      "place": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+      "category": "Kunst & Kultur",
+      "month": 7,
+      "date": "1. Juli 2027 · 18–21 Uhr",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "art": "kunst",
+      "word": "",
+      "description": "Eintritt in Sammlung und Ausstellungen für alle frei; kein Ticket nötig.",
+      "locations": [
+        {
+          "label": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+          "query": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg"
+        }
+      ]
+    },
+    {
+      "id": "kunsthalle-gratis-2027-08-05",
+      "match": "2027-08-05: Kunsthalle gratis",
+      "title": "Kunsthalle gratis",
+      "place": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+      "category": "Kunst & Kultur",
+      "month": 8,
+      "date": "5. August 2027 · 18–21 Uhr",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "art": "kunst",
+      "word": "",
+      "description": "Eintritt in Sammlung und Ausstellungen für alle frei; kein Ticket nötig.",
+      "locations": [
+        {
+          "label": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+          "query": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg"
+        }
+      ]
+    },
+    {
+      "id": "kunsthalle-gratis-2027-09-02",
+      "match": "2027-09-02: Kunsthalle gratis",
+      "title": "Kunsthalle gratis",
+      "place": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+      "category": "Kunst & Kultur",
+      "month": 9,
+      "date": "2. September 2027 · 18–21 Uhr",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "art": "kunst",
+      "word": "",
+      "description": "Eintritt in Sammlung und Ausstellungen für alle frei; kein Ticket nötig.",
+      "locations": [
+        {
+          "label": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+          "query": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg"
+        }
+      ]
+    },
+    {
+      "id": "kunsthalle-gratis-2027-10-07",
+      "match": "2027-10-07: Kunsthalle gratis",
+      "title": "Kunsthalle gratis",
+      "place": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+      "category": "Kunst & Kultur",
+      "month": 10,
+      "date": "7. Oktober 2027 · 18–21 Uhr",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "art": "kunst",
+      "word": "",
+      "description": "Eintritt in Sammlung und Ausstellungen für alle frei; kein Ticket nötig.",
+      "locations": [
+        {
+          "label": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+          "query": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg"
+        }
+      ]
+    },
+    {
+      "id": "kunsthalle-gratis-2027-11-04",
+      "match": "2027-11-04: Kunsthalle gratis",
+      "title": "Kunsthalle gratis",
+      "place": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+      "category": "Kunst & Kultur",
+      "month": 11,
+      "date": "4. November 2027 · 18–21 Uhr",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "art": "kunst",
+      "word": "",
+      "description": "Eintritt in Sammlung und Ausstellungen für alle frei; kein Ticket nötig.",
+      "locations": [
+        {
+          "label": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+          "query": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg"
+        }
+      ]
+    },
+    {
+      "id": "kunsthalle-gratis-2027-12-02",
+      "match": "2027-12-02: Kunsthalle gratis",
+      "title": "Kunsthalle gratis",
+      "place": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+      "category": "Kunst & Kultur",
+      "month": 12,
+      "date": "2. Dezember 2027 · 18–21 Uhr",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "art": "kunst",
+      "word": "",
+      "description": "Eintritt in Sammlung und Ausstellungen für alle frei; kein Ticket nötig.",
+      "locations": [
+        {
+          "label": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg",
+          "query": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg"
+        }
+      ]
     }
   ],
   "calendarEvents": [
@@ -1023,6 +1645,210 @@
       "start": "2027-06-05",
       "end": "2027-06-06",
       "kind": "primary"
+    },
+    {
+      "id": "besenhorster-sandberge-2027-04-17",
+      "experienceId": "besenhorster-sandberge-2027-04-17",
+      "title": "Besenhorster Sandberge",
+      "start": "2027-04-17",
+      "end": "2027-04-17",
+      "time": "ca. 13:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "primary",
+      "status": "Flexible Vormerkung · nicht gebucht",
+      "color": "green"
+    },
+    {
+      "id": "besenhorster-sandberge-2027-04-17-alt",
+      "experienceId": "besenhorster-sandberge-2027-04-17",
+      "title": "Besenhorster Sandberge",
+      "start": "2027-04-18",
+      "end": "2027-04-18",
+      "time": "ca. 13:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "alternative",
+      "status": "Alternative · flexibel · nicht gebucht",
+      "color": "green"
+    },
+    {
+      "id": "estetal-alte-burg-2027-05-08",
+      "experienceId": "estetal-alte-burg-2027-05-08",
+      "title": "Estetal zur Alten Burg",
+      "start": "2027-05-08",
+      "end": "2027-05-08",
+      "time": "ca. 13:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "primary",
+      "status": "Flexible Vormerkung · nicht gebucht",
+      "color": "green"
+    },
+    {
+      "id": "estetal-alte-burg-2027-05-08-alt",
+      "experienceId": "estetal-alte-burg-2027-05-08",
+      "title": "Estetal zur Alten Burg",
+      "start": "2027-05-09",
+      "end": "2027-05-09",
+      "time": "ca. 13:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "alternative",
+      "status": "Alternative · flexibel · nicht gebucht",
+      "color": "green"
+    },
+    {
+      "id": "hahnheide-langer-otto-2027-10-23",
+      "experienceId": "hahnheide-langer-otto-2027-10-23",
+      "title": "Hahnheide und Langer Otto",
+      "start": "2027-10-23",
+      "end": "2027-10-23",
+      "time": "ca. 13:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "primary",
+      "status": "Flexible Vormerkung · nicht gebucht",
+      "color": "green"
+    },
+    {
+      "id": "hahnheide-langer-otto-2027-10-23-alt",
+      "experienceId": "hahnheide-langer-otto-2027-10-23",
+      "title": "Hahnheide und Langer Otto",
+      "start": "2027-10-24",
+      "end": "2027-10-24",
+      "time": "ca. 13:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "alternative",
+      "status": "Alternative · flexibel · nicht gebucht",
+      "color": "green"
+    },
+    {
+      "id": "kunsthalle-gratis-2027-01-07",
+      "experienceId": "kunsthalle-gratis-2027-01-07",
+      "title": "Kunsthalle gratis",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "time": "18:00–21:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "primary",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "color": "violet"
+    },
+    {
+      "id": "kunsthalle-gratis-2027-02-04",
+      "experienceId": "kunsthalle-gratis-2027-02-04",
+      "title": "Kunsthalle gratis",
+      "start": "2027-02-04",
+      "end": "2027-02-04",
+      "time": "18:00–21:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "primary",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "color": "violet"
+    },
+    {
+      "id": "kunsthalle-gratis-2027-03-04",
+      "experienceId": "kunsthalle-gratis-2027-03-04",
+      "title": "Kunsthalle gratis",
+      "start": "2027-03-04",
+      "end": "2027-03-04",
+      "time": "18:00–21:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "primary",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "color": "violet"
+    },
+    {
+      "id": "kunsthalle-gratis-2027-04-01",
+      "experienceId": "kunsthalle-gratis-2027-04-01",
+      "title": "Kunsthalle gratis",
+      "start": "2027-04-01",
+      "end": "2027-04-01",
+      "time": "18:00–21:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "primary",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "color": "violet"
+    },
+    {
+      "id": "kunsthalle-gratis-2027-06-03",
+      "experienceId": "kunsthalle-gratis-2027-06-03",
+      "title": "Kunsthalle gratis",
+      "start": "2027-06-03",
+      "end": "2027-06-03",
+      "time": "18:00–21:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "primary",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "color": "violet"
+    },
+    {
+      "id": "kunsthalle-gratis-2027-07-01",
+      "experienceId": "kunsthalle-gratis-2027-07-01",
+      "title": "Kunsthalle gratis",
+      "start": "2027-07-01",
+      "end": "2027-07-01",
+      "time": "18:00–21:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "primary",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "color": "violet"
+    },
+    {
+      "id": "kunsthalle-gratis-2027-08-05",
+      "experienceId": "kunsthalle-gratis-2027-08-05",
+      "title": "Kunsthalle gratis",
+      "start": "2027-08-05",
+      "end": "2027-08-05",
+      "time": "18:00–21:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "primary",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "color": "violet"
+    },
+    {
+      "id": "kunsthalle-gratis-2027-09-02",
+      "experienceId": "kunsthalle-gratis-2027-09-02",
+      "title": "Kunsthalle gratis",
+      "start": "2027-09-02",
+      "end": "2027-09-02",
+      "time": "18:00–21:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "primary",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "color": "violet"
+    },
+    {
+      "id": "kunsthalle-gratis-2027-10-07",
+      "experienceId": "kunsthalle-gratis-2027-10-07",
+      "title": "Kunsthalle gratis",
+      "start": "2027-10-07",
+      "end": "2027-10-07",
+      "time": "18:00–21:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "primary",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "color": "violet"
+    },
+    {
+      "id": "kunsthalle-gratis-2027-11-04",
+      "experienceId": "kunsthalle-gratis-2027-11-04",
+      "title": "Kunsthalle gratis",
+      "start": "2027-11-04",
+      "end": "2027-11-04",
+      "time": "18:00–21:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "primary",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "color": "violet"
+    },
+    {
+      "id": "kunsthalle-gratis-2027-12-02",
+      "experienceId": "kunsthalle-gratis-2027-12-02",
+      "title": "Kunsthalle gratis",
+      "start": "2027-12-02",
+      "end": "2027-12-02",
+      "time": "18:00–21:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "primary",
+      "status": "Fester Gratisabend · nicht gebucht",
+      "color": "violet"
     }
   ],
   "flexibleEvents": [

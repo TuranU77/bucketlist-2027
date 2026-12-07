@@ -28,9 +28,17 @@ for(const event of data.calendarEvents){
   }
   assert(event.start<=event.end,'Calendar range is reversed');
   assert(['primary','alternative'].includes(event.kind),'Unknown calendar event kind');
+  assert(event.start.startsWith('2027-')&&event.end.startsWith('2027-'),'Calendar is limited to 2027');
   if(event.color)assert(['violet','green','blue','orange','pink','teal'].includes(event.color),'Unsupported range color');
 }
 for(const event of data.flexibleEvents||[])assert(ids.has(event.experienceId),'Flexible item has no experience');
 const html=await readFile('index.html','utf8');
-for(const filename of ['app.js','styles.css','assets/icon.svg']){assert(html.includes(filename));await readFile(filename);}
+for(const filename of ['app.js','planner-state.js','styles.css','assets/icon.svg']){assert(html.includes(filename));await readFile(filename);}
 console.log('Content structure and site assets validated.');
+
+for(const item of data.experiences){
+ if(item.locations)for(const place of item.locations)assert(typeof place.label==='string'&&place.label&&typeof place.query==='string'&&place.query,'Invalid public map location');
+ if(item.replanEligible!==undefined)assert(typeof item.replanEligible==='boolean','Explicit flexibility flag required');
+ if(item.dateMode)assert(['window','duration'].includes(item.dateMode),'Unknown date semantics');
+ assert(data.pages[0].blocks.some(block=>block.markdown.startsWith('# '+item.match)),'Experience source heading missing: '+item.id);
+}

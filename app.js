@@ -3,6 +3,18 @@ const $=selector=>document.querySelector(selector);
 const monthNames=['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
 const year=2027;
 let snapshot,items=[],month=0,view='year',showAlternatives=false,query='',lastTrigger=null,activeCategory=null;
+let detailId=null;
+const dateStorageKey='bucketlist-2027-dates-v1',dismissStorageKey='bucketlist-2027-dismissed-v1';
+let personalStorageAvailable=true;
+function readPersonal(key,fallback){try{return JSON.parse(localStorage.getItem(key))||fallback;}catch{personalStorageAvailable=false;return fallback;}}
+const savedDates=readPersonal(dateStorageKey,{});
+let personalDates=savedDates&&typeof savedDates==='object'&&!Array.isArray(savedDates)?Object.fromEntries(Object.entries(savedDates).filter(([,value])=>PlannerState.validDate(value))):{};
+const savedDismissed=readPersonal(dismissStorageKey,[]);
+let dismissedIds=new Set(Array.isArray(savedDismissed)?savedDismissed.filter(id=>typeof id==='string'):[]);
+function savePersonal(key,value){try{localStorage.setItem(key,JSON.stringify(value));personalStorageAvailable=true;}catch{personalStorageAvailable=false;}}
+function effectiveEvents(){return PlannerState.events(snapshot,personalDates);}
+function pendingItems(){return PlannerState.pending(snapshot,personalDates,completedIds,dismissedIds);}
+function effectiveItemDate(item){const moved=PlannerState.movedEvent(snapshot,item,personalDates[item.id]);return moved?dateLabel(moved)+' · persönlich geändert':item.date;}
 const completionStorageKey='bucketlist-2027-completed-v1';
 let completionStorageAvailable=true;
 function readCompleted(){try{const saved=JSON.parse(localStorage.getItem(completionStorageKey)||'[]');return new Set(Array.isArray(saved)?saved.filter(id=>typeof id==='string'):[]);}catch{completionStorageAvailable=false;return new Set();}}
@@ -25,7 +37,7 @@ const colorFor=category=>({'Kunst & Kultur':'kultur','Draußen':'berge','Wissen'
 const pad=value=>String(value).padStart(2,'0');
 const isoDate=(y,m,d)=>`${y}-${pad(m+1)}-${pad(d)}`;
 function dateLabel(event){const start=new Date(event.start+'T12:00:00Z'),end=new Date(event.end+'T12:00:00Z');const opts={day:'numeric',month:'long',year:'numeric',timeZone:'UTC'};return event.start===event.end?start.toLocaleDateString('de-DE',opts):start.toLocaleDateString('de-DE',{day:'numeric',month:'long',timeZone:'UTC'})+' – '+end.toLocaleDateString('de-DE',opts);}
-function visibleEvents(){return(snapshot?.calendarEvents||[]).filter(event=>(showAlternatives||event.kind!=='alternative')&&`${event.title} ${items.find(i=>i.id===event.experienceId)?.place||''}`.toLocaleLowerCase('de').includes(query));}
+function visibleEvents(){return effectiveEvents().filter(event=>(showAlternatives||event.kind!=='alternative')&&`${event.title} ${items.find(i=>i.id===event.experienceId)?.place||''}`.toLocaleLowerCase('de').includes(query));}
 function monthEvents(m){const first=isoDate(year,m,1),last=isoDate(year,m,new Date(Date.UTC(year,m+1,0)).getUTCDate());return visibleEvents().filter(e=>e.start<=last&&e.end>=first).sort((a,b)=>a.start.localeCompare(b.start));}
 const rangeColors=['violet','green','blue','orange','pink','teal'];
 function eventColor(event){const experience=items.find(i=>i.id===event.experienceId);const fallback=({'Kunst & Kultur':'violet','Draußen':'green','Wissen':'blue','Sport':'orange'}[experience?.category]||rangeColors[Math.max(0,items.indexOf(experience))%rangeColors.length]);return `range-${rangeColors.includes(event.color)?event.color:fallback}`;}
@@ -34,7 +46,7 @@ function eventRow(event){const start=new Date(event.start+'T12:00:00Z'),end=new 
 function monthHTML(m){
   const first=new Date(Date.UTC(year,m,1)),offset=(first.getUTCDay()+6)%7,total=new Date(Date.UTC(year,m+1,0)).getUTCDate(),events=assignLanes(monthEvents(m));
   const laneCount=Math.max(1,...events.map(e=>e.lane+1));
-  const today=new Date(),todayISO=isoDate(today.getFullYear(),today.getMonth(),today.getDate());
+  const todayISO=PlannerState.berlinDay();
   let days='';
   for(let cell=0;cell<42;cell++){
     const day=cell-offset+1;if(day<1||day>total){days+='<span class="day empty" aria-hidden="true"></span>';continue;}
@@ -52,7 +64,7 @@ function monthHTML(m){
 const categoryOrder=['Natur','Kultur','Reisen','Wissen','Sport','Freizeit'];
 const categoryColors={'Natur':'green','Kultur':'violet','Reisen':'orange','Wissen':'blue','Sport':'teal','Freizeit':'pink'};
 function categoryFor(item){return item.listCategory||({'Draußen':'Natur','Kunst & Kultur':'Kultur'}[item.category]||item.category);}
-function primaryEvent(item){return snapshot.calendarEvents.filter(event=>event.experienceId===item.id&&event.kind!=='alternative'&&event.start<=`${year}-12-31`&&event.end>=`${year}-01-01`).sort((a,b)=>a.start.localeCompare(b.start))[0];}
+function primaryEvent(item){return effectiveEvents().filter(event=>event.experienceId===item.id&&event.kind!=='alternative'&&event.start<=`${year}-12-31`&&event.end>=`${year}-01-01`).sort((a,b)=>a.start.localeCompare(b.start))[0];}
 function categoryEntries(category){return items.filter(item=>categoryFor(item)===category).map(item=>({item,event:primaryEvent(item)})).sort((a,b)=>{
  const key=entry=>entry.event?.start||(entry.item.month?`${year}-${pad(entry.item.month)}-00`:`${year}-99-99`);
  return key(a).localeCompare(key(b))||a.item.title.localeCompare(b.item.title,'de');
@@ -60,18 +72,21 @@ function categoryEntries(category){return items.filter(item=>categoryFor(item)==
 function renderCategoryChips(){
  const categories=[...new Set(items.map(categoryFor))].filter(Boolean).sort((a,b)=>{const index=value=>categoryOrder.includes(value)?categoryOrder.indexOf(value):categoryOrder.length;return index(a)-index(b)||a.localeCompare(b,'de');});
  $('#category-chips').hidden=view!=='year';
+ const pendingLink=$('#pending-link');
  $('#category-chips').innerHTML=categories.map(category=>`<button class="category-chip range-${categoryColors[category]||'violet'}" data-category="${escapeHTML(category)}" aria-haspopup="dialog" aria-controls="category-dialog" aria-expanded="${$('#category-dialog').open&&activeCategory===category}">${escapeHTML(category)}<span aria-hidden="true">${categoryEntries(category).length}</span></button>`).join('');
+ $('#category-chips').append(pendingLink);
  if($('#category-dialog').open)renderCategoryList();
 }
 function renderCategoryList(){
  const entries=categoryEntries(activeCategory);$('#category-title').textContent=activeCategory;
  $('#category-count').textContent=`${entries.length} ${entries.length===1?'Eintrag':'Einträge'} · 2027`;
- $('#category-entries').innerHTML=entries.map(({item,event})=>`<li><button class="category-entry ${event?eventColor(event):'range-'+(categoryColors[activeCategory]||'violet')}" data-category-item="${escapeHTML(item.id)}" aria-label="${escapeHTML(item.title+', '+item.date+completionLabel(item.id))}"><i aria-hidden="true"></i><span><span class="category-entry-title">${escapeHTML(item.title)}${completionMark(item.id)}</span><span class="category-entry-date">${escapeHTML(item.date)}</span></span></button></li>`).join('');
+ $('#category-entries').innerHTML=entries.map(({item,event})=>`<li><button class="category-entry ${event?eventColor(event):'range-'+(categoryColors[activeCategory]||'violet')}" data-category-item="${escapeHTML(item.id)}" aria-label="${escapeHTML(item.title+', '+effectiveItemDate(item)+completionLabel(item.id))}"><i aria-hidden="true"></i><span><span class="category-entry-title">${escapeHTML(item.title)}${completionMark(item.id)}</span><span class="category-entry-date">${escapeHTML(effectiveItemDate(item))}</span></span></button></li>`).join('');
 }
 function openCategory(category){activeCategory=category;renderCategoryList();$('#category-dialog').showModal();$('#category-dialog').scrollTop=0;document.body.classList.add('modal-open');renderCategoryChips();$('#close-category').focus();}
 
 function render(){
   renderCategoryChips();
+  renderPending();
   $('.calendar-options').hidden=view==='year';
   $('#period-label').textContent=view==='year'?year:`${pad(month+1)} / ${year}`;
   const legendEvents=[...new Map(visibleEvents().map(event=>[event.experienceId,event])).values()];$('.legend').innerHTML=legendEvents.map(event=>`<span><i class="range-swatch ${eventColor(event)}" aria-hidden="true"></i>${escapeHTML(event.title)}</span>`).join('');
@@ -80,7 +95,7 @@ function render(){
   $('.navigation').hidden=view==='year';$('#previous').disabled=month===0;$('#next').disabled=month===11;
   document.querySelectorAll('[data-view]').forEach(button=>{const active=button.dataset.view===view;button.classList.toggle('active',active);button.setAttribute('aria-pressed',String(active));});
   $('#results').textContent=`${visibleEvents().filter(e=>e.start.startsWith(String(year))||e.end.startsWith(String(year))).length} Zeitfenster im Kalender ${year}${query?' für '+query:''}`;
-  const flexible=year===2027?(snapshot.flexibleEvents||[]).filter(e=>`${e.title} ${e.window}`.toLocaleLowerCase('de').includes(query)):[];
+  const flexible=year===2027?(snapshot.flexibleEvents||[]).filter(e=>!PlannerState.movedEvent(snapshot,items.find(i=>i.id===e.experienceId),personalDates[e.experienceId])).filter(e=>`${e.title} ${e.window}`.toLocaleLowerCase('de').includes(query)):[];
   $('.flexible-section').hidden=!flexible.length;
   $('#flexible').innerHTML=flexible.map(e=>{const item=items.find(i=>i.id===e.experienceId);return `<button class="flexible-event color-${colorFor(item?.category)}-event" data-detail="${escapeHTML(e.experienceId)}"><i class="event-dot" aria-hidden="true"></i><div><strong>${escapeHTML(e.title)}${completionMark(e.experienceId)}</strong><small>${escapeHTML(e.window)}</small><p>${escapeHTML(e.description)}</p></div></button>`;}).join('');
 }
@@ -97,26 +112,74 @@ function inlineMarkdown(text){
 }
 function prose(blocks){return blocks.map(block=>{const md=block.markdown;if(/^#{1,3} /.test(md))return `<h3>${inlineMarkdown(md.replace(/^#{1,3} /,''))}</h3>`;return `<p>${inlineMarkdown(md)}</p>`;}).join('');}
 function sections(blocks){const result=[];for(const b of blocks){if(b.markdown.startsWith('# ')){result.push({title:b.markdown.slice(2),blocks:[]});}else if(result.length&&!b.markdown.startsWith('Private Jahreskarte'))result[result.length-1].blocks.push(b);}return result;}
+function mapsHTML(item){
+ const existing=new Set(item.blocks.flatMap(block=>Array.from(block.markdown.matchAll(/https:\/\/(?:www\.)?google\.com\/maps[^\s)]+/g),match=>match[0])));
+ const places=PlannerState.locations(item).filter(place=>!existing.has(PlannerState.mapsURL(place)));
+ return places.length?'<div class="place-links">'+places.map(place=>`<p><span>${escapeHTML(place.label)}</span><a href="${escapeHTML(PlannerState.mapsURL(place))}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHTML(place.label+' – In Google Maps öffnen')}">In Google Maps öffnen ↗</a></p>`).join('')+'</div>':'';
+}
+function openDateEditor(){
+ const item=items.find(i=>i.id===detailId),event=primaryEvent(item);
+ const original=PlannerState.originalEvent(snapshot,item.id);
+ const duration=original&&item.dateMode!=='window'?Math.round((Date.parse(original.end)-Date.parse(original.start))/86400000):0;
+ $('#date-editor').hidden=false;$('#change-date').hidden=true;
+ $('#date-editor').innerHTML=`<form id="date-form"><label for="personal-date">Neues Datum${duration?' (Start; Dauer bleibt erhalten)':''}</label><input id="personal-date" name="date" type="date" min="2027-01-01" max="${PlannerState.addDays('2027-12-31',-duration)}" value="${event?.start||''}" required><p class="personal-note">Nur in diesem Browser. Ändert weder die öffentliche Planung noch den Abhakstatus.</p><div class="date-actions"><button type="submit">Speichern</button><button type="button" id="cancel-date">Abbrechen</button><button type="button" id="reset-date" ${personalDates[item.id]?'':'disabled'}>Auf Plandatum zurücksetzen</button></div><p id="date-error" role="alert"></p></form>`;
+ $('#personal-date').focus();
+}
+function closeDateEditor(){$('#date-editor').hidden=true;$('#change-date').hidden=false;$('#change-date').focus();}
+function changeDate(value){
+ const item=items.find(i=>i.id===detailId);
+ if(value&&!PlannerState.movedEvent(snapshot,item,value)){$('#date-error').textContent='Bitte ein gültiges Datum innerhalb von 2027 wählen.';return;}
+ if(value)personalDates[detailId]=value;else delete personalDates[detailId];
+ savePersonal(dateStorageKey,personalDates);const trigger=lastTrigger;render();openDetail(detailId,trigger,primaryEvent(item));$('#change-date').focus();
+}
+document.addEventListener('submit',event=>{if(event.target.id==='date-form'){event.preventDefault();changeDate($('#personal-date').value);}});
+function renderPending(){
+ const entries=pendingItems(),link=$('#pending-link');link.hidden=view!=='year'||entries.length===0;link.textContent=`Noch offen (${entries.length})`;
+ if(!$('#pending-dialog').open)return;
+ $('#pending-count').textContent=`${entries.length} ${entries.length===1?'Ausflug':'Ausflüge'}`;
+ $('#pending-entries').innerHTML=entries.map(item=>`<li><button class="category-entry" data-category-item="${escapeHTML(item.id)}"><span><span class="category-entry-title">${escapeHTML(item.title)}</span><span class="category-entry-date">${escapeHTML(effectiveItemDate(item))}</span></span></button><div class="pending-actions"><button class="text-action" data-replan="${escapeHTML(item.id)}">Neu planen<span class="sr-only">: ${escapeHTML(item.title)}</span></button><button class="text-action" data-dismiss="${escapeHTML(item.id)}">Nicht mehr einplanen<span class="sr-only">: ${escapeHTML(item.title)}</span></button></div></li>`).join('')||'<li class="empty-pending">Keine verpassten flexiblen Ausflüge offen.</li>';
+ const hidden=items.filter(item=>item.replanEligible&&dismissedIds.has(item.id));$('#hidden-pending').hidden=!hidden.length;
+ $('#dismissed-entries').innerHTML=hidden.map(item=>`<li>${escapeHTML(item.title)} <button class="text-action" data-restore="${escapeHTML(item.id)}">Wieder aufnehmen<span class="sr-only">: ${escapeHTML(item.title)}</span></button></li>`).join('');
+}
+function openPending(){$('#pending-dialog').showModal();renderPending();$('#pending-message').textContent='';document.body.classList.add('modal-open');$('#close-pending').focus();}
+$('#close-pending').addEventListener('click',()=>$('#pending-dialog').close());
+$('#pending-dialog').addEventListener('close',()=>{if(!$('#detail').open)document.body.classList.remove('modal-open');if(!$('#pending-link').hidden)$('#pending-link').focus();else document.querySelector('[data-category]')?.focus();});
+$('#pending-dialog').addEventListener('click',event=>{if(event.target===event.currentTarget){const r=event.target.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)event.target.close();}});
+// Re-evaluate the Berlin date after midnight or after returning to an open tab.
+let dayTimer;
+function scheduleDayRefresh(){clearTimeout(dayTimer);const now=new Date(),day=PlannerState.berlinDay(now);let low=1,high=27*60*60*1000;while(low<high){const mid=Math.floor((low+high)/2);if(PlannerState.berlinDay(new Date(now.getTime()+mid))===day)low=mid+1;else high=mid;}dayTimer=setTimeout(()=>{if(snapshot)render();scheduleDayRefresh();},low+50);}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){if(snapshot)render();scheduleDayRefresh();}});
+scheduleDayRefresh();
+
 function openDetail(id,trigger,calendarEvent){
-  const item=items.find(i=>i.id===id);if(!item)return;lastTrigger=trigger;
+  const item=items.find(i=>i.id===id);if(!item)return;detailId=id;lastTrigger=trigger;
+  calendarEvent=PlannerState.movedEvent(snapshot,item,personalDates[id])||calendarEvent;
   const route=snapshot.pages[1];
-  $('#detail-body').innerHTML=`<p class="detail-kicker">${escapeHTML(item.place)} · ${escapeHTML(calendarEvent?dateLabel(calendarEvent)+(calendarEvent.time?' · '+calendarEvent.time+' Uhr':'')+' · '+calendarEvent.status:item.date)}</p><h2 id="detail-title">${escapeHTML(item.title)}</h2><div class="completion-control"><button id="completion-toggle" type="button" data-completion-id="${escapeHTML(id)}" aria-pressed="${isCompleted(id)}" aria-describedby="completion-state">${isCompleted(id)?'Als offen markieren':'Als erledigt markieren'}</button><p id="completion-state" role="status" aria-live="polite"></p></div><div class="prose">${prose(item.blocks)}</div>${id==='dolomiten'?`<details class="route-details"><summary>Vollständiger Tourenplan: Etappen, Hütten & Alternativen</summary><div class="prose">${prose(route.blocks)}</div></details>`:''}`;
+  $('#detail-body').innerHTML=`<p class="detail-kicker">${escapeHTML(item.place)} · ${escapeHTML(calendarEvent?dateLabel(calendarEvent)+(calendarEvent.time?' · '+calendarEvent.time+' Uhr':'')+' · '+calendarEvent.status:item.date)}</p><button class="text-action" id="change-date" type="button">Datum ändern</button><div id="date-editor" hidden></div>${mapsHTML(item)}<h2 id="detail-title">${escapeHTML(item.title)}</h2><div class="completion-control"><button id="completion-toggle" type="button" data-completion-id="${escapeHTML(id)}" aria-pressed="${isCompleted(id)}" aria-describedby="completion-state">${isCompleted(id)?'Als offen markieren':'Als erledigt markieren'}</button><p id="completion-state" role="status" aria-live="polite"></p></div>${dismissedIds.has(id)?'<p><button class="text-action" data-restore="'+escapeHTML(id)+'">Wieder in „Noch offen“ aufnehmen</button></p>':''}${calendarEvent?.personal?'<p class="personal-note">Persönliches Datum: '+escapeHTML(dateLabel(calendarEvent))+'. Die ursprüngliche Planung bleibt unten erhalten. '+(personalStorageAvailable?'Nur in diesem Browser gespeichert.':'Nur für diese Sitzung; Browserspeicher nicht verfügbar.')+'</p><details class="original-plan"><summary>Ursprüngliche Planung</summary><div class="prose">'+prose(item.blocks)+'</div></details>':'<div class="prose">'+prose(item.blocks)+'</div>'}${id==='dolomiten'?`<details class="route-details"><summary>Vollständiger Tourenplan: Etappen, Hütten & Alternativen</summary><div class="prose">${prose(route.blocks)}</div></details>`:''}`;
   updateCompletionControl(id);
   if(!$('#detail').open)$('#detail').showModal();$('#detail').scrollTop=0;document.body.classList.add('modal-open');$('#close-detail').focus();
   document.querySelectorAll('[data-open-route]').forEach(link=>link.addEventListener('click',event=>{event.preventDefault();const details=$('.route-details');if(details){details.open=true;details.scrollIntoView({block:'start'});details.querySelector('summary').focus();}}));
 }
 $('#close-detail').addEventListener('click',()=>$('#detail').close());
-$('#detail').addEventListener('close',()=>{if(!$('#category-dialog').open)document.body.classList.remove('modal-open');lastTrigger?.focus();});
+$('#detail').addEventListener('close',()=>{if(!$('#category-dialog').open&&!$('#pending-dialog').open)document.body.classList.remove('modal-open');if(lastTrigger?.isConnected)lastTrigger.focus();else if($('#category-dialog').open)$('#close-category').focus();else if($('#pending-dialog').open)$('#close-pending').focus();else document.querySelector('[data-category]')?.focus();});
 $('#detail').addEventListener('click',event=>{if(event.target===$('#detail')){const r=$('#detail').getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)$('#detail').close();}});
 $('#close-category').addEventListener('click',()=>$('#category-dialog').close());
 $('#category-dialog').addEventListener('close',()=>{if(!$('#detail').open)document.body.classList.remove('modal-open');renderCategoryChips();Array.from(document.querySelectorAll('[data-category]')).find(button=>button.dataset.category===activeCategory)?.focus();});
 $('#category-dialog').addEventListener('click',event=>{if(event.target===$('#category-dialog')){const r=event.target.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)event.target.close();}});
 document.addEventListener('click',event=>{
+  if(event.target.closest('#change-date')){openDateEditor();return;}
+  if(event.target.closest('#cancel-date')){closeDateEditor();return;}
+  if(event.target.closest('#reset-date')){changeDate(null);return;}
+  if(event.target.closest('#pending-link')){openPending();return;}
+  const replan=event.target.closest('[data-replan]');if(replan){const item=items.find(i=>i.id===replan.dataset.replan);openDetail(item.id,replan,primaryEvent(item));openDateEditor();return;}
+  const dismiss=event.target.closest('[data-dismiss]');if(dismiss){dismissedIds.add(dismiss.dataset.dismiss);savePersonal(dismissStorageKey,[...dismissedIds]);renderPending();$('#pending-message').textContent='Ausgeblendet. Unter „Ausgeblendete Ausflüge“ kannst du dies rückgängig machen.';$('#hidden-pending').open=true;$('#pending-message').focus();return;}
+  const restore=event.target.closest('[data-restore]');if(restore){dismissedIds.delete(restore.dataset.restore);savePersonal(dismissStorageKey,[...dismissedIds]);render();if($('#detail').open)openDetail(detailId,lastTrigger,primaryEvent(items.find(i=>i.id===detailId)));else $('#pending-message').focus();return;}
+
   const category=event.target.closest('[data-category]');if(category){openCategory(category.dataset.category);return;}
   const categoryItem=event.target.closest('[data-category-item]');if(categoryItem){const item=items.find(item=>item.id===categoryItem.dataset.categoryItem);if(item)openDetail(item.id,categoryItem,primaryEvent(item));return;}
   const completion=event.target.closest('[data-completion-id]');if(completion){toggleCompletion(completion.dataset.completionId);return;}
   const monthButton=event.target.closest('[data-month]');if(monthButton){month=Number(monthButton.dataset.month);view='month';render();window.scrollTo({top:0});return;}
-  const eventButton=event.target.closest('[data-event-id]');if(eventButton){const e=snapshot.calendarEvents.find(e=>e.id===eventButton.dataset.eventId);if(e)openEvent(e,eventButton);return;}
+  const eventButton=event.target.closest('[data-event-id]');if(eventButton){const e=effectiveEvents().find(e=>e.id===eventButton.dataset.eventId);if(e)openEvent(e,eventButton);return;}
   const day=event.target.closest('[data-day]');if(day){openDay(day.dataset.day,day);return;}
   const detail=event.target.closest('[data-detail]');if(detail)openDetail(detail.dataset.detail,detail);
 });

@@ -3,19 +3,20 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fafafa"><meta name="description" content="Bucketlist 2027 als übersichtlicher Jahreskalender. Termine, Zeiträume und die Planung per Klick.">
-  <title>The goal is to die with memories. Not with dreams.</title><link rel="icon" href="assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=categories-2"><script src="app.js?v=categories-2" defer></script>
+  <title>The goal is to die with memories. Not with dreams.</title><link rel="icon" href="assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=planner-3"><script src="planner-state.js?v=planner-3" defer></script><script src="app.js?v=planner-3" defer></script>
 </head>
 <body>
   <a class="skip" href="#calendar">Zum Kalender</a>
   <header class="toolbar"><h1 class="planner-headline">The goal is to die with memories.<br>Not with dreams.</h1><div class="view-switch" aria-label="Kalenderansicht"><button data-view="year" class="active" aria-pressed="true">Jahr</button><button data-view="month" aria-pressed="false">Monat</button></div><label class="search"><span aria-hidden="true">⌕</span><span class="sr-only">Kalender durchsuchen</span><input id="search" type="search" placeholder="Suchen" autocomplete="off"></label></header>
   <main><div class="calendar-heading"><div class="heading-left"><h2 id="period-label">2027</h2></div><div class="navigation" hidden><button id="previous" aria-label="Vorheriger Monat">‹</button><button id="next" aria-label="Nächster Monat">›</button></div></div>
-  <nav id="category-chips" class="category-chips" aria-label="Kategorien des Jahresplans" hidden></nav>
+  <nav id="category-chips" class="category-chips" aria-label="Kategorien des Jahresplans" hidden><button id="pending-link" class="text-action pending-link" aria-haspopup="dialog" aria-controls="pending-dialog" hidden></button></nav>
   <div class="calendar-options" hidden><div class="legend" aria-label="Kalenderfarben"><span><i class="color-kultur"></i>Kultur</span><span><i class="color-berge"></i>Berge</span><span><i class="color-wissen"></i>Wissen</span><span><i class="color-sport"></i>Sport</span></div></div>
   <section id="calendar" class="year-grid" aria-label="Jahreskalender 2027"><p>Kalender wird geladen …</p></section><p id="results" class="sr-only" role="status" aria-live="polite"></p>
   <section class="flexible-section" aria-labelledby="flexible-title"><div class="flexible-heading"><h2 id="flexible-title">Noch ohne festen Tag</h2><span>Bleibt auf dem Plan.</span></div><div id="flexible" class="flexible-list"></div></section>
   <footer><span id="updated"></span></footer>
   </main>
   <dialog id="category-dialog" aria-labelledby="category-title"><div class="dialog-bar category-bar"><div><h2 id="category-title"></h2><p id="category-count"></p></div><button id="close-category" class="close" aria-label="Kategorieliste schließen">✕</button></div><ul id="category-entries" class="category-entries"></ul></dialog>
+  <dialog id="pending-dialog" aria-labelledby="pending-title"><div class="dialog-bar category-bar"><div><h2 id="pending-title">Noch offen</h2><p id="pending-count"></p></div><button id="close-pending" class="close" aria-label="Offene Ausflüge schließen">✕</button></div><p id="pending-message" class="personal-note" role="status" tabindex="-1"></p><ul id="pending-entries" class="category-entries"></ul><details id="hidden-pending" hidden><summary>Ausgeblendete Ausflüge</summary><ul id="dismissed-entries"></ul></details></dialog>
   <dialog id="detail" aria-labelledby="detail-title"><div class="dialog-bar"><span>PLANUNG & DETAILS</span><button id="close-detail" class="close" aria-label="Details schließen">✕</button></div><div id="detail-body"></div></dialog>
   <noscript>Bitte JavaScript aktivieren, um den Kalender anzuzeigen.</noscript>
 </body>
