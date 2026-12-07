@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-07T22:51:00.895878Z",
+  "syncedAt": "2026-12-07T22:59:40.779823Z",
   "pages": [
     {
       "id": "page_7da21e14c7ec8191b3f186f713cf6b41",
@@ -705,20 +705,12 @@
           "markdown": "**Lesestart am 1. Januar 2027:** Fjodor Dostojewski – **Aufzeichnungen aus dem Kellerloch**."
         },
         {
-          "id": "public-lesejahr-2027-01-detail-2",
-          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
-        },
-        {
           "id": "public-lesejahr-2027-02-heading",
           "markdown": "# Lesejahr 02: Der Auftrag"
         },
         {
           "id": "public-lesejahr-2027-02-detail-1",
           "markdown": "**Lesestart am 1. Februar 2027:** Friedrich Dürrenmatt – **Der Auftrag**."
-        },
-        {
-          "id": "public-lesejahr-2027-02-detail-2",
-          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
         },
         {
           "id": "public-lesejahr-2027-03-heading",
@@ -729,10 +721,6 @@
           "markdown": "**Lesestart am 1. März 2027:** Andreas Latzko – **Menschen im Krieg**."
         },
         {
-          "id": "public-lesejahr-2027-03-detail-2",
-          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
-        },
-        {
           "id": "public-lesejahr-2027-04-heading",
           "markdown": "# Lesejahr 04: Michael Kohlhaas"
         },
@@ -741,20 +729,12 @@
           "markdown": "**Lesestart am 1. April 2027:** Heinrich von Kleist – **Michael Kohlhaas**."
         },
         {
-          "id": "public-lesejahr-2027-04-detail-2",
-          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
-        },
-        {
           "id": "public-lesejahr-2027-05-heading",
           "markdown": "# Lesejahr 05: Der Fremde"
         },
         {
           "id": "public-lesejahr-2027-05-detail-1",
           "markdown": "**Lesestart am 1. Mai 2027:** Albert Camus – **Der Fremde**."
-        },
-        {
-          "id": "public-lesejahr-2027-05-detail-2",
-          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
         },
         {
           "id": "public-lesejahr-2027-05-detail-3",
@@ -769,20 +749,12 @@
           "markdown": "**Lesestart am 1. Juni 2027:** Wolfgang Herrndorf – **Tschick**."
         },
         {
-          "id": "public-lesejahr-2027-06-detail-2",
-          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
-        },
-        {
           "id": "public-lesejahr-2027-07-heading",
           "markdown": "# Lesejahr 07: Heeresbericht"
         },
         {
           "id": "public-lesejahr-2027-07-detail-1",
           "markdown": "**Lesestart am 1. Juli 2027:** Edlef Köppen – **Heeresbericht**."
-        },
-        {
-          "id": "public-lesejahr-2027-07-detail-2",
-          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
         },
         {
           "id": "public-lesejahr-2027-08-heading",
@@ -793,10 +765,6 @@
           "markdown": "**Lesestart am 1. August 2027:** Marc Aurel – **Selbstbetrachtungen**."
         },
         {
-          "id": "public-lesejahr-2027-08-detail-2",
-          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
-        },
-        {
           "id": "public-lesejahr-2027-09-heading",
           "markdown": "# Lesejahr 09: Spiegel und Maske"
         },
@@ -805,20 +773,12 @@
           "markdown": "**Lesestart am 1. September 2027:** Jorge Luis Borges – **Spiegel und Maske**. Gemeint ist der **ganze Erzählband**."
         },
         {
-          "id": "public-lesejahr-2027-09-detail-2",
-          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
-        },
-        {
           "id": "public-lesejahr-2027-10-heading",
           "markdown": "# Lesejahr 10: Der merkwürdige Fall von Dr. Jekyll und Mr. Hyde"
         },
         {
           "id": "public-lesejahr-2027-10-detail-1",
           "markdown": "**Lesestart am 1. Oktober 2027:** Robert Louis Stevenson – **Der merkwürdige Fall von Dr. Jekyll und Mr. Hyde**."
-        },
-        {
-          "id": "public-lesejahr-2027-10-detail-2",
-          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
         },
         {
           "id": "public-lesejahr-2027-10-detail-3",
@@ -833,20 +793,12 @@
           "markdown": "**Lesestart am 1. November 2027:** Erich Maria Remarque – **Der Feind**."
         },
         {
-          "id": "public-lesejahr-2027-11-detail-2",
-          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
-        },
-        {
           "id": "public-lesejahr-2027-12-heading",
           "markdown": "# Lesejahr 12: Und dann gab’s keines mehr"
         },
         {
           "id": "public-lesejahr-2027-12-detail-1",
           "markdown": "**Lesestart am 1. Dezember 2027:** Agatha Christie – **Und dann gab’s keines mehr**."
-        },
-        {
-          "id": "public-lesejahr-2027-12-detail-2",
-          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
         }
       ]
     },
@@ -1704,7 +1656,11 @@
       "type": "reading",
       "reading": {
         "author": "Fjodor Dostojewski",
-        "title": "Aufzeichnungen aus dem Kellerloch"
+        "title": "Aufzeichnungen aus dem Kellerloch",
+        "cover": {
+          "src": "https://covers.openlibrary.org/b/id/996910-M.jpg?default=false",
+          "source": "https://openlibrary.org/books/OL9018813M"
+        }
       },
       "locations": []
     },
@@ -1723,7 +1679,11 @@
       "type": "reading",
       "reading": {
         "author": "Friedrich Dürrenmatt",
-        "title": "Der Auftrag"
+        "title": "Der Auftrag",
+        "cover": {
+          "src": "https://covers.openlibrary.org/b/id/4113861-M.jpg?default=false",
+          "source": "https://openlibrary.org/books/OL2355570M"
+        }
       },
       "locations": []
     },
@@ -1742,7 +1702,11 @@
       "type": "reading",
       "reading": {
         "author": "Andreas Latzko",
-        "title": "Menschen im Krieg"
+        "title": "Menschen im Krieg",
+        "cover": {
+          "src": "https://www.milena-verlag.at/images/buecher/978-3-902950-116.jpg",
+          "source": "https://www.milena-verlag.at/index.php?item=beastie_books&show_details=191"
+        }
       },
       "locations": []
     },
@@ -1761,7 +1725,11 @@
       "type": "reading",
       "reading": {
         "author": "Heinrich von Kleist",
-        "title": "Michael Kohlhaas"
+        "title": "Michael Kohlhaas",
+        "cover": {
+          "src": "https://covers.openlibrary.org/b/id/1010670-M.jpg?default=false",
+          "source": "https://openlibrary.org/books/OL9042097M"
+        }
       },
       "locations": []
     },
@@ -1786,6 +1754,10 @@
           "title": "Im Dickicht",
           "optional": true,
           "url": "https://www.thomas-golnik.de/2019/09/28/im-dickicht/"
+        },
+        "cover": {
+          "src": "https://covers.openlibrary.org/b/id/1014221-M.jpg?default=false",
+          "source": "https://openlibrary.org/books/OL9048460M"
         }
       },
       "locations": []
@@ -1805,7 +1777,11 @@
       "type": "reading",
       "reading": {
         "author": "Wolfgang Herrndorf",
-        "title": "Tschick"
+        "title": "Tschick",
+        "cover": {
+          "src": "https://covers.openlibrary.org/b/id/8418261-M.jpg?default=false",
+          "source": "https://openlibrary.org/books/OL25302940M"
+        }
       },
       "locations": []
     },
@@ -1824,7 +1800,11 @@
       "type": "reading",
       "reading": {
         "author": "Edlef Köppen",
-        "title": "Heeresbericht"
+        "title": "Heeresbericht",
+        "cover": {
+          "src": "https://covers.openlibrary.org/b/id/14977222-M.jpg?default=false",
+          "source": "https://openlibrary.org/books/OL15267960M"
+        }
       },
       "locations": []
     },
@@ -1843,7 +1823,11 @@
       "type": "reading",
       "reading": {
         "author": "Marc Aurel",
-        "title": "Selbstbetrachtungen"
+        "title": "Selbstbetrachtungen",
+        "cover": {
+          "src": "https://covers.openlibrary.org/b/id/9929759-M.jpg?default=false",
+          "source": "https://openlibrary.org/books/OL25548938M"
+        }
       },
       "locations": []
     },
@@ -1862,7 +1846,11 @@
       "type": "reading",
       "reading": {
         "author": "Jorge Luis Borges",
-        "title": "Spiegel und Maske"
+        "title": "Spiegel und Maske",
+        "cover": {
+          "src": "https://covers.openlibrary.org/b/id/1021880-M.jpg?default=false",
+          "source": "https://openlibrary.org/books/OL9065949M"
+        }
       },
       "locations": []
     },
@@ -1887,6 +1875,10 @@
           "title": "Die Familie des Wurdalak",
           "optional": true,
           "url": "https://projekt-gutenberg.org/authors/alexei-konstantinowitsch-tolstoi/books/die-familie-des-wurdalaken/"
+        },
+        "cover": {
+          "src": "https://www.reclam.de/fileadmin/Reclam/Produkte/Cover/9783150206119.jpg",
+          "source": "https://www.hugendubel.de/de/taschenbuch/robert_louis_stevenson-der_merkwuerdige_fall_von_dr_jekyll_und_mr_hyde-39091146-produkt-details.html"
         }
       },
       "locations": []
@@ -1906,7 +1898,11 @@
       "type": "reading",
       "reading": {
         "author": "Erich Maria Remarque",
-        "title": "Der Feind"
+        "title": "Der Feind",
+        "cover": {
+          "src": "https://covers.openlibrary.org/b/id/3205673-M.jpg?default=false",
+          "source": "https://openlibrary.org/books/OL12728089M"
+        }
       },
       "locations": []
     },
@@ -1925,7 +1921,11 @@
       "type": "reading",
       "reading": {
         "author": "Agatha Christie",
-        "title": "Und dann gab’s keines mehr"
+        "title": "Und dann gab’s keines mehr",
+        "cover": {
+          "src": "https://hoffmann-und-campe.de/cdn/shop/files/odoo_9783455016949.jpg?v=1744154823",
+          "source": "https://hoffmann-und-campe.de/products/65289-und-dann-gabs-keines-mehr"
+        }
       },
       "locations": []
     }

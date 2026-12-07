@@ -75,3 +75,5 @@
 
 /* Each annual month keeps its own native, keyboard-accessible disclosure. */
 .month-event-list{margin-top:9px}.month-event-list>summary{list-style:none;cursor:pointer;min-height:34px;padding:8px 0;font-size:12px;line-height:1.5;color:#77777e;width:fit-content}.month-event-list>summary::-webkit-details-marker{display:none}.month-event-list>summary::after{content:' ▾';margin-left:4px}.month-event-list[open]>summary::after{content:' ▴'}.month-event-list .month-events{margin-top:3px;min-height:0}.month-view .month-event-list{display:none}.reading-extra{display:block;font-size:13px;color:#60606a;line-height:1.5;margin-top:5px;overflow-wrap:anywhere}
+
+.book-cover{margin:0 0 22px;width:90px}.book-cover[hidden]{display:none}.book-cover a{display:block;width:90px}.book-cover img{display:block;width:90px;height:140px;object-fit:contain;object-position:left top;filter:drop-shadow(0 1px 2px #0002)}

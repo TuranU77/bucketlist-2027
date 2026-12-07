@@ -64,7 +64,8 @@ for(const item of reading){
  assert(!('pages' in item.reading)&&!('totalPages' in item.reading));
  assert(!item.reading.supplement||!('pages' in item.reading.supplement));
  const text=data.pages[0].blocks.filter(block=>block.id.startsWith('public-'+item.id+'-detail-')).map(block=>block.markdown).join(' ');
- assert(!/\d+\s*(S\.|Seiten)/.test(text));assert(text.includes('keine Frist'));assert(item.date.includes('keine Frist'));
+ assert(!/\d+\s*(S\.|Seiten)/.test(text));assert(!text.includes('Die Markierung ist ein'));assert(item.date.includes('keine Frist'));
+ assert(item.reading.cover.src.startsWith('https://'));assert(item.reading.cover.source.startsWith('https://'));
 }
 const ithMay=data.calendarEvents.find(event=>event.experienceId==='ith-felsklettern-mai-2027'),ithJune=data.calendarEvents.find(event=>event.experienceId==='ith-felsklettern-juni-2027');
 assert.deepEqual([ithMay.start,ithMay.end,ithJune.start,ithJune.end],['2027-05-19','2027-05-20','2027-06-01','2027-06-02']);
