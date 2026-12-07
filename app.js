@@ -90,7 +90,19 @@ function renderCategoryList(){
 function openCategory(category){activeCategory=category;renderCategoryList();$('#category-dialog').showModal();$('#category-dialog').scrollTop=0;document.body.classList.add('modal-open');renderCategoryChips();$('#close-category').focus();}
 
 document.addEventListener('toggle',event=>{const list=event.target;if(list.matches?.('[data-month-list]')&&list.isConnected){if(list.open)openMonthLists.add(Number(list.dataset.monthList));else openMonthLists.delete(Number(list.dataset.monthList));}},true);
+function renderProgress(){
+  const ids=[...new Set(items.map(item=>item.id))],total=ids.length,done=ids.filter(isCompleted).length;
+  const percent=total?Math.round(done/total*100):0,progress=$('#year-progress'),water=$('#progress-water');
+  progress.hidden=false;
+  progress.setAttribute('aria-valuenow',String(percent));
+  progress.setAttribute('aria-valuetext',`${done} von ${total} Erlebnissen erledigt · ${percent} Prozent`);
+  progress.title=`${done} von ${total} Erlebnissen erledigt`;
+  $('#progress-number').textContent=percent+'%';
+  water.toggleAttribute('hidden',done===0);
+  water.setAttribute('transform',`translate(0 ${done===total&&total?2:36-(total?done/total:0)*28})`);
+}
 function render(){
+  renderProgress();
   document.querySelectorAll('[data-month-list]').forEach(list=>{if(list.open)openMonthLists.add(Number(list.dataset.monthList));else openMonthLists.delete(Number(list.dataset.monthList));});
   renderCategoryChips();
   renderPending();
