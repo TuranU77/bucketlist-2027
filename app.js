@@ -32,6 +32,7 @@ function monthHTML(m){
   return `<article class="month" id="month-${m+1}" aria-label="${monthNames[m]} ${year}"><div class="month-header"><button class="month-title" data-month="${m}" aria-label="${monthNames[m]} ${year} in Monatsansicht öffnen">${pad(m+1)}</button>${events.length?`<span class="month-count">${events.length} ${events.length===1?'Plan':'Pläne'}</span>`:''}</div><div class="weekdays" aria-hidden="true">${['Mo','Di','Mi','Do','Fr','Sa','So'].map((day,index)=>`<span class="weekday ${index>4?'weekend':''}">${day}</span>`).join('')}</div><div class="days" style="--range-lanes:${laneCount}">${days}</div><div class="month-events">${events.map(eventRow).join('')||'<p class="no-events">Keine Pläne</p>'}</div></article>`;
 }
 function render(){
+  $('.calendar-options').hidden=view==='year';
   $('#period-label').textContent=view==='year'?year:`${pad(month+1)} / ${year}`;
   const legendEvents=[...new Map(visibleEvents().map(event=>[event.experienceId,event])).values()];$('.legend').innerHTML=legendEvents.map(event=>`<span><i class="range-swatch ${eventColor(event)}" aria-hidden="true"></i>${escapeHTML(event.title)}</span>`).join('');
   $('#calendar').classList.toggle('month-view',view==='month');$('#calendar').setAttribute('aria-label',`${view==='year'?'Jahreskalender':'Monatskalender'} ${view==='year'?'':monthNames[month]+' '}${year}`);

@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-06T22:50:31.480055+00:00",
+  "syncedAt": "2026-12-07T11:02:40.983225+00:00",
   "pages": [
     {
       "id": "page_7da21e14c7ec8191b3f186f713cf6b41",
@@ -211,6 +211,74 @@
         {
           "id": "3a33c3d9-c2fe-48ef-ba20-deed74edc95b",
           "markdown": "Private Jahreskarte für Erlebnisse. Ein Planungsfenster ist noch kein Termin. Fixe Daten kommen erst nach deiner Entscheidung in iCloud. **Planungsstandard:** Bei jedem Wunsch mit flexiblen Daten mehrere realistische Zeitfenster vergleichen: langjährige Temperaturen, Niederschlag und möglichst Regentage, Andrang und Großveranstaltungen, Preise und Verbindungen, passende Kalendertage. Foren und Erfahrungsberichte als Hinweise kennzeichnen; offizielle Daten haben Vorrang. Eine Wettervorhersage erst kurz vorher nutzen."
+        },
+        {
+          "id": "public-schmiedekurs-karlshoehe-heading",
+          "markdown": "# März: Schmiedekurs auf Gut Karlshöhe"
+        },
+        {
+          "id": "public-schmiedekurs-karlshoehe-detail-1",
+          "markdown": "**Samstag, 13. März 2027 · 10–15 Uhr (Europe/Berlin).** Schmiedekurs auf Gut Karlshöhe, Karlshöhe 60d, Hamburg-Bramfeld. Vorgemerkt, nicht gebucht; Plätze nur auf Anfrage."
+        },
+        {
+          "id": "public-schmiedekurs-karlshoehe-detail-2",
+          "markdown": "**Kosten: 338 € inklusive Material.**"
+        },
+        {
+          "id": "public-schmiedekurs-karlshoehe-detail-3",
+          "markdown": "[Termin und Anmeldung bei Gut Karlshöhe](https://www.gut-karlshoehe.de/aktuelles/news/veranstaltung/schmiede-workshop-abenteuer-messer-schmieden-2/)"
+        },
+        {
+          "id": "public-tag-zu-zweit-juni-heading",
+          "markdown": "# 26. Juni: Ein Tag zu zweit"
+        },
+        {
+          "id": "public-tag-zu-zweit-juni-detail-1",
+          "markdown": "**Samstag, 26. Juni 2027 · ganztägig (Europe/Berlin).** Flexible Vormerkung, nicht gebucht. **Programm offen.**"
+        },
+        {
+          "id": "public-tag-zu-zweit-juni-detail-2",
+          "markdown": "**Alternative: Sonntag, 27. Juni 2027, ganztägig.**"
+        },
+        {
+          "id": "public-tag-zu-zweit-juli-heading",
+          "markdown": "# 17. Juli: Ein Tag zu zweit"
+        },
+        {
+          "id": "public-tag-zu-zweit-juli-detail-1",
+          "markdown": "**Samstag, 17. Juli 2027 · ganztägig (Europe/Berlin).** Flexibler Platzhalter, nicht gebucht. **Programm offen.**"
+        },
+        {
+          "id": "public-wattwandern-oland-heading",
+          "markdown": "# August: Wattwanderung nach Hallig Oland"
+        },
+        {
+          "id": "public-wattwandern-oland-detail-1",
+          "markdown": "**Flexibles Fenster: 7.–14. August 2027 (Europe/Berlin) für einen Ausflug.** Noch kein bestätigter Termin, nichts gebucht. Der konkrete Tag wird erst nach bestätigter Führung und Wetterwahl festgelegt."
+        },
+        {
+          "id": "public-wattwandern-oland-detail-2",
+          "markdown": "**Hauptvariante: geführt hin und zurück zu Fuß, ohne Schiff.** Dagebüll → Hallig Oland → Dagebüll: **12 km insgesamt**, rund **6 Stunden inklusive etwa 2 Stunden auf Oland**. Gelisteter Richtpreis: **12 € pro erwachsener Person**."
+        },
+        {
+          "id": "public-wattwandern-oland-detail-3",
+          "markdown": "**Wetterwunsch:** trocken, windarm, um 24 °C nach heißen Tagen. Dies ist ein Wunsch für die Terminwahl, keine Wettervorhersage."
+        },
+        {
+          "id": "public-wattwandern-oland-detail-4",
+          "markdown": "**Der Lorendamm ist kein öffentlicher Fußweg und nicht Teil der Wanderung.**"
+        },
+        {
+          "id": "public-wattwandern-oland-detail-5",
+          "markdown": "**Optionale Übernachtung im selben Ausflug:** geführt hinwandern, eine Nacht im Langhaus Aussichtsreich, Ferienwohnung „Blütenreich“. Am Folgetag nach Vereinbarung mit der Gastgeber-Lore zurück: **20–30 Minuten auf Schienen, kein Schiff**. Gepäckabholung nach Vereinbarung."
+        },
+        {
+          "id": "public-wattwandern-oland-detail-6",
+          "markdown": "**Übernachtungs-Richtpreis: 95 € pro Nacht für zwei inklusive Lorentransfer.** Verfügbarkeit und Endpreis sind unbestätigt; nichts gebucht."
+        },
+        {
+          "id": "public-wattwandern-oland-detail-7",
+          "markdown": "[Geführte Wattwanderungen und Termine](https://www.wattwanderung.eu/termine-wattwanderungen) · [Lorenbahn bei Dagebüll Tourismus](https://www.dagebuell-tourismus.de/typisch-dagebuell/lorenbahn) · [Ferienwohnung Blütenreich](https://langhaus-aussichtsreich.de/ferienwohnung-bluetenreich/) · [Anreise und Rückfahrt nach Vereinbarung](https://langhaus-aussichtsreich.de/von-und-nach-oland/)"
         }
       ]
     },
@@ -460,6 +528,58 @@
       "art": "kunst",
       "word": "",
       "description": "Bestickter Teppich und traditionelle Webmuster im Künstlerhaus Sootbörn. Eintrittspreis nicht angegeben."
+    },
+    {
+      "id": "schmiedekurs-karlshoehe",
+      "title": "Schmiedekurs auf Gut Karlshöhe",
+      "place": "Karlshöhe 60d · Hamburg-Bramfeld",
+      "month": 3,
+      "date": "13. März 2027 · 10–15 Uhr",
+      "status": "Vorgemerkt · nicht gebucht · Plätze auf Anfrage",
+      "category": "Kunst & Kultur",
+      "description": "Schmiedekurs auf Gut Karlshöhe. 338 € inklusive Material; Plätze nur auf Anfrage.",
+      "match": "März: Schmiedekurs auf Gut Karlshöhe",
+      "art": "kunst",
+      "word": ""
+    },
+    {
+      "id": "tag-zu-zweit-juni",
+      "title": "Ein Tag zu zweit",
+      "place": "",
+      "month": 6,
+      "date": "26. Juni 2027 · ganztägig · flexibel",
+      "status": "Flexible Vormerkung · nicht gebucht",
+      "category": "Draußen",
+      "description": "Ein flexibler ganztägiger Platzhalter. Programm offen. Alternative: 27. Juni.",
+      "match": "26. Juni: Ein Tag zu zweit",
+      "art": "kunst",
+      "word": ""
+    },
+    {
+      "id": "tag-zu-zweit-juli",
+      "title": "Ein Tag zu zweit",
+      "place": "",
+      "month": 7,
+      "date": "17. Juli 2027 · ganztägig · flexibel",
+      "status": "Flexibler Platzhalter · nicht gebucht",
+      "category": "Draußen",
+      "description": "Ein flexibler ganztägiger Platzhalter. Programm offen.",
+      "match": "17. Juli: Ein Tag zu zweit",
+      "art": "kunst",
+      "word": ""
+    },
+    {
+      "id": "wattwandern-oland",
+      "title": "Wattwanderung: Dagebüll → Hallig Oland",
+      "place": "Dagebüll · Hallig Oland",
+      "month": 8,
+      "date": "7.–14. August 2027 · flexibles Ausflugsfenster",
+      "status": "Flexibles Suchfenster · Termin unbestätigt · nicht gebucht",
+      "category": "Draußen",
+      "description": "Geführter Ausflug zu Fuß hin und zurück. Optional eine Nacht auf Oland mit Rückfahrt per Gastgeber-Lore.",
+      "match": "August: Wattwanderung nach Hallig Oland",
+      "art": "kunst",
+      "word": ""
     }
   ],
   "calendarEvents": [
@@ -602,6 +722,62 @@
       "kind": "primary",
       "status": "Vorgemerkt · nicht gebucht",
       "color": "pink"
+    },
+    {
+      "experienceId": "schmiedekurs-karlshoehe",
+      "title": "Schmiedekurs auf Gut Karlshöhe",
+      "status": "Vorgemerkt · nicht gebucht · Plätze auf Anfrage",
+      "color": "orange",
+      "timeZone": "Europe/Berlin",
+      "id": "schmiedekurs-karlshoehe-2027-03-13",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "time": "10:00–15:00",
+      "kind": "primary"
+    },
+    {
+      "experienceId": "tag-zu-zweit-juni",
+      "title": "Ein Tag zu zweit",
+      "status": "Flexible Vormerkung · nicht gebucht",
+      "color": "pink",
+      "timeZone": "Europe/Berlin",
+      "id": "tag-zu-zweit-2027-06-26",
+      "start": "2027-06-26",
+      "end": "2027-06-26",
+      "kind": "primary"
+    },
+    {
+      "experienceId": "tag-zu-zweit-juni",
+      "title": "Ein Tag zu zweit",
+      "status": "Alternative · flexibel · nicht gebucht",
+      "color": "pink",
+      "timeZone": "Europe/Berlin",
+      "id": "tag-zu-zweit-2027-06-27",
+      "start": "2027-06-27",
+      "end": "2027-06-27",
+      "kind": "alternative"
+    },
+    {
+      "experienceId": "tag-zu-zweit-juli",
+      "title": "Ein Tag zu zweit",
+      "status": "Flexibler Platzhalter · nicht gebucht",
+      "color": "pink",
+      "timeZone": "Europe/Berlin",
+      "id": "tag-zu-zweit-2027-07-17",
+      "start": "2027-07-17",
+      "end": "2027-07-17",
+      "kind": "primary"
+    },
+    {
+      "experienceId": "wattwandern-oland",
+      "title": "Wattwanderung: Dagebüll → Hallig Oland",
+      "status": "Flexibles Suchfenster · Termin unbestätigt · nicht gebucht",
+      "color": "teal",
+      "timeZone": "Europe/Berlin",
+      "id": "wattwandern-oland-2027-08",
+      "start": "2027-08-07",
+      "end": "2027-08-14",
+      "kind": "primary"
     }
   ],
   "flexibleEvents": [

@@ -56,3 +56,5 @@
 .multi-choice{background:#fafafa;border-left-width:3px}
 .month-view .day-label,.month-view .day-number,.month-view .day-number.day-circle{display:grid;place-items:center;width:22px;min-width:22px;height:22px;flex-shrink:0;padding:0;line-height:1}
 @media(max-width:650px){.year-grid:not(.month-view) .days{row-gap:5px}.year-grid:not(.month-view) .day-label,.year-grid:not(.month-view) .day-number,.year-grid:not(.month-view) .day-number.day-circle{font-size:11px}}
+
+.calendar-options[hidden]{display:none}
