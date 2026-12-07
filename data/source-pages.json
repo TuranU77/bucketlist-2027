@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-07T22:59:40.779823Z",
+  "syncedAt": "2026-12-07T23:08:14.859573Z",
   "pages": [
     {
       "id": "page_7da21e14c7ec8191b3f186f713cf6b41",
@@ -174,7 +174,7 @@
         },
         {
           "id": "a91eede2-1979-4820-b817-04dfca4d642e",
-          "markdown": "**2 · Oktober/November · zweites flexibles Suchfenster.** Eine andere neue Astronomie-Show mit Tiefgang. Keine Musikshows, Einsteigerprogramme oder bloßen Wiederaufnahmen. [Offizieller Spielplan](https://www.planetarium-hamburg.de/de/spielplan)"
+          "markdown": "**2 · Oktober · zweites flexibles Suchfenster.** Eine andere neue Astronomie-Show mit Tiefgang. Keine Musikshows, Einsteigerprogramme oder bloßen Wiederaufnahmen. [Offizieller Spielplan](https://www.planetarium-hamburg.de/de/spielplan)"
         },
         {
           "id": "2033746b-2ca1-4a4c-bbc1-75016f5b0559",
@@ -982,14 +982,13 @@
       "months": [
         3,
         4,
-        10,
-        11
+        10
       ],
-      "date": "Frühjahr & Herbst 2027",
+      "date": "Frühjahr & Oktober 2027",
       "status": "Flexibel · 2 Besuche",
       "art": "wissen",
       "word": "",
-      "description": "Neue Astronomie mit Tiefgang. Im Frühjahr ein erster KosmoTalk-Kandidat, im Herbst Raum für eine echte Neuheit.",
+      "description": "Neue Astronomie mit Tiefgang. Im Frühjahr ein erster KosmoTalk-Kandidat, im Oktober Raum für eine echte Neuheit.",
       "locations": [
         {
           "label": "Planetarium Hamburg · Linnering 1",
@@ -2596,8 +2595,9 @@
     {
       "experienceId": "planetarium",
       "title": "Planetarium · zweiter Besuch",
-      "window": "Oktober / November",
-      "description": "Neue Astronomie-Show; konkreter Termin offen."
+      "window": "Oktober 2027 · Tag offen",
+      "description": "Neue Astronomie-Show; konkreter Termin offen.",
+      "month": 10
     },
     {
       "experienceId": "stealers",
