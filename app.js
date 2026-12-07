@@ -3,6 +3,24 @@ const $=selector=>document.querySelector(selector);
 const monthNames=['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
 const year=2027;
 let snapshot,items=[],month=0,view='year',showAlternatives=false,query='',lastTrigger=null;
+const completionStorageKey='bucketlist-2027-completed-v1';
+let completionStorageAvailable=true;
+function readCompleted(){try{const saved=JSON.parse(localStorage.getItem(completionStorageKey)||'[]');return new Set(Array.isArray(saved)?saved.filter(id=>typeof id==='string'):[]);}catch{completionStorageAvailable=false;return new Set();}}
+let completedIds=readCompleted();
+const isCompleted=id=>completedIds.has(id);
+function completionMark(id,extraClass=''){return isCompleted(id)?`<span class="completion-check ${extraClass}" role="img" aria-label="Erledigt">✓</span>`:'';}
+const completionLabel=id=>isCompleted(id)?', erledigt':'';
+function updateCompletionControl(id){const button=$('#completion-toggle');if(!button)return;const done=isCompleted(id);button.setAttribute('aria-pressed',String(done));button.textContent=done?'Als offen markieren':'Als erledigt markieren';$('#completion-state').textContent=(done?'Erledigt. ':'Offen. ')+(completionStorageAvailable?'Nur in diesem Browser gespeichert.':'Nur für diese Sitzung; Browserspeicher nicht verfügbar.');}
+function toggleCompletion(id){
+  if(!items.some(item=>item.id===id))return;
+  if(isCompleted(id))completedIds.delete(id);else completedIds.add(id);
+  try{localStorage.setItem(completionStorageKey,JSON.stringify([...completedIds].sort()));completionStorageAvailable=true;}catch{completionStorageAvailable=false;}
+  const previous=lastTrigger,identity=previous?{...previous.dataset}:null,wasRow=previous?.classList.contains('event-row');
+  render();
+  if(identity){lastTrigger=Array.from(document.querySelectorAll('[data-event-id],[data-day],[data-detail]')).find(el=>(!identity.eventId||el.dataset.eventId===identity.eventId)&&(!identity.day||el.dataset.day===identity.day)&&(!identity.detail||el.dataset.detail===identity.detail)&&(!wasRow||el.classList.contains('event-row')))||null;}
+  updateCompletionControl(id);
+}
+
 const colorFor=category=>({'Kunst & Kultur':'kultur','Draußen':'berge','Wissen':'wissen','Sport':'sport'}[category]||'kultur');
 const pad=value=>String(value).padStart(2,'0');
 const isoDate=(y,m,d)=>`${y}-${pad(m+1)}-${pad(d)}`;
@@ -12,7 +30,7 @@ function monthEvents(m){const first=isoDate(year,m,1),last=isoDate(year,m,new Da
 const rangeColors=['violet','green','blue','orange','pink','teal'];
 function eventColor(event){const experience=items.find(i=>i.id===event.experienceId);const fallback=({'Kunst & Kultur':'violet','Draußen':'green','Wissen':'blue','Sport':'orange'}[experience?.category]||rangeColors[Math.max(0,items.indexOf(experience))%rangeColors.length]);return `range-${rangeColors.includes(event.color)?event.color:fallback}`;}
 function assignLanes(events){const ends=[];return events.map(event=>{let lane=ends.findIndex(end=>end<event.start);if(lane<0)lane=ends.length;ends[lane]=event.end;return {...event,lane};});}
-function eventRow(event){const start=new Date(event.start+'T12:00:00Z'),end=new Date(event.end+'T12:00:00Z');const days=event.start===event.end?String(start.getUTCDate()):`${start.getUTCDate()}–${end.getUTCDate()}`;return `<button class="event-row ${eventColor(event)} ${event.kind==='alternative'?'alternative':''}" data-event-id="${escapeHTML(event.id)}" aria-label="${escapeHTML(event.title+', '+dateLabel(event)+', '+event.status)}"><i class="event-dot" aria-hidden="true"></i><span class="event-day">${days}</span><span class="event-name">${escapeHTML(event.title)}</span></button>`;}
+function eventRow(event){const start=new Date(event.start+'T12:00:00Z'),end=new Date(event.end+'T12:00:00Z');const days=event.start===event.end?String(start.getUTCDate()):`${start.getUTCDate()}–${end.getUTCDate()}`;return `<button class="event-row ${eventColor(event)} ${event.kind==='alternative'?'alternative':''}" data-event-id="${escapeHTML(event.id)}" aria-label="${escapeHTML(event.title+', '+dateLabel(event)+', '+event.status+completionLabel(event.experienceId))}"><i class="event-dot" aria-hidden="true"></i><span class="event-day">${days}</span><span class="event-name">${escapeHTML(event.title)}</span>${completionMark(event.experienceId)}</button>`;}
 function monthHTML(m){
   const first=new Date(Date.UTC(year,m,1)),offset=(first.getUTCDay()+6)%7,total=new Date(Date.UTC(year,m+1,0)).getUTCDate(),events=assignLanes(monthEvents(m));
   const laneCount=Math.max(1,...events.map(e=>e.lane+1));
@@ -26,7 +44,7 @@ function monthHTML(m){
     const singleHits=hits.filter(hit=>hit.start===hit.end);
     const circleColors=singleHits.map(hit=>({violet:'#8843d1',green:'#14844b',blue:'#176bd7',orange:'#cd6700',pink:'#c92b78',teal:'#008b92'}[eventColor(hit).replace('range-','')]));
     const circleStyle=circleColors.length?`background:conic-gradient(${circleColors.map((color,index)=>`${color} ${index*100/circleColors.length}% ${(index+1)*100/circleColors.length}%`).join(',')});`:'';
-    days+=`<div class="day event ${singleHits.length?'has-day-circle':''} ${weekend} ${todayClass}" style="--range-lanes:${laneCount}"><div class="day-bands" aria-label="Markierte Zeiträume">${bands}</div><button class="day-number ${singleHits.length?'day-circle':''}" style="${circleStyle}" data-day="${iso}" aria-label="${day}. ${monthNames[m]} ${year}: ${escapeHTML(hits.map(hit=>hit.title+', '+hit.status).join('; '))}"><span>${day}</span></button>${hits.map(hit=>`<button class="day-event-name ${eventColor(hit)} ${hit.kind==='alternative'?'alternative':''}" data-event-id="${escapeHTML(hit.id)}">${escapeHTML(hit.title)}</button>`).join('')}</div>`;
+    days+=`<div class="day event ${singleHits.length?'has-day-circle':''} ${weekend} ${todayClass}" style="--range-lanes:${laneCount}"><div class="day-bands" aria-label="Markierte Zeiträume">${bands}</div><button class="day-number ${singleHits.length?'day-circle':''}" style="${circleStyle}" data-day="${iso}" aria-label="${day}. ${monthNames[m]} ${year}: ${escapeHTML(hits.map(hit=>hit.title+', '+hit.status+completionLabel(hit.experienceId)).join('; '))}"><span>${day}</span></button>${hits.every(hit=>isCompleted(hit.experienceId))?completionMark(hits[0].experienceId,'day-completion'):''}${hits.map(hit=>`<button class="day-event-name ${eventColor(hit)} ${hit.kind==='alternative'?'alternative':''}" data-event-id="${escapeHTML(hit.id)}">${escapeHTML(hit.title)}${completionMark(hit.experienceId)}</button>`).join('')}</div>`;
 
   }
   return `<article class="month" id="month-${m+1}" aria-label="${monthNames[m]} ${year}"><div class="month-header"><button class="month-title" data-month="${m}" aria-label="${monthNames[m]} ${year} in Monatsansicht öffnen">${pad(m+1)}</button>${events.length?`<span class="month-count">${events.length} ${events.length===1?'Plan':'Pläne'}</span>`:''}</div><div class="weekdays" aria-hidden="true">${['Mo','Di','Mi','Do','Fr','Sa','So'].map((day,index)=>`<span class="weekday ${index>4?'weekend':''}">${day}</span>`).join('')}</div><div class="days" style="--range-lanes:${laneCount}">${days}</div><div class="month-events">${events.map(eventRow).join('')||'<p class="no-events">Keine Pläne</p>'}</div></article>`;
@@ -42,10 +60,10 @@ function render(){
   $('#results').textContent=`${visibleEvents().filter(e=>e.start.startsWith(String(year))||e.end.startsWith(String(year))).length} Zeitfenster im Kalender ${year}${query?' für '+query:''}`;
   const flexible=year===2027?(snapshot.flexibleEvents||[]).filter(e=>`${e.title} ${e.window}`.toLocaleLowerCase('de').includes(query)):[];
   $('.flexible-section').hidden=!flexible.length;
-  $('#flexible').innerHTML=flexible.map(e=>{const item=items.find(i=>i.id===e.experienceId);return `<button class="flexible-event color-${colorFor(item?.category)}-event" data-detail="${escapeHTML(e.experienceId)}"><i class="event-dot" aria-hidden="true"></i><div><strong>${escapeHTML(e.title)}</strong><small>${escapeHTML(e.window)}</small><p>${escapeHTML(e.description)}</p></div></button>`;}).join('');
+  $('#flexible').innerHTML=flexible.map(e=>{const item=items.find(i=>i.id===e.experienceId);return `<button class="flexible-event color-${colorFor(item?.category)}-event" data-detail="${escapeHTML(e.experienceId)}"><i class="event-dot" aria-hidden="true"></i><div><strong>${escapeHTML(e.title)}${completionMark(e.experienceId)}</strong><small>${escapeHTML(e.window)}</small><p>${escapeHTML(e.description)}</p></div></button>`;}).join('');
 }
 function openEvent(event,trigger){openDetail(event.experienceId,trigger,event);}
-function openDay(iso,trigger){const hits=visibleEvents().filter(e=>e.start<=iso&&e.end>=iso);if(hits.length===1){openEvent(hits[0],trigger);return;}lastTrigger=trigger;$('#detail-body').innerHTML=`<h2 id="detail-title">${new Date(iso+'T12:00:00Z').toLocaleDateString('de-DE',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}</h2>${hits.map(e=>`<button class="multi-choice ${eventColor(e)}" data-event-id="${escapeHTML(e.id)}">${escapeHTML(e.title)} · ${escapeHTML(e.status)}</button>`).join('')}`;$('#detail').showModal();document.body.classList.add('modal-open');$('#close-detail').focus();}
+function openDay(iso,trigger){const hits=visibleEvents().filter(e=>e.start<=iso&&e.end>=iso);if(hits.length===1){openEvent(hits[0],trigger);return;}lastTrigger=trigger;$('#detail-body').innerHTML=`<h2 id="detail-title">${new Date(iso+'T12:00:00Z').toLocaleDateString('de-DE',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}</h2>${hits.map(e=>`<button class="multi-choice ${eventColor(e)}" data-event-id="${escapeHTML(e.id)}">${escapeHTML(e.title)} · ${escapeHTML(e.status)}${completionMark(e.experienceId)}</button>`).join('')}`;$('#detail').showModal();document.body.classList.add('modal-open');$('#close-detail').focus();}
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function safeURL(url){try{const u=new URL(url);return /^https?:$/.test(u.protocol)?u.href:'#';}catch{return '#';}}
@@ -60,7 +78,8 @@ function sections(blocks){const result=[];for(const b of blocks){if(b.markdown.s
 function openDetail(id,trigger,calendarEvent){
   const item=items.find(i=>i.id===id);if(!item)return;lastTrigger=trigger;
   const route=snapshot.pages[1];
-  $('#detail-body').innerHTML=`<p class="detail-kicker">${escapeHTML(item.place)} · ${escapeHTML(calendarEvent?dateLabel(calendarEvent)+(calendarEvent.time?' · '+calendarEvent.time+' Uhr':'')+' · '+calendarEvent.status:item.date)}</p><h2 id="detail-title">${escapeHTML(item.title)}</h2><div class="prose">${prose(item.blocks)}</div>${id==='dolomiten'?`<details class="route-details"><summary>Vollständiger Tourenplan: Etappen, Hütten & Alternativen</summary><div class="prose">${prose(route.blocks)}</div></details>`:''}`;
+  $('#detail-body').innerHTML=`<p class="detail-kicker">${escapeHTML(item.place)} · ${escapeHTML(calendarEvent?dateLabel(calendarEvent)+(calendarEvent.time?' · '+calendarEvent.time+' Uhr':'')+' · '+calendarEvent.status:item.date)}</p><h2 id="detail-title">${escapeHTML(item.title)}</h2><div class="completion-control"><button id="completion-toggle" type="button" data-completion-id="${escapeHTML(id)}" aria-pressed="${isCompleted(id)}" aria-describedby="completion-state">${isCompleted(id)?'Als offen markieren':'Als erledigt markieren'}</button><p id="completion-state" role="status" aria-live="polite"></p></div><div class="prose">${prose(item.blocks)}</div>${id==='dolomiten'?`<details class="route-details"><summary>Vollständiger Tourenplan: Etappen, Hütten & Alternativen</summary><div class="prose">${prose(route.blocks)}</div></details>`:''}`;
+  updateCompletionControl(id);
   if(!$('#detail').open)$('#detail').showModal();$('#detail').scrollTop=0;document.body.classList.add('modal-open');$('#close-detail').focus();
   document.querySelectorAll('[data-open-route]').forEach(link=>link.addEventListener('click',event=>{event.preventDefault();const details=$('.route-details');if(details){details.open=true;details.scrollIntoView({block:'start'});details.querySelector('summary').focus();}}));
 }
@@ -68,6 +87,7 @@ $('#close-detail').addEventListener('click',()=>$('#detail').close());
 $('#detail').addEventListener('close',()=>{document.body.classList.remove('modal-open');lastTrigger?.focus();});
 $('#detail').addEventListener('click',event=>{if(event.target===$('#detail')){const r=$('#detail').getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)$('#detail').close();}});
 document.addEventListener('click',event=>{
+  const completion=event.target.closest('[data-completion-id]');if(completion){toggleCompletion(completion.dataset.completionId);return;}
   const monthButton=event.target.closest('[data-month]');if(monthButton){month=Number(monthButton.dataset.month);view='month';render();window.scrollTo({top:0});return;}
   const eventButton=event.target.closest('[data-event-id]');if(eventButton){const e=snapshot.calendarEvents.find(e=>e.id===eventButton.dataset.eventId);if(e)openEvent(e,eventButton);return;}
   const day=event.target.closest('[data-day]');if(day){openDay(day.dataset.day,day);return;}
