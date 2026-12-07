@@ -1,8 +1,15 @@
 name: Publish bucketlist
+run-name: ${{ inputs.test_retry && 'Pages – automatischer Wiederholungstest' || 'Pages veröffentlichen' }}
 on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      test_retry:
+        description: 'Ersten Veröffentlichungsversuch gezielt fehlschlagen lassen und automatische Wiederholung prüfen'
+        type: boolean
+        required: false
+        default: false
 permissions:
   contents: read
   pages: write
@@ -12,9 +19,10 @@ concurrency:
   cancel-in-progress: false
 jobs:
   deploy:
+    timeout-minutes: 45
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.retry_1.outputs.page_url || steps.retry_2.outputs.page_url || steps.retry_3.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -24,9 +32,60 @@ jobs:
       - run: node scripts/validate.mjs
       - uses: actions/configure-pages@v5
       - run: node scripts/build.mjs
-      - uses: actions/upload-pages-artifact@v3
+      # Upload exactly once. Re-uploading during a retry can create duplicate artifacts.
+      - name: Upload Pages artifact
+        id: upload
+        uses: actions/upload-pages-artifact@v3
         with:
           path: dist
-      - name: Deploy
+      # GitHub can temporarily fail to list an artifact immediately after upload:
+      # https://github.com/actions/deploy-pages/issues/451
+      - name: Deploy (attempt 1)
         id: deployment
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+        with:
+          # Manual opt-in test: the first lookup fails; retries use the real upload.
+          artifact_name: ${{ github.event_name == 'workflow_dispatch' && inputs.test_retry && 'retry-test-missing-artifact' || 'github-pages' }}
+      - name: Wait before retry 1
+        if: ${{ !cancelled() && steps.deployment.outcome == 'failure' }}
+        run: sleep 5
+      - name: Deploy (retry 1)
+        id: retry_1
+        if: ${{ !cancelled() && steps.deployment.outcome == 'failure' }}
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait before retry 2
+        if: ${{ !cancelled() && steps.retry_1.outcome == 'failure' }}
+        run: sleep 20
+      - name: Deploy (retry 2)
+        id: retry_2
+        if: ${{ !cancelled() && steps.retry_1.outcome == 'failure' }}
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait before retry 3
+        if: ${{ !cancelled() && steps.retry_2.outcome == 'failure' }}
+        run: sleep 60
+      - name: Deploy (retry 3)
+        id: retry_3
+        if: ${{ !cancelled() && steps.retry_2.outcome == 'failure' }}
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      # A recovered transient failure is green; exhausting every attempt is still red.
+      - name: Verify publication
+        if: ${{ !cancelled() && steps.upload.outcome == 'success' }}
+        env:
+          DEPLOYED: ${{ steps.deployment.outcome == 'success' || steps.retry_1.outcome == 'success' || steps.retry_2.outcome == 'success' || steps.retry_3.outcome == 'success' }}
+          FIRST_OUTCOME: ${{ steps.deployment.outcome }}
+          RETRY_1_OUTCOME: ${{ steps.retry_1.outcome }}
+          RETRY_2_OUTCOME: ${{ steps.retry_2.outcome }}
+          RETRY_3_OUTCOME: ${{ steps.retry_3.outcome }}
+        shell: bash
+        run: |
+          printf '## Pages publication\n\n| Attempt | Result |\n| --- | --- |\n| First | %s |\n| Retry 1 | %s |\n| Retry 2 | %s |\n| Retry 3 | %s |\n' \
+            "$FIRST_OUTCOME" "$RETRY_1_OUTCOME" "$RETRY_2_OUTCOME" "$RETRY_3_OUTCOME" >> "$GITHUB_STEP_SUMMARY"
+          if [[ "$DEPLOYED" != 'true' ]]; then
+            echo '::error::Pages publication failed after all automatic attempts.'
+            exit 1
+          fi
+          echo 'Pages publication completed successfully.'
