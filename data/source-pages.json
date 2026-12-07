@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-07T21:25:52.271088Z",
+  "syncedAt": "2026-12-07T22:51:00.895878Z",
   "pages": [
     {
       "id": "page_7da21e14c7ec8191b3f186f713cf6b41",
@@ -702,15 +702,11 @@
         },
         {
           "id": "public-lesejahr-2027-01-detail-1",
-          "markdown": "**Leseziel Januar 2027:** Fjodor Dostojewski – **Aufzeichnungen aus dem Kellerloch** (192 S.)."
+          "markdown": "**Lesestart am 1. Januar 2027:** Fjodor Dostojewski – **Aufzeichnungen aus dem Kellerloch**."
         },
         {
           "id": "public-lesejahr-2027-01-detail-2",
-          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
-        },
-        {
-          "id": "public-lesejahr-2027-01-detail-3",
-          "markdown": "**Monatssumme: 192 S.**"
+          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
         },
         {
           "id": "public-lesejahr-2027-02-heading",
@@ -718,15 +714,11 @@
         },
         {
           "id": "public-lesejahr-2027-02-detail-1",
-          "markdown": "**Leseziel Februar 2027:** Friedrich Dürrenmatt – **Der Auftrag** (144 S.)."
+          "markdown": "**Lesestart am 1. Februar 2027:** Friedrich Dürrenmatt – **Der Auftrag**."
         },
         {
           "id": "public-lesejahr-2027-02-detail-2",
-          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
-        },
-        {
-          "id": "public-lesejahr-2027-02-detail-3",
-          "markdown": "**Monatssumme: 144 S.**"
+          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
         },
         {
           "id": "public-lesejahr-2027-03-heading",
@@ -734,15 +726,11 @@
         },
         {
           "id": "public-lesejahr-2027-03-detail-1",
-          "markdown": "**Leseziel März 2027:** Andreas Latzko – **Menschen im Krieg** (186 S.)."
+          "markdown": "**Lesestart am 1. März 2027:** Andreas Latzko – **Menschen im Krieg**."
         },
         {
           "id": "public-lesejahr-2027-03-detail-2",
-          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
-        },
-        {
-          "id": "public-lesejahr-2027-03-detail-3",
-          "markdown": "**Monatssumme: 186 S.**"
+          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
         },
         {
           "id": "public-lesejahr-2027-04-heading",
@@ -750,15 +738,11 @@
         },
         {
           "id": "public-lesejahr-2027-04-detail-1",
-          "markdown": "**Leseziel April 2027:** Heinrich von Kleist – **Michael Kohlhaas** (135 S.)."
+          "markdown": "**Lesestart am 1. April 2027:** Heinrich von Kleist – **Michael Kohlhaas**."
         },
         {
           "id": "public-lesejahr-2027-04-detail-2",
-          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
-        },
-        {
-          "id": "public-lesejahr-2027-04-detail-3",
-          "markdown": "**Monatssumme: 135 S.**"
+          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
         },
         {
           "id": "public-lesejahr-2027-05-heading",
@@ -766,19 +750,15 @@
         },
         {
           "id": "public-lesejahr-2027-05-detail-1",
-          "markdown": "**Leseziel Mai 2027:** Albert Camus – **Der Fremde** (160 S.)."
+          "markdown": "**Lesestart am 1. Mai 2027:** Albert Camus – **Der Fremde**."
         },
         {
           "id": "public-lesejahr-2027-05-detail-2",
-          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
+          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
         },
         {
           "id": "public-lesejahr-2027-05-detail-3",
-          "markdown": "**Freiwillige Zugabe:** Ryūnosuke Akutagawa – **Im Dickicht** (ca. 10 S.). [Leselink zur freiwilligen Zugabe](https://www.thomas-golnik.de/2019/09/28/im-dickicht/)"
-        },
-        {
-          "id": "public-lesejahr-2027-05-detail-4",
-          "markdown": "**Monatssumme mit freiwilliger Zugabe: ca. 170 S.** Ohne Zugabe: 160 S.; die Zugabe ist keine Pflicht."
+          "markdown": "**Freiwillige Zugabe:** Ryūnosuke Akutagawa – **Im Dickicht**. [Leselink zur freiwilligen Zugabe](https://www.thomas-golnik.de/2019/09/28/im-dickicht/)"
         },
         {
           "id": "public-lesejahr-2027-06-heading",
@@ -786,15 +766,11 @@
         },
         {
           "id": "public-lesejahr-2027-06-detail-1",
-          "markdown": "**Leseziel Juni 2027:** Wolfgang Herrndorf – **Tschick** (256 S.)."
+          "markdown": "**Lesestart am 1. Juni 2027:** Wolfgang Herrndorf – **Tschick**."
         },
         {
           "id": "public-lesejahr-2027-06-detail-2",
-          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
-        },
-        {
-          "id": "public-lesejahr-2027-06-detail-3",
-          "markdown": "**Monatssumme: 256 S.**"
+          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
         },
         {
           "id": "public-lesejahr-2027-07-heading",
@@ -802,15 +778,11 @@
         },
         {
           "id": "public-lesejahr-2027-07-detail-1",
-          "markdown": "**Leseziel Juli 2027:** Edlef Köppen – **Heeresbericht** (292 S.)."
+          "markdown": "**Lesestart am 1. Juli 2027:** Edlef Köppen – **Heeresbericht**."
         },
         {
           "id": "public-lesejahr-2027-07-detail-2",
-          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
-        },
-        {
-          "id": "public-lesejahr-2027-07-detail-3",
-          "markdown": "**Monatssumme: 292 S.**"
+          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
         },
         {
           "id": "public-lesejahr-2027-08-heading",
@@ -818,15 +790,11 @@
         },
         {
           "id": "public-lesejahr-2027-08-detail-1",
-          "markdown": "**Leseziel August 2027:** Marc Aurel – **Selbstbetrachtungen** (264 S.)."
+          "markdown": "**Lesestart am 1. August 2027:** Marc Aurel – **Selbstbetrachtungen**."
         },
         {
           "id": "public-lesejahr-2027-08-detail-2",
-          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
-        },
-        {
-          "id": "public-lesejahr-2027-08-detail-3",
-          "markdown": "**Monatssumme: 264 S.**"
+          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
         },
         {
           "id": "public-lesejahr-2027-09-heading",
@@ -834,15 +802,11 @@
         },
         {
           "id": "public-lesejahr-2027-09-detail-1",
-          "markdown": "**Leseziel September 2027:** Jorge Luis Borges – **Spiegel und Maske** (244 S.). Gemeint ist der **ganze Erzählband**."
+          "markdown": "**Lesestart am 1. September 2027:** Jorge Luis Borges – **Spiegel und Maske**. Gemeint ist der **ganze Erzählband**."
         },
         {
           "id": "public-lesejahr-2027-09-detail-2",
-          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
-        },
-        {
-          "id": "public-lesejahr-2027-09-detail-3",
-          "markdown": "**Monatssumme: 244 S.**"
+          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
         },
         {
           "id": "public-lesejahr-2027-10-heading",
@@ -850,19 +814,15 @@
         },
         {
           "id": "public-lesejahr-2027-10-detail-1",
-          "markdown": "**Leseziel Oktober 2027:** Robert Louis Stevenson – **Der merkwürdige Fall von Dr. Jekyll und Mr. Hyde** (108 S.)."
+          "markdown": "**Lesestart am 1. Oktober 2027:** Robert Louis Stevenson – **Der merkwürdige Fall von Dr. Jekyll und Mr. Hyde**."
         },
         {
           "id": "public-lesejahr-2027-10-detail-2",
-          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
+          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
         },
         {
           "id": "public-lesejahr-2027-10-detail-3",
-          "markdown": "**Freiwillige Zugabe:** Alexei K. Tolstoi – **Die Familie des Wurdalak** (64 S.). [Leselink zur freiwilligen Zugabe](https://projekt-gutenberg.org/authors/alexei-konstantinowitsch-tolstoi/books/die-familie-des-wurdalaken/)"
-        },
-        {
-          "id": "public-lesejahr-2027-10-detail-4",
-          "markdown": "**Monatssumme mit freiwilliger Zugabe: 172 S.** Ohne Zugabe: 108 S.; die Zugabe ist keine Pflicht."
+          "markdown": "**Freiwillige Zugabe:** Alexei K. Tolstoi – **Die Familie des Wurdalak**. [Leselink zur freiwilligen Zugabe](https://projekt-gutenberg.org/authors/alexei-konstantinowitsch-tolstoi/books/die-familie-des-wurdalaken/)"
         },
         {
           "id": "public-lesejahr-2027-11-heading",
@@ -870,15 +830,11 @@
         },
         {
           "id": "public-lesejahr-2027-11-detail-1",
-          "markdown": "**Leseziel November 2027:** Erich Maria Remarque – **Der Feind** (128 S.)."
+          "markdown": "**Lesestart am 1. November 2027:** Erich Maria Remarque – **Der Feind**."
         },
         {
           "id": "public-lesejahr-2027-11-detail-2",
-          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
-        },
-        {
-          "id": "public-lesejahr-2027-11-detail-3",
-          "markdown": "**Monatssumme: 128 S.**"
+          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
         },
         {
           "id": "public-lesejahr-2027-12-heading",
@@ -886,15 +842,11 @@
         },
         {
           "id": "public-lesejahr-2027-12-detail-1",
-          "markdown": "**Leseziel Dezember 2027:** Agatha Christie – **Und dann gab’s keines mehr** (240 S.)."
+          "markdown": "**Lesestart am 1. Dezember 2027:** Agatha Christie – **Und dann gab’s keines mehr**."
         },
         {
           "id": "public-lesejahr-2027-12-detail-2",
-          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
-        },
-        {
-          "id": "public-lesejahr-2027-12-detail-3",
-          "markdown": "**Monatssumme: 240 S.**"
+          "markdown": "Die Markierung ist ein **Startpunkt, keine Frist**. Ganztägig, ohne Uhrzeit. Das Häkchen bleibt unabhängig im jeweiligen Browser gespeichert."
         }
       ]
     },
@@ -1744,17 +1696,15 @@
       "place": "",
       "category": "Wissen",
       "month": 1,
-      "date": "Januar 2027 · Leseziel · 192 S.",
-      "status": "Monatsziel · offen",
+      "date": "1. Januar 2027 · Lesestart · keine Frist",
+      "status": "Lesestart · keine Frist",
       "art": "wissen",
       "word": "",
-      "description": "Aufzeichnungen aus dem Kellerloch von Fjodor Dostojewski, 192 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "description": "Aufzeichnungen aus dem Kellerloch von Fjodor Dostojewski. Startmarke am Monatsersten, keine Frist.",
       "type": "reading",
       "reading": {
         "author": "Fjodor Dostojewski",
-        "title": "Aufzeichnungen aus dem Kellerloch",
-        "pages": 192,
-        "totalPages": 192
+        "title": "Aufzeichnungen aus dem Kellerloch"
       },
       "locations": []
     },
@@ -1765,17 +1715,15 @@
       "place": "",
       "category": "Wissen",
       "month": 2,
-      "date": "Februar 2027 · Leseziel · 144 S.",
-      "status": "Monatsziel · offen",
+      "date": "1. Februar 2027 · Lesestart · keine Frist",
+      "status": "Lesestart · keine Frist",
       "art": "wissen",
       "word": "",
-      "description": "Der Auftrag von Friedrich Dürrenmatt, 144 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "description": "Der Auftrag von Friedrich Dürrenmatt. Startmarke am Monatsersten, keine Frist.",
       "type": "reading",
       "reading": {
         "author": "Friedrich Dürrenmatt",
-        "title": "Der Auftrag",
-        "pages": 144,
-        "totalPages": 144
+        "title": "Der Auftrag"
       },
       "locations": []
     },
@@ -1786,17 +1734,15 @@
       "place": "",
       "category": "Wissen",
       "month": 3,
-      "date": "März 2027 · Leseziel · 186 S.",
-      "status": "Monatsziel · offen",
+      "date": "1. März 2027 · Lesestart · keine Frist",
+      "status": "Lesestart · keine Frist",
       "art": "wissen",
       "word": "",
-      "description": "Menschen im Krieg von Andreas Latzko, 186 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "description": "Menschen im Krieg von Andreas Latzko. Startmarke am Monatsersten, keine Frist.",
       "type": "reading",
       "reading": {
         "author": "Andreas Latzko",
-        "title": "Menschen im Krieg",
-        "pages": 186,
-        "totalPages": 186
+        "title": "Menschen im Krieg"
       },
       "locations": []
     },
@@ -1807,17 +1753,15 @@
       "place": "",
       "category": "Wissen",
       "month": 4,
-      "date": "April 2027 · Leseziel · 135 S.",
-      "status": "Monatsziel · offen",
+      "date": "1. April 2027 · Lesestart · keine Frist",
+      "status": "Lesestart · keine Frist",
       "art": "wissen",
       "word": "",
-      "description": "Michael Kohlhaas von Heinrich von Kleist, 135 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "description": "Michael Kohlhaas von Heinrich von Kleist. Startmarke am Monatsersten, keine Frist.",
       "type": "reading",
       "reading": {
         "author": "Heinrich von Kleist",
-        "title": "Michael Kohlhaas",
-        "pages": 135,
-        "totalPages": 135
+        "title": "Michael Kohlhaas"
       },
       "locations": []
     },
@@ -1828,22 +1772,18 @@
       "place": "",
       "category": "Wissen",
       "month": 5,
-      "date": "Mai 2027 · Leseziel · ca. 170 S.",
-      "status": "Monatsziel · offen",
+      "date": "1. Mai 2027 · Lesestart · keine Frist",
+      "status": "Lesestart · keine Frist",
       "art": "wissen",
       "word": "",
-      "description": "Der Fremde von Albert Camus, 160 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "description": "Der Fremde von Albert Camus. Startmarke am Monatsersten, keine Frist.",
       "type": "reading",
       "reading": {
         "author": "Albert Camus",
         "title": "Der Fremde",
-        "pages": 160,
-        "totalPages": 170,
         "supplement": {
           "author": "Ryūnosuke Akutagawa",
           "title": "Im Dickicht",
-          "pages": 10,
-          "approximate": true,
           "optional": true,
           "url": "https://www.thomas-golnik.de/2019/09/28/im-dickicht/"
         }
@@ -1857,17 +1797,15 @@
       "place": "",
       "category": "Wissen",
       "month": 6,
-      "date": "Juni 2027 · Leseziel · 256 S.",
-      "status": "Monatsziel · offen",
+      "date": "1. Juni 2027 · Lesestart · keine Frist",
+      "status": "Lesestart · keine Frist",
       "art": "wissen",
       "word": "",
-      "description": "Tschick von Wolfgang Herrndorf, 256 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "description": "Tschick von Wolfgang Herrndorf. Startmarke am Monatsersten, keine Frist.",
       "type": "reading",
       "reading": {
         "author": "Wolfgang Herrndorf",
-        "title": "Tschick",
-        "pages": 256,
-        "totalPages": 256
+        "title": "Tschick"
       },
       "locations": []
     },
@@ -1878,17 +1816,15 @@
       "place": "",
       "category": "Wissen",
       "month": 7,
-      "date": "Juli 2027 · Leseziel · 292 S.",
-      "status": "Monatsziel · offen",
+      "date": "1. Juli 2027 · Lesestart · keine Frist",
+      "status": "Lesestart · keine Frist",
       "art": "wissen",
       "word": "",
-      "description": "Heeresbericht von Edlef Köppen, 292 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "description": "Heeresbericht von Edlef Köppen. Startmarke am Monatsersten, keine Frist.",
       "type": "reading",
       "reading": {
         "author": "Edlef Köppen",
-        "title": "Heeresbericht",
-        "pages": 292,
-        "totalPages": 292
+        "title": "Heeresbericht"
       },
       "locations": []
     },
@@ -1899,17 +1835,15 @@
       "place": "",
       "category": "Wissen",
       "month": 8,
-      "date": "August 2027 · Leseziel · 264 S.",
-      "status": "Monatsziel · offen",
+      "date": "1. August 2027 · Lesestart · keine Frist",
+      "status": "Lesestart · keine Frist",
       "art": "wissen",
       "word": "",
-      "description": "Selbstbetrachtungen von Marc Aurel, 264 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "description": "Selbstbetrachtungen von Marc Aurel. Startmarke am Monatsersten, keine Frist.",
       "type": "reading",
       "reading": {
         "author": "Marc Aurel",
-        "title": "Selbstbetrachtungen",
-        "pages": 264,
-        "totalPages": 264
+        "title": "Selbstbetrachtungen"
       },
       "locations": []
     },
@@ -1920,17 +1854,15 @@
       "place": "",
       "category": "Wissen",
       "month": 9,
-      "date": "September 2027 · Leseziel · 244 S.",
-      "status": "Monatsziel · offen",
+      "date": "1. September 2027 · Lesestart · keine Frist",
+      "status": "Lesestart · keine Frist",
       "art": "wissen",
       "word": "",
-      "description": "Spiegel und Maske von Jorge Luis Borges, 244 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "description": "Spiegel und Maske von Jorge Luis Borges. Startmarke am Monatsersten, keine Frist.",
       "type": "reading",
       "reading": {
         "author": "Jorge Luis Borges",
-        "title": "Spiegel und Maske",
-        "pages": 244,
-        "totalPages": 244
+        "title": "Spiegel und Maske"
       },
       "locations": []
     },
@@ -1941,21 +1873,18 @@
       "place": "",
       "category": "Wissen",
       "month": 10,
-      "date": "Oktober 2027 · Leseziel · 172 S.",
-      "status": "Monatsziel · offen",
+      "date": "1. Oktober 2027 · Lesestart · keine Frist",
+      "status": "Lesestart · keine Frist",
       "art": "wissen",
       "word": "",
-      "description": "Der merkwürdige Fall von Dr. Jekyll und Mr. Hyde von Robert Louis Stevenson, 108 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "description": "Der merkwürdige Fall von Dr. Jekyll und Mr. Hyde von Robert Louis Stevenson. Startmarke am Monatsersten, keine Frist.",
       "type": "reading",
       "reading": {
         "author": "Robert Louis Stevenson",
         "title": "Der merkwürdige Fall von Dr. Jekyll und Mr. Hyde",
-        "pages": 108,
-        "totalPages": 172,
         "supplement": {
           "author": "Alexei K. Tolstoi",
           "title": "Die Familie des Wurdalak",
-          "pages": 64,
           "optional": true,
           "url": "https://projekt-gutenberg.org/authors/alexei-konstantinowitsch-tolstoi/books/die-familie-des-wurdalaken/"
         }
@@ -1969,17 +1898,15 @@
       "place": "",
       "category": "Wissen",
       "month": 11,
-      "date": "November 2027 · Leseziel · 128 S.",
-      "status": "Monatsziel · offen",
+      "date": "1. November 2027 · Lesestart · keine Frist",
+      "status": "Lesestart · keine Frist",
       "art": "wissen",
       "word": "",
-      "description": "Der Feind von Erich Maria Remarque, 128 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "description": "Der Feind von Erich Maria Remarque. Startmarke am Monatsersten, keine Frist.",
       "type": "reading",
       "reading": {
         "author": "Erich Maria Remarque",
-        "title": "Der Feind",
-        "pages": 128,
-        "totalPages": 128
+        "title": "Der Feind"
       },
       "locations": []
     },
@@ -1990,17 +1917,15 @@
       "place": "",
       "category": "Wissen",
       "month": 12,
-      "date": "Dezember 2027 · Leseziel · 240 S.",
-      "status": "Monatsziel · offen",
+      "date": "1. Dezember 2027 · Lesestart · keine Frist",
+      "status": "Lesestart · keine Frist",
       "art": "wissen",
       "word": "",
-      "description": "Und dann gab’s keines mehr von Agatha Christie, 240 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "description": "Und dann gab’s keines mehr von Agatha Christie. Startmarke am Monatsersten, keine Frist.",
       "type": "reading",
       "reading": {
         "author": "Agatha Christie",
-        "title": "Und dann gab’s keines mehr",
-        "pages": 240,
-        "totalPages": 240
+        "title": "Und dann gab’s keines mehr"
       },
       "locations": []
     }
@@ -2533,6 +2458,138 @@
       "end": "2027-02-21",
       "time": "17:00–21:00",
       "color": "violet"
+    },
+    {
+      "id": "lesejahr-2027-01",
+      "experienceId": "lesejahr-2027-01",
+      "title": "Fjodor Dostojewski – Aufzeichnungen aus dem Kellerloch",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "kind": "primary",
+      "timeZone": "Europe/Berlin",
+      "status": "Lesestart · keine Frist",
+      "color": "blue"
+    },
+    {
+      "id": "lesejahr-2027-02",
+      "experienceId": "lesejahr-2027-02",
+      "title": "Friedrich Dürrenmatt – Der Auftrag",
+      "start": "2027-02-01",
+      "end": "2027-02-01",
+      "kind": "primary",
+      "timeZone": "Europe/Berlin",
+      "status": "Lesestart · keine Frist",
+      "color": "blue"
+    },
+    {
+      "id": "lesejahr-2027-03",
+      "experienceId": "lesejahr-2027-03",
+      "title": "Andreas Latzko – Menschen im Krieg",
+      "start": "2027-03-01",
+      "end": "2027-03-01",
+      "kind": "primary",
+      "timeZone": "Europe/Berlin",
+      "status": "Lesestart · keine Frist",
+      "color": "blue"
+    },
+    {
+      "id": "lesejahr-2027-04",
+      "experienceId": "lesejahr-2027-04",
+      "title": "Heinrich von Kleist – Michael Kohlhaas",
+      "start": "2027-04-01",
+      "end": "2027-04-01",
+      "kind": "primary",
+      "timeZone": "Europe/Berlin",
+      "status": "Lesestart · keine Frist",
+      "color": "blue"
+    },
+    {
+      "id": "lesejahr-2027-05",
+      "experienceId": "lesejahr-2027-05",
+      "title": "Albert Camus – Der Fremde",
+      "start": "2027-05-01",
+      "end": "2027-05-01",
+      "kind": "primary",
+      "timeZone": "Europe/Berlin",
+      "status": "Lesestart · keine Frist",
+      "color": "blue"
+    },
+    {
+      "id": "lesejahr-2027-06",
+      "experienceId": "lesejahr-2027-06",
+      "title": "Wolfgang Herrndorf – Tschick",
+      "start": "2027-06-01",
+      "end": "2027-06-01",
+      "kind": "primary",
+      "timeZone": "Europe/Berlin",
+      "status": "Lesestart · keine Frist",
+      "color": "blue"
+    },
+    {
+      "id": "lesejahr-2027-07",
+      "experienceId": "lesejahr-2027-07",
+      "title": "Edlef Köppen – Heeresbericht",
+      "start": "2027-07-01",
+      "end": "2027-07-01",
+      "kind": "primary",
+      "timeZone": "Europe/Berlin",
+      "status": "Lesestart · keine Frist",
+      "color": "blue"
+    },
+    {
+      "id": "lesejahr-2027-08",
+      "experienceId": "lesejahr-2027-08",
+      "title": "Marc Aurel – Selbstbetrachtungen",
+      "start": "2027-08-01",
+      "end": "2027-08-01",
+      "kind": "primary",
+      "timeZone": "Europe/Berlin",
+      "status": "Lesestart · keine Frist",
+      "color": "blue"
+    },
+    {
+      "id": "lesejahr-2027-09",
+      "experienceId": "lesejahr-2027-09",
+      "title": "Jorge Luis Borges – Spiegel und Maske",
+      "start": "2027-09-01",
+      "end": "2027-09-01",
+      "kind": "primary",
+      "timeZone": "Europe/Berlin",
+      "status": "Lesestart · keine Frist",
+      "color": "blue"
+    },
+    {
+      "id": "lesejahr-2027-10",
+      "experienceId": "lesejahr-2027-10",
+      "title": "Robert Louis Stevenson – Der merkwürdige Fall von Dr. Jekyll und Mr. Hyde",
+      "start": "2027-10-01",
+      "end": "2027-10-01",
+      "kind": "primary",
+      "timeZone": "Europe/Berlin",
+      "status": "Lesestart · keine Frist",
+      "color": "blue"
+    },
+    {
+      "id": "lesejahr-2027-11",
+      "experienceId": "lesejahr-2027-11",
+      "title": "Erich Maria Remarque – Der Feind",
+      "start": "2027-11-01",
+      "end": "2027-11-01",
+      "kind": "primary",
+      "timeZone": "Europe/Berlin",
+      "status": "Lesestart · keine Frist",
+      "color": "blue"
+    },
+    {
+      "id": "lesejahr-2027-12",
+      "experienceId": "lesejahr-2027-12",
+      "title": "Agatha Christie – Und dann gab’s keines mehr",
+      "start": "2027-12-01",
+      "end": "2027-12-01",
+      "kind": "primary",
+      "timeZone": "Europe/Berlin",
+      "status": "Lesestart · keine Frist",
+      "color": "blue"
     }
   ],
   "flexibleEvents": [

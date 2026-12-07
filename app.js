@@ -4,6 +4,7 @@ const monthNames=['Januar','Februar','März','April','Mai','Juni','Juli','August
 const year=2027;
 let snapshot,items=[],month=0,view='year',showAlternatives=false,query='',lastTrigger=null,activeCategory=null;
 let detailId=null;
+const openMonthLists=new Set();
 const dateStorageKey='bucketlist-2027-dates-v1',dismissStorageKey='bucketlist-2027-dismissed-v1';
 let personalStorageAvailable=true;
 function readPersonal(key,fallback){try{return JSON.parse(localStorage.getItem(key))||fallback;}catch{personalStorageAvailable=false;return fallback;}}
@@ -43,13 +44,7 @@ const rangeColors=['violet','green','blue','orange','pink','teal'];
 function eventColor(event){const experience=items.find(i=>i.id===event.experienceId);const fallback=({'Kunst & Kultur':'violet','Draußen':'green','Wissen':'blue','Sport':'orange'}[experience?.category]||rangeColors[Math.max(0,items.indexOf(experience))%rangeColors.length]);return `range-${rangeColors.includes(event.color)?event.color:fallback}`;}
 function assignLanes(events){const ends=[];return events.map(event=>{let lane=ends.findIndex(end=>end<event.start);if(lane<0)lane=ends.length;ends[lane]=event.end;return {...event,lane};});}
 function eventRow(event){const start=new Date(event.start+'T12:00:00Z'),end=new Date(event.end+'T12:00:00Z');const days=event.start===event.end?String(start.getUTCDate()):`${start.getUTCDate()}–${end.getUTCDate()}`;return `<button class="event-row ${eventColor(event)} ${event.kind==='alternative'?'alternative':''}" data-event-id="${escapeHTML(event.id)}" aria-label="${escapeHTML(event.title+', '+dateLabel(event)+', '+event.status+completionLabel(event.experienceId))}"><i class="event-dot" aria-hidden="true"></i><span class="event-day">${days}</span><span class="event-name">${escapeHTML(event.title)}</span>${completionMark(event.experienceId)}</button>`;}
-function readingExtra(item){const extra=item.reading?.supplement;return extra?`<span class="reading-extra">Freiwillig: ${escapeHTML(extra.author+' – '+extra.title)} (${extra.approximate?'ca. ':''}${extra.pages} S.)</span>`:'';}
-function readingGoalHTML(m){
- return items.filter(item=>item.type==='reading'&&item.month===m+1&&`${item.title} ${item.reading.supplement?.title||''}`.toLocaleLowerCase('de').includes(query)).map(item=>{
-  const book=item.reading,total=(book.supplement?.approximate?'ca. ':'')+book.totalPages;
-  return `<button class="reading-goal" data-detail="${escapeHTML(item.id)}" aria-label="${escapeHTML('Leseziel '+monthNames[m]+': '+item.title+', '+book.pages+' Seiten'+(book.supplement?', freiwillige Zugabe '+book.supplement.title+', Monatssumme '+total+' Seiten':'')+', Seitenzahlen ausgabenabhängig'+completionLabel(item.id))}"><span class="reading-label">Leseziel · ${total} S. im Monat</span><strong>${escapeHTML(book.title)}${completionMark(item.id)}</strong><span class="reading-author">${escapeHTML(book.author)} · ${book.pages} S.</span>${readingExtra(item)}<span class="reading-edition">Seitenzahlen ausgabenabhängig</span></button>`;
- }).join('');
-}
+function readingExtra(item){const extra=item.reading?.supplement;return extra?`<span class="reading-extra">Freiwillig: ${escapeHTML(extra.author+' – '+extra.title)}</span>`:'';}
 function monthHTML(m){
   const first=new Date(Date.UTC(year,m,1)),offset=(first.getUTCDay()+6)%7,total=new Date(Date.UTC(year,m+1,0)).getUTCDate(),events=assignLanes(monthEvents(m));
   const laneCount=Math.max(1,...events.map(e=>e.lane+1));
@@ -66,7 +61,7 @@ function monthHTML(m){
     days+=`<div class="day event ${singleHits.length?'has-day-circle':''} ${weekend} ${todayClass}" style="--range-lanes:${laneCount}"><div class="day-bands" aria-label="Markierte Zeiträume">${bands}</div><button class="day-number ${singleHits.length?'day-circle':''}" style="${circleStyle}" data-day="${iso}" aria-label="${day}. ${monthNames[m]} ${year}: ${escapeHTML(hits.map(hit=>hit.title+', '+hit.status+completionLabel(hit.experienceId)).join('; '))}"><span>${day}</span></button>${hits.every(hit=>isCompleted(hit.experienceId))?completionMark(hits[0].experienceId,'day-completion'):''}${hits.map(hit=>`<button class="day-event-name ${eventColor(hit)} ${hit.kind==='alternative'?'alternative':''}" data-event-id="${escapeHTML(hit.id)}">${escapeHTML(hit.title)}${completionMark(hit.experienceId)}</button>`).join('')}</div>`;
 
   }
-  return `<article class="month" id="month-${m+1}" aria-label="${monthNames[m]} ${year}"><div class="month-header"><button class="month-title" data-month="${m}" aria-label="${monthNames[m]} ${year} in Monatsansicht öffnen">${pad(m+1)}</button>${events.length?`<span class="month-count">${events.length} ${events.length===1?'Plan':'Pläne'}</span>`:''}</div><div class="weekdays" aria-hidden="true">${['Mo','Di','Mi','Do','Fr','Sa','So'].map((day,index)=>`<span class="weekday ${index>4?'weekend':''}">${day}</span>`).join('')}</div><div class="days" style="--range-lanes:${laneCount}">${days}</div><div class="month-events">${events.map(eventRow).join('')||'<p class="no-events">Keine Pläne</p>'}</div>${readingGoalHTML(m)}</article>`;
+  return `<article class="month" id="month-${m+1}" aria-label="${monthNames[m]} ${year}"><div class="month-header"><button class="month-title" data-month="${m}" aria-label="${monthNames[m]} ${year} in Monatsansicht öffnen">${pad(m+1)}</button></div><div class="weekdays" aria-hidden="true">${['Mo','Di','Mi','Do','Fr','Sa','So'].map((day,index)=>`<span class="weekday ${index>4?'weekend':''}">${day}</span>`).join('')}</div><div class="days" style="--range-lanes:${laneCount}">${days}</div>${events.length?`<details class="month-event-list" data-month-list="${m}"${openMonthLists.has(m)?' open':''}><summary>${events.length} ${events.length===1?'Termin':'Termine'}<span class="sr-only"> im ${monthNames[m]}</span></summary><div class="month-events">${events.map(eventRow).join('')}</div></details>`:''}</article>`;
 }
 const categoryOrder=['Natur','Kultur','Reisen','Wissen','Sport','Freizeit'];
 const categoryColors={'Natur':'green','Kultur':'violet','Reisen':'orange','Wissen':'blue','Sport':'teal','Freizeit':'pink'};
@@ -91,7 +86,9 @@ function renderCategoryList(){
 }
 function openCategory(category){activeCategory=category;renderCategoryList();$('#category-dialog').showModal();$('#category-dialog').scrollTop=0;document.body.classList.add('modal-open');renderCategoryChips();$('#close-category').focus();}
 
+document.addEventListener('toggle',event=>{const list=event.target;if(list.matches?.('[data-month-list]')&&list.isConnected){if(list.open)openMonthLists.add(Number(list.dataset.monthList));else openMonthLists.delete(Number(list.dataset.monthList));}},true);
 function render(){
+  document.querySelectorAll('[data-month-list]').forEach(list=>{if(list.open)openMonthLists.add(Number(list.dataset.monthList));else openMonthLists.delete(Number(list.dataset.monthList));});
   renderCategoryChips();
   renderPending();
   $('.calendar-options').hidden=view==='year';

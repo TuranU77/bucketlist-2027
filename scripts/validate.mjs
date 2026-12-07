@@ -53,10 +53,11 @@ assert(new Set(renderedIds).size===renderedIds.length,'Two source sections resol
 assert(renderedIds.length===data.experiences.length,'Activity/section count mismatch');
 for(const item of data.experiences.filter(item=>item.type==='reading')){
  assert(item.month>=1&&item.month<=12&&item.category==='Wissen','Reading needs a month and Wissen category');
- assert(!data.calendarEvents.some(event=>event.experienceId===item.id),'Reading must not create dated calendar events');
+ const marks=data.calendarEvents.filter(event=>event.experienceId===item.id);
+ assert(marks.length===1,'Reading needs exactly one start mark');
+ assert(marks[0].start===`2027-${String(item.month).padStart(2,'0')}-01`&&marks[0].end===marks[0].start&&!marks[0].time,'Reading must be an untimed single day on the first');
  assert(!(data.flexibleEvents||[]).some(event=>event.experienceId===item.id),'Reading belongs to its month, not an undated trip list');
  const book=item.reading;
- assert(book&&book.author&&book.title&&Number.isInteger(book.pages)&&book.pages>0,'Invalid reading goal');
- assert(book.totalPages===book.pages+(book.supplement?.pages||0),'Reading month total mismatch');
- if(book.supplement)assert(book.supplement.optional===true&&book.supplement.url.startsWith('https://'),'Reading supplement must be explicitly optional');
+ assert(book&&book.author&&book.title&&!('pages' in book)&&!('totalPages' in book),'Reading must have no page counts');
+ if(book.supplement)assert(!('pages' in book.supplement)&&book.supplement.optional===true&&book.supplement.url.startsWith('https://'),'Reading supplement must be explicitly optional');
 }
