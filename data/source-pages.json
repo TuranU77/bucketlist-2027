@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-07T17:00:55.275463Z",
+  "syncedAt": "2026-12-07T17:07:59.951457Z",
   "pages": [
     {
       "id": "page_7da21e14c7ec8191b3f186f713cf6b41",
@@ -583,6 +583,58 @@
         {
           "id": "public-kunsthalle-gratis-2027-12-02-detail-3",
           "markdown": "[Offizielle Gratisabende der Hamburger Kunsthalle](https://www.hamburger-kunsthalle.de/de/der-erste-donnerstag-geht-auf-uns)"
+        },
+        {
+          "id": "public-zweitaelersteig-2027-09-20-heading",
+          "markdown": "# September: ZweiTälerSteig im Schwarzwald"
+        },
+        {
+          "id": "public-zweitaelersteig-2027-09-20-detail-1",
+          "markdown": "**Fünf Wandertage: Montag, 20., bis Freitag, 24. September 2027 (Europe/Berlin).** Ein einziges flexibles Vorhaben, nicht gebucht. **Anreise Sonntag, 19. September; Abreise Samstag, 25. September.** An- und Abreise gehören zur Reise, werden aber nicht als zusätzliche Kalendertermine angelegt."
+        },
+        {
+          "id": "public-zweitaelersteig-2027-09-20-detail-2",
+          "markdown": "**Rundtour: Bahnhof Waldkirch → Kandel → Simonswald → Oberprechtal → Höhenhäuser → Bahnhof Waldkirch.** Rund **107 km / +4.120 Höhenmeter**, verteilt auf fünf Wandertage. Die erste Etappe hat rund +1.000 Höhenmeter; die letzte ist rund 23 km lang. Unterwegs: Zweribachfälle, Teichschlucht und Huberfelsen. [Offizielle Karte und Etappen](https://www.zweitaelerland.de/aktivitaeten/wandern/zweitaelersteig/)"
+        },
+        {
+          "id": "public-zweitaelersteig-2027-09-20-detail-3",
+          "markdown": "**Bevorzugte Anreise am 19. September per Bahn:** Hamburg Hbf mit einem Direkt-ICE nach Freiburg (Breisgau) Hbf, anschließend S2 nach Waldkirch. Grobe Orientierung: **6½–7½ Stunden pro Richtung**. Am 25. September zurück in umgekehrter Richtung. Abfahrten und Preise für diese Reisedaten sind noch nicht bestätigt."
+        },
+        {
+          "id": "public-zweitaelersteig-2027-09-20-detail-4",
+          "markdown": "**Alternative nur für die Hinfahrt am 19. September:** easyJet nonstop Hamburg → Basel EuroAirport als zu prüfende Option; konkreter Flug und Preis stehen nicht fest. Von der französischen Seite mit dem AirportBus zum Freiburger ZOB, ungefähr **55–60 Minuten**, derzeitiger Richtpreis **24,99 €**; anschließend S2 nach Waldkirch. Die Rückreise bleibt per Bahn. [easyJet Hamburg–Basel](https://www.easyjet.com/en/cheap-flights/hamburg/basel-mulhouse-freiburg) · [Verkehr ab EuroAirport](https://www.euroairport.com/de/verkehr)"
+        },
+        {
+          "id": "public-zweitaelersteig-2027-09-20-detail-5",
+          "markdown": "**Geschätzte Gesamtdauer der Flugvariante ab Hamburg Hbf bis Waldkirch: grob 5–6 Stunden**, einschließlich Flughafenpuffer und Anschlüssen. Geschätzte Zeitersparnis gegenüber der Bahn: realistisch rund 1 Stunde, bei gutem Anschluss bis zu 2 Stunden. **Das sind Schätzungen, kein bestätigter Flugplan und keine verifizierte Verbindung.**"
+        },
+        {
+          "id": "public-zweitaelersteig-2027-09-20-detail-6",
+          "markdown": "**Übernachtungsoptionen, keine bestätigte Verfügbarkeit:** ausschließlich private Zimmer mit eigener Dusche und eigenem WC, kein Zelt. Die konkrete Zimmerkategorie, Verfügbarkeit und Endpreise sind vor einer Buchung zu prüfen."
+        },
+        {
+          "id": "public-zweitaelersteig-2027-09-20-detail-7",
+          "markdown": "**19. September und optional 24. September: Hotel Zum Storchen**, nahe dem Bahnhof Waldkirch. Option für Anreise- bzw. letzte Nacht, Zimmer mit eigener Dusche/WC wählen. [Zimmer](https://zum-storchen-waldkirch.de/zimmer/) · [In Google Maps öffnen](https://www.google.com/maps/search/?api=1&query=Hotel%20Zum%20Storchen%2C%20Waldkirch)"
+        },
+        {
+          "id": "public-zweitaelersteig-2027-09-20-detail-8",
+          "markdown": "**20. September: Jägerhaus St. Peter.** Zimmer mit eigener Dusche/WC als Option; zum und vom Kandel per Bus 112, genaue Zeiten und Anschlüsse noch prüfen. [Zimmer](https://www.hotel-jaegerhaus.de/zimmer-preise/einzelzimmer.html) · [In Google Maps öffnen](https://www.google.com/maps/search/?api=1&query=Hotel%20J%C3%A4gerhaus%2C%20St.%20Peter%20Schwarzwald)"
+        },
+        {
+          "id": "public-zweitaelersteig-2027-09-20-detail-9",
+          "markdown": "**21. September: Zur Erle, Obersimonswald.** Privates Zimmer mit eigener Dusche/WC als Option. **Restaurant dienstags geschlossen**; Essen für diesen Dienstag separat planen. [Zimmer](https://www.erle-simonswald.de/zimmer) · [In Google Maps öffnen](https://www.google.com/maps/search/?api=1&query=Gasthaus%20Zur%20Erle%2C%20Obersimonswald)"
+        },
+        {
+          "id": "public-zweitaelersteig-2027-09-20-detail-10",
+          "markdown": "**22. September: Rössle Oberprechtal.** Privates Zimmer mit eigener Dusche/WC als Option. [Zimmer](https://www.roessle-oberprechtal.de/zimmer%C3%BCbersicht.html) · [In Google Maps öffnen](https://www.google.com/maps/search/?api=1&query=R%C3%B6ssle%20Oberprechtal)"
+        },
+        {
+          "id": "public-zweitaelersteig-2027-09-20-detail-11",
+          "markdown": "**23. September: Zum Kreuz, Höhenhäuser.** Nur ein Zimmer mit eigener Dusche und **eigenem WC** wählen, ausdrücklich kein Zimmer mit Etagen-WC. [Zimmerkategorien](https://hoehengasthaus.de/?p=22) · [In Google Maps öffnen](https://www.google.com/maps/search/?api=1&query=H%C3%B6hengasthaus%20Zum%20Kreuz%2C%20H%C3%B6henh%C3%A4user)"
+        },
+        {
+          "id": "public-zweitaelersteig-2027-09-20-detail-12",
+          "markdown": "**Kostenorientierung: rund 265–280 € für vier Wandernächte mit Frühstück**, ohne Anreise- und Abreisenacht und ohne Verkehr. Richtwert, kein bestätigtes Angebot; sämtliche Unterkünfte und Verbindungen sind ungebucht."
         }
       ]
     },
@@ -1353,6 +1405,28 @@
           "query": "Hamburger Kunsthalle, Glockengießerwall 5, 20095 Hamburg"
         }
       ]
+    },
+    {
+      "id": "zweitaelersteig-2027-09-20",
+      "match": "September: ZweiTälerSteig im Schwarzwald",
+      "title": "ZweiTälerSteig im Schwarzwald",
+      "place": "Bahnhof Waldkirch (Breisgau) · Schwarzwald",
+      "category": "Draußen",
+      "listCategory": "Reisen",
+      "month": 9,
+      "date": "20.–24. September 2027 · fünf Wandertage · flexibel",
+      "status": "Flexible Vormerkung · nicht gebucht",
+      "art": "berge",
+      "word": "",
+      "description": "107 km Rundtour in fünf Wandertagen. Anreise 19., Abreise 25. September; private Zimmer als Optionen.",
+      "replanEligible": true,
+      "dateMode": "duration",
+      "locations": [
+        {
+          "label": "Start und Ziel: Bahnhof Waldkirch (Breisgau)",
+          "query": "Bahnhof Waldkirch (Breisgau)"
+        }
+      ]
     }
   ],
   "calendarEvents": [
@@ -1849,6 +1923,17 @@
       "kind": "primary",
       "status": "Fester Gratisabend · nicht gebucht",
       "color": "violet"
+    },
+    {
+      "id": "zweitaelersteig-2027-09-20",
+      "experienceId": "zweitaelersteig-2027-09-20",
+      "title": "ZweiTälerSteig im Schwarzwald",
+      "start": "2027-09-20",
+      "end": "2027-09-24",
+      "kind": "primary",
+      "timeZone": "Europe/Berlin",
+      "status": "Flexible Vormerkung · nicht gebucht",
+      "color": "teal"
     }
   ],
   "flexibleEvents": [
