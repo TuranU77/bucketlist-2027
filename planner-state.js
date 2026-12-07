@@ -1,6 +1,7 @@
 'use strict';
 /* Calendar dates are civil dates, never browser-local midnight timestamps. */
 const PlannerState=(()=>{
+ const descriptor=(data,title)=>(data.experiences||[]).filter(item=>title.startsWith(item.match)).sort((a,b)=>b.match.length-a.match.length)[0];
  const validDate=value=>typeof value==='string'&&/^2027-\d{2}-\d{2}$/.test(value)&&!Number.isNaN(Date.parse(value))&&new Date(value+'T12:00:00Z').toISOString().slice(0,10)===value;
  const addDays=(value,days)=>{const date=new Date(value+'T12:00:00Z');date.setUTCDate(date.getUTCDate()+days);return date.toISOString().slice(0,10);};
  const berlinDay=(now=new Date())=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Berlin',year:'numeric',month:'2-digit',day:'2-digit'}).format(now);
@@ -29,5 +30,5 @@ const PlannerState=(()=>{
   return item.place&&!/offen|ausstehend|unbekannt/i.test(item.place)?[{label:item.place,query:item.place}]:[];
  }
  const mapsURL=place=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(place.query);
- return {validDate,addDays,berlinDay,originalEvent,movedEvent,events,lastOffered,pending,locations,mapsURL};
+ return {descriptor,validDate,addDays,berlinDay,originalEvent,movedEvent,events,lastOffered,pending,locations,mapsURL};
 })();

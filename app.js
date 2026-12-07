@@ -188,6 +188,6 @@ function navigate(direction){if(view!=='month')return;month=Math.max(0,Math.min(
 $('#previous').addEventListener('click',()=>navigate(-1));$('#next').addEventListener('click',()=>navigate(1));
 $('#search').addEventListener('input',event=>{query=event.target.value.trim().toLocaleLowerCase('de');render();});
 fetch('data/source-pages.json',{cache:'no-cache'}).then(response=>{if(!response.ok)throw new Error('Content unavailable');return response.json();}).then(data=>{
- snapshot=data;const content=sections(data.pages[0].blocks);items=content.map((section,index)=>({...data.experiences.find(d=>section.title.startsWith(d.match)),id:data.experiences.find(d=>section.title.startsWith(d.match))?.id||'erlebnis-'+index,blocks:section.blocks}));
+ snapshot=data;const content=sections(data.pages[0].blocks);items=content.map((section,index)=>{const descriptor=PlannerState.descriptor(data,section.title);return {...descriptor,id:descriptor?.id||'erlebnis-'+index,blocks:section.blocks};});
  $('#updated').textContent='Stand '+new Date(data.syncedAt).toLocaleDateString('de-DE',{day:'2-digit',month:'2-digit',year:'numeric'});render();
 }).catch(()=>{$('#calendar').innerHTML='<p>Der Kalender konnte nicht geladen werden. Bitte lade die Seite erneut.</p>';$('#updated').textContent='Inhalte momentan nicht verfügbar';});

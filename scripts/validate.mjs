@@ -42,3 +42,12 @@ for(const item of data.experiences){
  if(item.dateMode)assert(['window','duration'].includes(item.dateMode),'Unknown date semantics');
  assert(data.pages[0].blocks.some(block=>block.markdown.startsWith('# '+item.match)),'Experience source heading missing: '+item.id);
 }
+
+const renderedIds=[];
+for(const block of data.pages[0].blocks.filter(block=>block.markdown.startsWith('# '))){
+ const title=block.markdown.slice(2),descriptor=data.experiences.filter(item=>title.startsWith(item.match)).sort((a,b)=>b.match.length-a.match.length)[0];
+ assert(descriptor,'Source section has no descriptor: '+title);
+ renderedIds.push(descriptor.id);
+}
+assert(new Set(renderedIds).size===renderedIds.length,'Two source sections resolve to the same activity');
+assert(renderedIds.length===data.experiences.length,'Activity/section count mismatch');

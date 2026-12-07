@@ -43,3 +43,12 @@ for(const id of ['besenhorster-sandberge-2027-04-17','estetal-alte-burg-2027-05-
 }
 assert.equal(JSON.stringify(data),before,'Personal operations must not mutate public data');
 console.log('Passed: Berlin boundaries, eligibility, alternatives, completion/dismiss/restore, replanning, duration/window/undated, year bounds, map queries, 11 fixed art evenings, public data immutability.');
+
+const rendered=data.pages[0].blocks.filter(block=>block.markdown.startsWith('# ')).map(block=>m.descriptor(data,block.markdown.slice(2))?.id);
+assert.equal(new Set(rendered).size,data.experiences.length,'Every source section must resolve to its own stable ID');
+assert(!rendered.includes(undefined));
+if(find('zweitaelersteig-2027-09-20')){
+ assert.equal(m.descriptor(data,'September: ZweiTälerSteig im Schwarzwald').id,'zweitaelersteig-2027-09-20');
+ assert.equal(m.descriptor(data,'September: Dolomiten').id,'dolomiten');
+}
+console.log('Passed: overlapping heading prefixes resolve to the most specific activity exactly once.');
