@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-07T17:07:59.951457Z",
+  "syncedAt": "2026-12-07T21:25:52.271088Z",
   "pages": [
     {
       "id": "page_7da21e14c7ec8191b3f186f713cf6b41",
@@ -330,11 +330,11 @@
         },
         {
           "id": "public-ith-felsklettern-mai-2027-heading",
-          "markdown": "# 22.–23. Mai: Felsklettern im Ith"
+          "markdown": "# 19.–20. Mai: Felsklettern im Ith"
         },
         {
           "id": "public-ith-felsklettern-mai-2027-detail-1",
-          "markdown": "**Samstag–Sonntag, 22.–23. Mai 2027 · ganztägig (Europe/Berlin).** Eigenständiges flexibles Wochenende, vorgemerkt und nicht gebucht. **Sektor offen.**"
+          "markdown": "**Mittwoch–Donnerstag, 19.–20. Mai 2027 · ganztägig (Europe/Berlin).** Eigenständige flexible Felsklettertage, vorgemerkt und nicht gebucht. **Sektor offen.**"
         },
         {
           "id": "public-ith-felsklettern-mai-2027-detail-2",
@@ -346,11 +346,11 @@
         },
         {
           "id": "public-ith-felsklettern-juni-2027-heading",
-          "markdown": "# 5.–6. Juni: Felsklettern im Ith"
+          "markdown": "# 1.–2. Juni: Felsklettern im Ith"
         },
         {
           "id": "public-ith-felsklettern-juni-2027-detail-1",
-          "markdown": "**Samstag–Sonntag, 5.–6. Juni 2027 · ganztägig (Europe/Berlin).** Zweites, unabhängiges flexibles Wochenende, vorgemerkt und nicht gebucht. **Sektor offen.**"
+          "markdown": "**Dienstag–Mittwoch, 1.–2. Juni 2027 · ganztägig (Europe/Berlin).** Zweite, unabhängige flexible Felsklettertage, vorgemerkt und nicht gebucht. **Sektor offen.**"
         },
         {
           "id": "public-ith-felsklettern-juni-2027-detail-2",
@@ -635,6 +635,266 @@
         {
           "id": "public-zweitaelersteig-2027-09-20-detail-12",
           "markdown": "**Kostenorientierung: rund 265–280 € für vier Wandernächte mit Frühstück**, ohne Anreise- und Abreisenacht und ohne Verkehr. Richtwert, kein bestätigtes Angebot; sämtliche Unterkünfte und Verbindungen sind ungebucht."
+        },
+        {
+          "id": "public-mosel-radtour-boemers-2027-08-27-heading",
+          "markdown": "# August: Mosel-Radtour & Weinprobe – Bömers, Alf"
+        },
+        {
+          "id": "public-mosel-radtour-boemers-2027-08-27-detail-1",
+          "markdown": "**Freitag–Sonntag, 27.–29. August 2027 (Europe/Berlin).** Ein flexibler, ungebuchter Mehrtageseintrag in Alf an der Mosel."
+        },
+        {
+          "id": "public-mosel-radtour-boemers-2027-08-27-detail-2",
+          "markdown": "**Hotelpaket „Weingenuss“ ab 189 € pro Person**, nicht für diese Reisedaten bestätigt. Zwei Nächte mit Frühstück, Vesperbrett, fachkundige Weinprobe, normale Leihräder, Radkarte und Abholung am Bahnhof Bullay. E-Bike kostet extra; Schifffahrt optional. [Paket beim Ringhotel Bömers](https://boemershotel.de/weingenuss-arrangement/)"
+        },
+        {
+          "id": "public-mosel-radtour-boemers-2027-08-27-detail-3",
+          "markdown": "**Freitag:** Bahn von Hamburg über Koblenz nach Bullay und Abholung zum Hotel. Verbindungen und Abholzeit noch offen."
+        },
+        {
+          "id": "public-mosel-radtour-boemers-2027-08-27-detail-4",
+          "markdown": "**Samstag:** mögliche Radroute ab Alf/Bullay Richtung Zell und Pünderich. Abends **zu Fuß zur Weinprobe; nach der Weinprobe nicht Rad fahren.**"
+        },
+        {
+          "id": "public-mosel-radtour-boemers-2027-08-27-detail-5",
+          "markdown": "**Sonntag:** Bullay → Bremm/Calmont → Ediger-Eller → Cochem, ca. **31 km** auf dem Mosel-Radweg. Eine kürzere Route mit früherem Wendepunkt bleibt möglich. [Offizielle Mosel-Radweg-Etappe 8](https://www.visitmosel.de/tour/mosel-radweg-etappe-8-von-bullay-bis-cochem)"
+        },
+        {
+          "id": "public-mosel-radtour-boemers-2027-08-27-detail-6",
+          "markdown": "**Rad-Rückgabe:** mit der Regionalbahn und Rad von Cochem zurück nach Bullay, dann zum Hotel zur Radabgabe. Fahrzeiten und Radkapazität noch offen; ausreichend Zeit für Radabgabe und Heimreise einplanen."
+        },
+        {
+          "id": "public-mosel-radtour-boemers-2027-08-27-detail-7",
+          "markdown": "**Optional:** Cochemer Heimat- und Weinfest, kein zusätzlicher Reiseeintrag. [Veranstaltung bei der Stadt Cochem](https://cochem.de/kalender/heimat-und-weinfest-4/)"
+        },
+        {
+          "id": "public-mosel-radtour-boemers-2027-08-27-detail-8",
+          "markdown": "Unterkunft, Paketverfügbarkeit, Endpreis, Bahnverbindungen und Radmitnahme sind unbestätigt; nichts gebucht."
+        },
+        {
+          "id": "public-licht-lyrik-biike-2027-02-21-heading",
+          "markdown": "# Februar: Licht trifft Lyrik & Biikefeuer"
+        },
+        {
+          "id": "public-licht-lyrik-biike-2027-02-21-detail-1",
+          "markdown": "**Sonntag, 21. Februar 2027 · Lichtkunst 17–21 Uhr (Europe/Berlin).** Erlebnis-Promenade und Seebrücken-Vorplatz in St. Peter-Ording. Fester öffentlicher Veranstaltungstag, nichts gebucht."
+        },
+        {
+          "id": "public-licht-lyrik-biike-2027-02-21-detail-2",
+          "markdown": "Lichtskulpturen mit Gedichten und Märchen als Hörstücke. Am Sonntag zusätzlich Fackelzug und Biikefeuer."
+        },
+        {
+          "id": "public-licht-lyrik-biike-2027-02-21-detail-3",
+          "markdown": "**17–21 Uhr bezeichnet die Lichtkunst, nicht die Uhrzeit des Feuers.** Genaue Zeiten für Fackelzug und Biikefeuer sowie Eintritt sind noch nicht bestätigt."
+        },
+        {
+          "id": "public-licht-lyrik-biike-2027-02-21-detail-4",
+          "markdown": "Die Lichtkunst läuft auch an den Abenden 18.–20. Februar, dort ohne Biikefeuer; diese Abende sind nicht als weitere Termine eingeplant."
+        },
+        {
+          "id": "public-licht-lyrik-biike-2027-02-21-detail-5",
+          "markdown": "[Licht trifft Lyrik bei St. Peter-Ording](https://www.st-peter-ording.de/licht-trifft-lyrik/) · [Termin und Lichtkunst-Zeiten bei Nordseetourismus](https://www.nordseetourismus.de/spo-leuchtet-licht-trifft-lyrik-1)"
+        },
+        {
+          "id": "public-lesejahr-2027-01-heading",
+          "markdown": "# Lesejahr 01: Aufzeichnungen aus dem Kellerloch"
+        },
+        {
+          "id": "public-lesejahr-2027-01-detail-1",
+          "markdown": "**Leseziel Januar 2027:** Fjodor Dostojewski – **Aufzeichnungen aus dem Kellerloch** (192 S.)."
+        },
+        {
+          "id": "public-lesejahr-2027-01-detail-2",
+          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
+        },
+        {
+          "id": "public-lesejahr-2027-01-detail-3",
+          "markdown": "**Monatssumme: 192 S.**"
+        },
+        {
+          "id": "public-lesejahr-2027-02-heading",
+          "markdown": "# Lesejahr 02: Der Auftrag"
+        },
+        {
+          "id": "public-lesejahr-2027-02-detail-1",
+          "markdown": "**Leseziel Februar 2027:** Friedrich Dürrenmatt – **Der Auftrag** (144 S.)."
+        },
+        {
+          "id": "public-lesejahr-2027-02-detail-2",
+          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
+        },
+        {
+          "id": "public-lesejahr-2027-02-detail-3",
+          "markdown": "**Monatssumme: 144 S.**"
+        },
+        {
+          "id": "public-lesejahr-2027-03-heading",
+          "markdown": "# Lesejahr 03: Menschen im Krieg"
+        },
+        {
+          "id": "public-lesejahr-2027-03-detail-1",
+          "markdown": "**Leseziel März 2027:** Andreas Latzko – **Menschen im Krieg** (186 S.)."
+        },
+        {
+          "id": "public-lesejahr-2027-03-detail-2",
+          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
+        },
+        {
+          "id": "public-lesejahr-2027-03-detail-3",
+          "markdown": "**Monatssumme: 186 S.**"
+        },
+        {
+          "id": "public-lesejahr-2027-04-heading",
+          "markdown": "# Lesejahr 04: Michael Kohlhaas"
+        },
+        {
+          "id": "public-lesejahr-2027-04-detail-1",
+          "markdown": "**Leseziel April 2027:** Heinrich von Kleist – **Michael Kohlhaas** (135 S.)."
+        },
+        {
+          "id": "public-lesejahr-2027-04-detail-2",
+          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
+        },
+        {
+          "id": "public-lesejahr-2027-04-detail-3",
+          "markdown": "**Monatssumme: 135 S.**"
+        },
+        {
+          "id": "public-lesejahr-2027-05-heading",
+          "markdown": "# Lesejahr 05: Der Fremde"
+        },
+        {
+          "id": "public-lesejahr-2027-05-detail-1",
+          "markdown": "**Leseziel Mai 2027:** Albert Camus – **Der Fremde** (160 S.)."
+        },
+        {
+          "id": "public-lesejahr-2027-05-detail-2",
+          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
+        },
+        {
+          "id": "public-lesejahr-2027-05-detail-3",
+          "markdown": "**Freiwillige Zugabe:** Ryūnosuke Akutagawa – **Im Dickicht** (ca. 10 S.). [Leselink zur freiwilligen Zugabe](https://www.thomas-golnik.de/2019/09/28/im-dickicht/)"
+        },
+        {
+          "id": "public-lesejahr-2027-05-detail-4",
+          "markdown": "**Monatssumme mit freiwilliger Zugabe: ca. 170 S.** Ohne Zugabe: 160 S.; die Zugabe ist keine Pflicht."
+        },
+        {
+          "id": "public-lesejahr-2027-06-heading",
+          "markdown": "# Lesejahr 06: Tschick"
+        },
+        {
+          "id": "public-lesejahr-2027-06-detail-1",
+          "markdown": "**Leseziel Juni 2027:** Wolfgang Herrndorf – **Tschick** (256 S.)."
+        },
+        {
+          "id": "public-lesejahr-2027-06-detail-2",
+          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
+        },
+        {
+          "id": "public-lesejahr-2027-06-detail-3",
+          "markdown": "**Monatssumme: 256 S.**"
+        },
+        {
+          "id": "public-lesejahr-2027-07-heading",
+          "markdown": "# Lesejahr 07: Heeresbericht"
+        },
+        {
+          "id": "public-lesejahr-2027-07-detail-1",
+          "markdown": "**Leseziel Juli 2027:** Edlef Köppen – **Heeresbericht** (292 S.)."
+        },
+        {
+          "id": "public-lesejahr-2027-07-detail-2",
+          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
+        },
+        {
+          "id": "public-lesejahr-2027-07-detail-3",
+          "markdown": "**Monatssumme: 292 S.**"
+        },
+        {
+          "id": "public-lesejahr-2027-08-heading",
+          "markdown": "# Lesejahr 08: Selbstbetrachtungen"
+        },
+        {
+          "id": "public-lesejahr-2027-08-detail-1",
+          "markdown": "**Leseziel August 2027:** Marc Aurel – **Selbstbetrachtungen** (264 S.)."
+        },
+        {
+          "id": "public-lesejahr-2027-08-detail-2",
+          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
+        },
+        {
+          "id": "public-lesejahr-2027-08-detail-3",
+          "markdown": "**Monatssumme: 264 S.**"
+        },
+        {
+          "id": "public-lesejahr-2027-09-heading",
+          "markdown": "# Lesejahr 09: Spiegel und Maske"
+        },
+        {
+          "id": "public-lesejahr-2027-09-detail-1",
+          "markdown": "**Leseziel September 2027:** Jorge Luis Borges – **Spiegel und Maske** (244 S.). Gemeint ist der **ganze Erzählband**."
+        },
+        {
+          "id": "public-lesejahr-2027-09-detail-2",
+          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
+        },
+        {
+          "id": "public-lesejahr-2027-09-detail-3",
+          "markdown": "**Monatssumme: 244 S.**"
+        },
+        {
+          "id": "public-lesejahr-2027-10-heading",
+          "markdown": "# Lesejahr 10: Der merkwürdige Fall von Dr. Jekyll und Mr. Hyde"
+        },
+        {
+          "id": "public-lesejahr-2027-10-detail-1",
+          "markdown": "**Leseziel Oktober 2027:** Robert Louis Stevenson – **Der merkwürdige Fall von Dr. Jekyll und Mr. Hyde** (108 S.)."
+        },
+        {
+          "id": "public-lesejahr-2027-10-detail-2",
+          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
+        },
+        {
+          "id": "public-lesejahr-2027-10-detail-3",
+          "markdown": "**Freiwillige Zugabe:** Alexei K. Tolstoi – **Die Familie des Wurdalak** (64 S.). [Leselink zur freiwilligen Zugabe](https://projekt-gutenberg.org/authors/alexei-konstantinowitsch-tolstoi/books/die-familie-des-wurdalaken/)"
+        },
+        {
+          "id": "public-lesejahr-2027-10-detail-4",
+          "markdown": "**Monatssumme mit freiwilliger Zugabe: 172 S.** Ohne Zugabe: 108 S.; die Zugabe ist keine Pflicht."
+        },
+        {
+          "id": "public-lesejahr-2027-11-heading",
+          "markdown": "# Lesejahr 11: Der Feind"
+        },
+        {
+          "id": "public-lesejahr-2027-11-detail-1",
+          "markdown": "**Leseziel November 2027:** Erich Maria Remarque – **Der Feind** (128 S.)."
+        },
+        {
+          "id": "public-lesejahr-2027-11-detail-2",
+          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
+        },
+        {
+          "id": "public-lesejahr-2027-11-detail-3",
+          "markdown": "**Monatssumme: 128 S.**"
+        },
+        {
+          "id": "public-lesejahr-2027-12-heading",
+          "markdown": "# Lesejahr 12: Und dann gab’s keines mehr"
+        },
+        {
+          "id": "public-lesejahr-2027-12-detail-1",
+          "markdown": "**Leseziel Dezember 2027:** Agatha Christie – **Und dann gab’s keines mehr** (240 S.)."
+        },
+        {
+          "id": "public-lesejahr-2027-12-detail-2",
+          "markdown": "Seitenzahlen sind **ausgabenabhängig**. Ein Monatsziel ohne Tagesdatum oder Uhrzeit; unabhängig im jeweiligen Browser abhakbar."
+        },
+        {
+          "id": "public-lesejahr-2027-12-detail-3",
+          "markdown": "**Monatssumme: 240 S.**"
         }
       ]
     },
@@ -954,10 +1214,10 @@
       "month": 3,
       "date": "13. März 2027 · 10–15 Uhr",
       "status": "Vorgemerkt · nicht gebucht · Plätze auf Anfrage",
-      "category": "Kunst & Kultur",
+      "category": "Wissen",
       "description": "Schmiedekurs auf Gut Karlshöhe. 338 € inklusive Material; Plätze nur auf Anfrage.",
       "match": "März: Schmiedekurs auf Gut Karlshöhe",
-      "art": "kunst",
+      "art": "wissen",
       "word": "",
       "locations": [
         {
@@ -1092,9 +1352,9 @@
       "title": "Felsklettern im Ith",
       "place": "Ith · Sektor offen",
       "month": 5,
-      "date": "22.–23. Mai 2027 · ganztägig · flexibel",
-      "description": "Ein eigenständiges flexibles Kletterwochenende. Sektor offen; Freigaben und Vogelschutzsperren beachten.",
-      "match": "22.–23. Mai: Felsklettern im Ith",
+      "date": "19.–20. Mai 2027 · ganztägig · flexibel",
+      "description": "Eigenständige flexible Felsklettertage. Sektor offen; Freigaben und Vogelschutzsperren beachten.",
+      "match": "19.–20. Mai: Felsklettern im Ith",
       "status": "Flexible Vormerkung · nicht gebucht",
       "category": "Draußen",
       "art": "berge",
@@ -1113,9 +1373,9 @@
       "title": "Felsklettern im Ith",
       "place": "Ith · Sektor offen",
       "month": 6,
-      "date": "5.–6. Juni 2027 · ganztägig · flexibel",
-      "description": "Ein zweites, unabhängiges flexibles Kletterwochenende. Sektor offen; Freigaben und Vogelschutzsperren beachten.",
-      "match": "5.–6. Juni: Felsklettern im Ith",
+      "date": "1.–2. Juni 2027 · ganztägig · flexibel",
+      "description": "Zweite, unabhängige flexible Felsklettertage. Sektor offen; Freigaben und Vogelschutzsperren beachten.",
+      "match": "1.–2. Juni: Felsklettern im Ith",
       "status": "Flexible Vormerkung · nicht gebucht",
       "category": "Draußen",
       "art": "berge",
@@ -1427,6 +1687,322 @@
           "query": "Bahnhof Waldkirch (Breisgau)"
         }
       ]
+    },
+    {
+      "id": "mosel-radtour-boemers-2027-08-27",
+      "match": "August: Mosel-Radtour & Weinprobe – Bömers, Alf",
+      "title": "Mosel-Radtour & Weinprobe – Bömers, Alf",
+      "place": "Ringhotel Bömers Mosel Landhotel · Ferdinand-Remy-Straße 27, 56859 Alf",
+      "category": "Draußen",
+      "listCategory": "Reisen",
+      "month": 8,
+      "date": "27.–29. August 2027 · flexibel",
+      "status": "Flexible Vormerkung · nicht gebucht",
+      "art": "berge",
+      "word": "",
+      "description": "Zwei Nächte in Alf, Radtouren und eine Weinprobe. Hotelpaket ab 189 € p. P.; für das Datum nicht bestätigt.",
+      "replanEligible": true,
+      "dateMode": "duration",
+      "locations": [
+        {
+          "label": "Hotel: Ringhotel Bömers Mosel Landhotel · Ferdinand-Remy-Straße 27, 56859 Alf",
+          "query": "Ringhotel Bömers Mosel Landhotel, Ferdinand-Remy-Straße 27, 56859 Alf"
+        },
+        {
+          "label": "Ankunft und Rad-Rückfahrt: Bahnhof Bullay",
+          "query": "Bahnhof Bullay"
+        },
+        {
+          "label": "Ziel der Sonntagsroute: Cochem",
+          "query": "Cochem"
+        }
+      ]
+    },
+    {
+      "id": "licht-lyrik-biike-2027-02-21",
+      "match": "Februar: Licht trifft Lyrik & Biikefeuer",
+      "title": "Licht trifft Lyrik & Biikefeuer",
+      "place": "Erlebnis-Promenade · Seebrücken-Vorplatz, St. Peter-Ording",
+      "category": "Kunst & Kultur",
+      "month": 2,
+      "date": "21. Februar 2027 · 17–21 Uhr (Lichtkunst)",
+      "status": "Fester Veranstaltungstag · nicht gebucht",
+      "art": "kunst",
+      "word": "",
+      "description": "Lichtskulpturen mit Gedichten und Märchen als Hörstücke; sonntags zusätzlich Fackelzug und Biikefeuer.",
+      "locations": [
+        {
+          "label": "Seebrücke · Erlebnis-Promenade und Seebrücken-Vorplatz, St. Peter-Ording",
+          "query": "Seebrücke Sankt Peter-Ording"
+        }
+      ]
+    },
+    {
+      "id": "lesejahr-2027-01",
+      "match": "Lesejahr 01: Aufzeichnungen aus dem Kellerloch",
+      "title": "Fjodor Dostojewski – Aufzeichnungen aus dem Kellerloch",
+      "place": "",
+      "category": "Wissen",
+      "month": 1,
+      "date": "Januar 2027 · Leseziel · 192 S.",
+      "status": "Monatsziel · offen",
+      "art": "wissen",
+      "word": "",
+      "description": "Aufzeichnungen aus dem Kellerloch von Fjodor Dostojewski, 192 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "type": "reading",
+      "reading": {
+        "author": "Fjodor Dostojewski",
+        "title": "Aufzeichnungen aus dem Kellerloch",
+        "pages": 192,
+        "totalPages": 192
+      },
+      "locations": []
+    },
+    {
+      "id": "lesejahr-2027-02",
+      "match": "Lesejahr 02: Der Auftrag",
+      "title": "Friedrich Dürrenmatt – Der Auftrag",
+      "place": "",
+      "category": "Wissen",
+      "month": 2,
+      "date": "Februar 2027 · Leseziel · 144 S.",
+      "status": "Monatsziel · offen",
+      "art": "wissen",
+      "word": "",
+      "description": "Der Auftrag von Friedrich Dürrenmatt, 144 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "type": "reading",
+      "reading": {
+        "author": "Friedrich Dürrenmatt",
+        "title": "Der Auftrag",
+        "pages": 144,
+        "totalPages": 144
+      },
+      "locations": []
+    },
+    {
+      "id": "lesejahr-2027-03",
+      "match": "Lesejahr 03: Menschen im Krieg",
+      "title": "Andreas Latzko – Menschen im Krieg",
+      "place": "",
+      "category": "Wissen",
+      "month": 3,
+      "date": "März 2027 · Leseziel · 186 S.",
+      "status": "Monatsziel · offen",
+      "art": "wissen",
+      "word": "",
+      "description": "Menschen im Krieg von Andreas Latzko, 186 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "type": "reading",
+      "reading": {
+        "author": "Andreas Latzko",
+        "title": "Menschen im Krieg",
+        "pages": 186,
+        "totalPages": 186
+      },
+      "locations": []
+    },
+    {
+      "id": "lesejahr-2027-04",
+      "match": "Lesejahr 04: Michael Kohlhaas",
+      "title": "Heinrich von Kleist – Michael Kohlhaas",
+      "place": "",
+      "category": "Wissen",
+      "month": 4,
+      "date": "April 2027 · Leseziel · 135 S.",
+      "status": "Monatsziel · offen",
+      "art": "wissen",
+      "word": "",
+      "description": "Michael Kohlhaas von Heinrich von Kleist, 135 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "type": "reading",
+      "reading": {
+        "author": "Heinrich von Kleist",
+        "title": "Michael Kohlhaas",
+        "pages": 135,
+        "totalPages": 135
+      },
+      "locations": []
+    },
+    {
+      "id": "lesejahr-2027-05",
+      "match": "Lesejahr 05: Der Fremde",
+      "title": "Albert Camus – Der Fremde",
+      "place": "",
+      "category": "Wissen",
+      "month": 5,
+      "date": "Mai 2027 · Leseziel · ca. 170 S.",
+      "status": "Monatsziel · offen",
+      "art": "wissen",
+      "word": "",
+      "description": "Der Fremde von Albert Camus, 160 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "type": "reading",
+      "reading": {
+        "author": "Albert Camus",
+        "title": "Der Fremde",
+        "pages": 160,
+        "totalPages": 170,
+        "supplement": {
+          "author": "Ryūnosuke Akutagawa",
+          "title": "Im Dickicht",
+          "pages": 10,
+          "approximate": true,
+          "optional": true,
+          "url": "https://www.thomas-golnik.de/2019/09/28/im-dickicht/"
+        }
+      },
+      "locations": []
+    },
+    {
+      "id": "lesejahr-2027-06",
+      "match": "Lesejahr 06: Tschick",
+      "title": "Wolfgang Herrndorf – Tschick",
+      "place": "",
+      "category": "Wissen",
+      "month": 6,
+      "date": "Juni 2027 · Leseziel · 256 S.",
+      "status": "Monatsziel · offen",
+      "art": "wissen",
+      "word": "",
+      "description": "Tschick von Wolfgang Herrndorf, 256 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "type": "reading",
+      "reading": {
+        "author": "Wolfgang Herrndorf",
+        "title": "Tschick",
+        "pages": 256,
+        "totalPages": 256
+      },
+      "locations": []
+    },
+    {
+      "id": "lesejahr-2027-07",
+      "match": "Lesejahr 07: Heeresbericht",
+      "title": "Edlef Köppen – Heeresbericht",
+      "place": "",
+      "category": "Wissen",
+      "month": 7,
+      "date": "Juli 2027 · Leseziel · 292 S.",
+      "status": "Monatsziel · offen",
+      "art": "wissen",
+      "word": "",
+      "description": "Heeresbericht von Edlef Köppen, 292 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "type": "reading",
+      "reading": {
+        "author": "Edlef Köppen",
+        "title": "Heeresbericht",
+        "pages": 292,
+        "totalPages": 292
+      },
+      "locations": []
+    },
+    {
+      "id": "lesejahr-2027-08",
+      "match": "Lesejahr 08: Selbstbetrachtungen",
+      "title": "Marc Aurel – Selbstbetrachtungen",
+      "place": "",
+      "category": "Wissen",
+      "month": 8,
+      "date": "August 2027 · Leseziel · 264 S.",
+      "status": "Monatsziel · offen",
+      "art": "wissen",
+      "word": "",
+      "description": "Selbstbetrachtungen von Marc Aurel, 264 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "type": "reading",
+      "reading": {
+        "author": "Marc Aurel",
+        "title": "Selbstbetrachtungen",
+        "pages": 264,
+        "totalPages": 264
+      },
+      "locations": []
+    },
+    {
+      "id": "lesejahr-2027-09",
+      "match": "Lesejahr 09: Spiegel und Maske",
+      "title": "Jorge Luis Borges – Spiegel und Maske",
+      "place": "",
+      "category": "Wissen",
+      "month": 9,
+      "date": "September 2027 · Leseziel · 244 S.",
+      "status": "Monatsziel · offen",
+      "art": "wissen",
+      "word": "",
+      "description": "Spiegel und Maske von Jorge Luis Borges, 244 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "type": "reading",
+      "reading": {
+        "author": "Jorge Luis Borges",
+        "title": "Spiegel und Maske",
+        "pages": 244,
+        "totalPages": 244
+      },
+      "locations": []
+    },
+    {
+      "id": "lesejahr-2027-10",
+      "match": "Lesejahr 10: Der merkwürdige Fall von Dr. Jekyll und Mr. Hyde",
+      "title": "Robert Louis Stevenson – Der merkwürdige Fall von Dr. Jekyll und Mr. Hyde",
+      "place": "",
+      "category": "Wissen",
+      "month": 10,
+      "date": "Oktober 2027 · Leseziel · 172 S.",
+      "status": "Monatsziel · offen",
+      "art": "wissen",
+      "word": "",
+      "description": "Der merkwürdige Fall von Dr. Jekyll und Mr. Hyde von Robert Louis Stevenson, 108 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "type": "reading",
+      "reading": {
+        "author": "Robert Louis Stevenson",
+        "title": "Der merkwürdige Fall von Dr. Jekyll und Mr. Hyde",
+        "pages": 108,
+        "totalPages": 172,
+        "supplement": {
+          "author": "Alexei K. Tolstoi",
+          "title": "Die Familie des Wurdalak",
+          "pages": 64,
+          "optional": true,
+          "url": "https://projekt-gutenberg.org/authors/alexei-konstantinowitsch-tolstoi/books/die-familie-des-wurdalaken/"
+        }
+      },
+      "locations": []
+    },
+    {
+      "id": "lesejahr-2027-11",
+      "match": "Lesejahr 11: Der Feind",
+      "title": "Erich Maria Remarque – Der Feind",
+      "place": "",
+      "category": "Wissen",
+      "month": 11,
+      "date": "November 2027 · Leseziel · 128 S.",
+      "status": "Monatsziel · offen",
+      "art": "wissen",
+      "word": "",
+      "description": "Der Feind von Erich Maria Remarque, 128 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "type": "reading",
+      "reading": {
+        "author": "Erich Maria Remarque",
+        "title": "Der Feind",
+        "pages": 128,
+        "totalPages": 128
+      },
+      "locations": []
+    },
+    {
+      "id": "lesejahr-2027-12",
+      "match": "Lesejahr 12: Und dann gab’s keines mehr",
+      "title": "Agatha Christie – Und dann gab’s keines mehr",
+      "place": "",
+      "category": "Wissen",
+      "month": 12,
+      "date": "Dezember 2027 · Leseziel · 240 S.",
+      "status": "Monatsziel · offen",
+      "art": "wissen",
+      "word": "",
+      "description": "Und dann gab’s keines mehr von Agatha Christie, 240 Seiten. Seitenzahlen sind ausgabenabhängig.",
+      "type": "reading",
+      "reading": {
+        "author": "Agatha Christie",
+        "title": "Und dann gab’s keines mehr",
+        "pages": 240,
+        "totalPages": 240
+      },
+      "locations": []
     }
   ],
   "calendarEvents": [
@@ -1574,7 +2150,7 @@
       "experienceId": "schmiedekurs-karlshoehe",
       "title": "Schmiedekurs auf Gut Karlshöhe",
       "status": "Vorgemerkt · nicht gebucht · Plätze auf Anfrage",
-      "color": "orange",
+      "color": "blue",
       "timeZone": "Europe/Berlin",
       "id": "schmiedekurs-karlshoehe-2027-03-13",
       "start": "2027-03-13",
@@ -1705,8 +2281,8 @@
       "timeZone": "Europe/Berlin",
       "color": "violet",
       "id": "ith-felsklettern-mai-2027",
-      "start": "2027-05-22",
-      "end": "2027-05-23",
+      "start": "2027-05-19",
+      "end": "2027-05-20",
       "kind": "primary"
     },
     {
@@ -1716,8 +2292,8 @@
       "timeZone": "Europe/Berlin",
       "color": "violet",
       "id": "ith-felsklettern-juni-2027",
-      "start": "2027-06-05",
-      "end": "2027-06-06",
+      "start": "2027-06-01",
+      "end": "2027-06-02",
       "kind": "primary"
     },
     {
@@ -1934,6 +2510,29 @@
       "timeZone": "Europe/Berlin",
       "status": "Flexible Vormerkung · nicht gebucht",
       "color": "teal"
+    },
+    {
+      "id": "mosel-radtour-boemers-2027-08-27",
+      "experienceId": "mosel-radtour-boemers-2027-08-27",
+      "title": "Mosel-Radtour & Weinprobe – Bömers, Alf",
+      "kind": "primary",
+      "timeZone": "Europe/Berlin",
+      "status": "Flexible Vormerkung · nicht gebucht",
+      "start": "2027-08-27",
+      "end": "2027-08-29",
+      "color": "orange"
+    },
+    {
+      "id": "licht-lyrik-biike-2027-02-21",
+      "experienceId": "licht-lyrik-biike-2027-02-21",
+      "title": "Licht trifft Lyrik & Biikefeuer",
+      "kind": "primary",
+      "timeZone": "Europe/Berlin",
+      "status": "Fester Veranstaltungstag · Lichtkunst 17–21 Uhr · nicht gebucht",
+      "start": "2027-02-21",
+      "end": "2027-02-21",
+      "time": "17:00–21:00",
+      "color": "violet"
     }
   ],
   "flexibleEvents": [

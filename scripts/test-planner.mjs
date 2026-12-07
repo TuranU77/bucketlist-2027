@@ -52,3 +52,17 @@ if(find('zweitaelersteig-2027-09-20')){
  assert.equal(m.descriptor(data,'September: Dolomiten').id,'dolomiten');
 }
 console.log('Passed: overlapping heading prefixes resolve to the most specific activity exactly once.');
+const reading=data.experiences.filter(item=>item.type==='reading');
+assert.equal(reading.length,12);assert.equal(new Set(reading.map(item=>item.month)).size,12);
+assert.deepEqual(reading.map(item=>item.reading.pages),[192,144,186,135,160,256,292,264,244,108,128,240]);
+assert.equal(reading[4].reading.totalPages,170);assert.equal(reading[4].reading.supplement.optional,true);assert.equal(reading[4].reading.supplement.approximate,true);
+assert.equal(reading[9].reading.totalPages,172);assert.equal(reading[9].reading.supplement.optional,true);
+assert.equal(reading.filter(item=>item.reading.supplement).length,2);
+for(const item of reading){assert.equal(m.movedEvent(data,item,'2027-05-01'),null);assert(!data.calendarEvents.some(event=>event.experienceId===item.id));}
+const ithMay=data.calendarEvents.find(event=>event.experienceId==='ith-felsklettern-mai-2027'),ithJune=data.calendarEvents.find(event=>event.experienceId==='ith-felsklettern-juni-2027');
+assert.deepEqual([ithMay.start,ithMay.end,ithJune.start,ithJune.end],['2027-05-19','2027-05-20','2027-06-01','2027-06-02']);
+assert.equal(find('schmiedekurs-karlshoehe').category,'Wissen');assert.equal(data.calendarEvents.find(event=>event.experienceId==='schmiedekurs-karlshoehe').color,'blue');
+assert.equal(data.calendarEvents.filter(event=>event.experienceId==='mosel-radtour-boemers-2027-08-27').length,1);
+assert.equal(data.calendarEvents.filter(event=>event.experienceId==='licht-lyrik-biike-2027-02-21').length,1);
+assert(!ids('2027-12-31').includes('licht-lyrik-biike-2027-02-21'));
+console.log('Passed: reading months, edition page counts, optional supplements/totals, no reading dates, Ith dates, craft category, single Mosel trip and fixed light-art date.');

@@ -7,7 +7,7 @@ const PlannerState=(()=>{
  const berlinDay=(now=new Date())=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Berlin',year:'numeric',month:'2-digit',day:'2-digit'}).format(now);
  const originalEvent=(data,id)=>(data.calendarEvents||[]).filter(e=>e.experienceId===id&&e.kind!=='alternative').sort((a,b)=>a.start.localeCompare(b.start))[0];
  function movedEvent(data,item,start){
-  if(!validDate(start))return null;
+  if(item?.type==='reading'||!validDate(start))return null;
   const original=originalEvent(data,item.id);
   const duration=original&&item.dateMode!=='window'?Math.round((Date.parse(original.end)-Date.parse(original.start))/86400000):0;
   const end=addDays(start,duration);if(!validDate(end))return null;

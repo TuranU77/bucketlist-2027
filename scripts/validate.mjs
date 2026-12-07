@@ -51,3 +51,12 @@ for(const block of data.pages[0].blocks.filter(block=>block.markdown.startsWith(
 }
 assert(new Set(renderedIds).size===renderedIds.length,'Two source sections resolve to the same activity');
 assert(renderedIds.length===data.experiences.length,'Activity/section count mismatch');
+for(const item of data.experiences.filter(item=>item.type==='reading')){
+ assert(item.month>=1&&item.month<=12&&item.category==='Wissen','Reading needs a month and Wissen category');
+ assert(!data.calendarEvents.some(event=>event.experienceId===item.id),'Reading must not create dated calendar events');
+ assert(!(data.flexibleEvents||[]).some(event=>event.experienceId===item.id),'Reading belongs to its month, not an undated trip list');
+ const book=item.reading;
+ assert(book&&book.author&&book.title&&Number.isInteger(book.pages)&&book.pages>0,'Invalid reading goal');
+ assert(book.totalPages===book.pages+(book.supplement?.pages||0),'Reading month total mismatch');
+ if(book.supplement)assert(book.supplement.optional===true&&book.supplement.url.startsWith('https://'),'Reading supplement must be explicitly optional');
+}
