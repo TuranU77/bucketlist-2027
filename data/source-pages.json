@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-07T13:52:59.710733+00:00",
+  "syncedAt": "2026-12-07T13:59:01.509421+00:00",
   "pages": [
     {
       "id": "page_7da21e14c7ec8191b3f186f713cf6b41",
@@ -497,7 +497,8 @@
       "status": "Planungsfenster",
       "art": "documenta",
       "word": "d16",
-      "description": "Ein Wochenende zeitgenössische Kunst. Zwei Ausstellungstage, zwei Nächte und Zeit zum Entdecken."
+      "description": "Ein Wochenende zeitgenössische Kunst. Zwei Ausstellungstage, zwei Nächte und Zeit zum Entdecken.",
+      "listCategory": "Reisen"
     },
     {
       "match": "September:",
@@ -510,7 +511,8 @@
       "status": "Route noch offen",
       "art": "berge",
       "word": "",
-      "description": "Sechs Bergtage, fünf Hüttennächte. Vajolet-Türme, stille Hochtäler und ein optionaler 3.000er."
+      "description": "Sechs Bergtage, fünf Hüttennächte. Vajolet-Türme, stille Hochtäler und ein optionaler 3.000er.",
+      "listCategory": "Reisen"
     },
     {
       "match": "Flexibel:",
@@ -633,7 +635,8 @@
       "description": "Ein flexibler ganztägiger Platzhalter. Programm offen. Alternative: 27. Juni.",
       "match": "26. Juni: Ein Tag zu zweit",
       "art": "kunst",
-      "word": ""
+      "word": "",
+      "listCategory": "Freizeit"
     },
     {
       "id": "tag-zu-zweit-juli",
@@ -646,7 +649,8 @@
       "description": "Ein flexibler ganztägiger Platzhalter. Programm offen.",
       "match": "17. Juli: Ein Tag zu zweit",
       "art": "kunst",
-      "word": ""
+      "word": "",
+      "listCategory": "Freizeit"
     },
     {
       "id": "wattwandern-oland",
@@ -711,7 +715,8 @@
       "status": "Flexible Vormerkung · nicht gebucht",
       "category": "Draußen",
       "art": "berge",
-      "word": ""
+      "word": "",
+      "listCategory": "Sport"
     },
     {
       "id": "ith-felsklettern-juni-2027",
@@ -724,7 +729,8 @@
       "status": "Flexible Vormerkung · nicht gebucht",
       "category": "Draußen",
       "art": "berge",
-      "word": ""
+      "word": "",
+      "listCategory": "Sport"
     }
   ],
   "calendarEvents": [

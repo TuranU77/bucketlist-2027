@@ -2,7 +2,7 @@
 const $=selector=>document.querySelector(selector);
 const monthNames=['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
 const year=2027;
-let snapshot,items=[],month=0,view='year',showAlternatives=false,query='',lastTrigger=null;
+let snapshot,items=[],month=0,view='year',showAlternatives=false,query='',lastTrigger=null,activeCategory=null;
 const completionStorageKey='bucketlist-2027-completed-v1';
 let completionStorageAvailable=true;
 function readCompleted(){try{const saved=JSON.parse(localStorage.getItem(completionStorageKey)||'[]');return new Set(Array.isArray(saved)?saved.filter(id=>typeof id==='string'):[]);}catch{completionStorageAvailable=false;return new Set();}}
@@ -17,7 +17,7 @@ function toggleCompletion(id){
   try{localStorage.setItem(completionStorageKey,JSON.stringify([...completedIds].sort()));completionStorageAvailable=true;}catch{completionStorageAvailable=false;}
   const previous=lastTrigger,identity=previous?{...previous.dataset}:null,wasRow=previous?.classList.contains('event-row');
   render();
-  if(identity){lastTrigger=Array.from(document.querySelectorAll('[data-event-id],[data-day],[data-detail]')).find(el=>(!identity.eventId||el.dataset.eventId===identity.eventId)&&(!identity.day||el.dataset.day===identity.day)&&(!identity.detail||el.dataset.detail===identity.detail)&&(!wasRow||el.classList.contains('event-row')))||null;}
+  if(identity){lastTrigger=Array.from(document.querySelectorAll('[data-event-id],[data-day],[data-detail],[data-category-item]')).find(el=>(!identity.eventId||el.dataset.eventId===identity.eventId)&&(!identity.day||el.dataset.day===identity.day)&&(!identity.detail||el.dataset.detail===identity.detail)&&(!identity.categoryItem||el.dataset.categoryItem===identity.categoryItem)&&(!wasRow||el.classList.contains('event-row')))||null;}
   updateCompletionControl(id);
 }
 
@@ -49,7 +49,29 @@ function monthHTML(m){
   }
   return `<article class="month" id="month-${m+1}" aria-label="${monthNames[m]} ${year}"><div class="month-header"><button class="month-title" data-month="${m}" aria-label="${monthNames[m]} ${year} in Monatsansicht öffnen">${pad(m+1)}</button>${events.length?`<span class="month-count">${events.length} ${events.length===1?'Plan':'Pläne'}</span>`:''}</div><div class="weekdays" aria-hidden="true">${['Mo','Di','Mi','Do','Fr','Sa','So'].map((day,index)=>`<span class="weekday ${index>4?'weekend':''}">${day}</span>`).join('')}</div><div class="days" style="--range-lanes:${laneCount}">${days}</div><div class="month-events">${events.map(eventRow).join('')||'<p class="no-events">Keine Pläne</p>'}</div></article>`;
 }
+const categoryOrder=['Natur','Kultur','Reisen','Wissen','Sport','Freizeit'];
+const categoryColors={'Natur':'green','Kultur':'violet','Reisen':'orange','Wissen':'blue','Sport':'teal','Freizeit':'pink'};
+function categoryFor(item){return item.listCategory||({'Draußen':'Natur','Kunst & Kultur':'Kultur'}[item.category]||item.category);}
+function primaryEvent(item){return snapshot.calendarEvents.filter(event=>event.experienceId===item.id&&event.kind!=='alternative'&&event.start<=`${year}-12-31`&&event.end>=`${year}-01-01`).sort((a,b)=>a.start.localeCompare(b.start))[0];}
+function categoryEntries(category){return items.filter(item=>categoryFor(item)===category).map(item=>({item,event:primaryEvent(item)})).sort((a,b)=>{
+ const key=entry=>entry.event?.start||(entry.item.month?`${year}-${pad(entry.item.month)}-00`:`${year}-99-99`);
+ return key(a).localeCompare(key(b))||a.item.title.localeCompare(b.item.title,'de');
+});}
+function renderCategoryChips(){
+ const categories=[...new Set(items.map(categoryFor))].filter(Boolean).sort((a,b)=>{const index=value=>categoryOrder.includes(value)?categoryOrder.indexOf(value):categoryOrder.length;return index(a)-index(b)||a.localeCompare(b,'de');});
+ $('#category-chips').hidden=view!=='year';
+ $('#category-chips').innerHTML=categories.map(category=>`<button class="category-chip range-${categoryColors[category]||'violet'}" data-category="${escapeHTML(category)}" aria-haspopup="dialog" aria-controls="category-dialog" aria-expanded="${$('#category-dialog').open&&activeCategory===category}">${escapeHTML(category)}<span aria-hidden="true">${categoryEntries(category).length}</span></button>`).join('');
+ if($('#category-dialog').open)renderCategoryList();
+}
+function renderCategoryList(){
+ const entries=categoryEntries(activeCategory);$('#category-title').textContent=activeCategory;
+ $('#category-count').textContent=`${entries.length} ${entries.length===1?'Eintrag':'Einträge'} · 2027`;
+ $('#category-entries').innerHTML=entries.map(({item,event})=>`<li><button class="category-entry ${event?eventColor(event):'range-'+(categoryColors[activeCategory]||'violet')}" data-category-item="${escapeHTML(item.id)}" aria-label="${escapeHTML(item.title+', '+item.date+completionLabel(item.id))}"><i aria-hidden="true"></i><span><span class="category-entry-title">${escapeHTML(item.title)}${completionMark(item.id)}</span><span class="category-entry-date">${escapeHTML(item.date)}</span></span></button></li>`).join('');
+}
+function openCategory(category){activeCategory=category;renderCategoryList();$('#category-dialog').showModal();$('#category-dialog').scrollTop=0;document.body.classList.add('modal-open');renderCategoryChips();$('#close-category').focus();}
+
 function render(){
+  renderCategoryChips();
   $('.calendar-options').hidden=view==='year';
   $('#period-label').textContent=view==='year'?year:`${pad(month+1)} / ${year}`;
   const legendEvents=[...new Map(visibleEvents().map(event=>[event.experienceId,event])).values()];$('.legend').innerHTML=legendEvents.map(event=>`<span><i class="range-swatch ${eventColor(event)}" aria-hidden="true"></i>${escapeHTML(event.title)}</span>`).join('');
@@ -84,9 +106,14 @@ function openDetail(id,trigger,calendarEvent){
   document.querySelectorAll('[data-open-route]').forEach(link=>link.addEventListener('click',event=>{event.preventDefault();const details=$('.route-details');if(details){details.open=true;details.scrollIntoView({block:'start'});details.querySelector('summary').focus();}}));
 }
 $('#close-detail').addEventListener('click',()=>$('#detail').close());
-$('#detail').addEventListener('close',()=>{document.body.classList.remove('modal-open');lastTrigger?.focus();});
+$('#detail').addEventListener('close',()=>{if(!$('#category-dialog').open)document.body.classList.remove('modal-open');lastTrigger?.focus();});
 $('#detail').addEventListener('click',event=>{if(event.target===$('#detail')){const r=$('#detail').getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)$('#detail').close();}});
+$('#close-category').addEventListener('click',()=>$('#category-dialog').close());
+$('#category-dialog').addEventListener('close',()=>{if(!$('#detail').open)document.body.classList.remove('modal-open');renderCategoryChips();Array.from(document.querySelectorAll('[data-category]')).find(button=>button.dataset.category===activeCategory)?.focus();});
+$('#category-dialog').addEventListener('click',event=>{if(event.target===$('#category-dialog')){const r=event.target.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)event.target.close();}});
 document.addEventListener('click',event=>{
+  const category=event.target.closest('[data-category]');if(category){openCategory(category.dataset.category);return;}
+  const categoryItem=event.target.closest('[data-category-item]');if(categoryItem){const item=items.find(item=>item.id===categoryItem.dataset.categoryItem);if(item)openDetail(item.id,categoryItem,primaryEvent(item));return;}
   const completion=event.target.closest('[data-completion-id]');if(completion){toggleCompletion(completion.dataset.completionId);return;}
   const monthButton=event.target.closest('[data-month]');if(monthButton){month=Number(monthButton.dataset.month);view='month';render();window.scrollTo({top:0});return;}
   const eventButton=event.target.closest('[data-event-id]');if(eventButton){const e=snapshot.calendarEvents.find(e=>e.id===eventButton.dataset.eventId);if(e)openEvent(e,eventButton);return;}
