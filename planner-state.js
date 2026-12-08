@@ -19,10 +19,16 @@ const PlannerState=(()=>{
  }
  function lastOffered(data,item,dates={}){
   const moved=movedEvent(data,item,dates[item.id]);if(moved)return moved.end;
-  return (data.calendarEvents||[]).filter(event=>event.experienceId===item.id).map(event=>event.end).sort().at(-1);
+  return [...(data.calendarEvents||[]).filter(event=>event.experienceId===item.id).map(event=>event.end),...(validDate(item.offeredUntil)?[item.offeredUntil]:[])].sort().at(-1);
  }
  function pending(data,dates={},completed=new Set(),dismissed=new Set(),today=berlinDay()){
   return (data.experiences||[]).filter(item=>item.replanEligible===true&&!completed.has(item.id)&&!dismissed.has(item.id)&&lastOffered(data,item,dates)<today).sort((a,b)=>lastOffered(data,a,dates).localeCompare(lastOffered(data,b,dates))||a.title.localeCompare(b.title,'de'));
+ }
+ function progress(experiences,completed=new Set()){
+  const goals=new Map();
+  for(const item of experiences){const key=item.progressGroup?'group:'+item.progressGroup:'item:'+item.id;goals.set(key,(goals.get(key)||false)||completed.has(item.id));}
+  const total=goals.size,done=[...goals.values()].filter(Boolean).length;
+  return {total,done,percent:total?Math.round(done/total*100):0};
  }
  function locations(item){
   if(Array.isArray(item.locations))return item.locations.filter(place=>place.label&&place.query);
@@ -30,5 +36,5 @@ const PlannerState=(()=>{
   return item.place&&!/offen|ausstehend|unbekannt/i.test(item.place)?[{label:item.place,query:item.place}]:[];
  }
  const mapsURL=place=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(place.query);
- return {descriptor,validDate,addDays,berlinDay,originalEvent,movedEvent,events,lastOffered,pending,locations,mapsURL};
+ return {descriptor,validDate,addDays,berlinDay,originalEvent,movedEvent,events,lastOffered,pending,progress,locations,mapsURL};
 })();

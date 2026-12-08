@@ -74,3 +74,35 @@ assert.equal(data.calendarEvents.filter(event=>event.experienceId==='mosel-radto
 assert.equal(data.calendarEvents.filter(event=>event.experienceId==='licht-lyrik-biike-2027-02-21').length,1);
 assert(!ids('2027-12-31').includes('licht-lyrik-biike-2027-02-21'));
 console.log('Passed: reading first-day marks, no page counts, optional supplements and no deadlines, Ith dates, craft category, single Mosel trip and fixed light-art date.');
+
+// A shared annual goal must keep each occurrence's existing completion identity.
+const grouped=art.map(event=>event.experienceId),goals=done=>m.progress(data.experiences,new Set(done));
+assert(grouped.every(id=>find(id).progressGroup==='kunsthalle-gratisabende-2027'));
+assert.equal(goals([]).total,data.experiences.length-10);
+assert.equal(goals([]).done,0);
+assert.equal(goals([grouped[0]]).done,1);
+assert.equal(goals([grouped[0],grouped[1]]).done,1);
+assert.equal(goals([grouped[1]]).done,1);
+assert.equal(goals([]).done,0);
+assert.equal(goals(['lesejahr-2027-01','lesejahr-2027-02','ith-felsklettern-mai-2027','ith-felsklettern-juni-2027']).done,4);
+assert.equal(goals(['old-unknown-id']).done,0);
+assert.equal(goals(data.experiences.map(item=>item.id)).percent,100);
+assert.equal(m.progress([],new Set()).percent,0);
+const mosel=data.calendarEvents.filter(event=>event.experienceId==='mosel-radtour-boemers-2027-08-27');
+assert.deepEqual(mosel.map(e=>[e.start,e.end]),[['2027-10-01','2027-10-03']]);
+const moselText=data.pages[0].blocks.filter(b=>b.id.startsWith('public-mosel-radtour-boemers-2027-08-27-')).map(b=>b.markdown).join(' ');
+assert(!/27.–29. August|Cochemer Heimat|Schifffahrt optional/.test(moselText));
+for(const [id,start,end] of [['bertil-vallien-2027-02-17','2027-02-17','2027-02-17'],['eoft-2027-01-27','2027-01-27','2027-01-27'],['banff-2027-02-24','2027-02-24','2027-02-24'],['heidebluetenfest-schneverdingen-2027-08','2027-08-26','2027-08-29'],['pietzmoor-2027-05','2027-05-10','2027-05-16']]){
+ const events=data.calendarEvents.filter(event=>event.experienceId===id);assert.equal(events.length,1);assert.deepEqual([events[0].start,events[0].end],[start,end]);assert(find(id).locations.length);
+}
+assert(!ids('2027-02-19').includes('bertil-vallien-2027-02-17'));assert(ids('2027-02-20').includes('bertil-vallien-2027-02-17'));
+assert(!ids('2027-12-31').includes('eoft-2027-01-27'));assert(!ids('2027-12-31').includes('banff-2027-02-24'));
+assert.equal(m.movedEvent(data,find('pietzmoor-2027-05'),'2027-06-05').end,'2027-06-05');
+assert.equal(m.movedEvent(data,find('heidebluetenfest-schneverdingen-2027-08'),'2027-09-05').end,'2027-09-05');
+assert.equal(m.movedEvent(data,find('mosel-radtour-boemers-2027-08-27'),'2027-10-08').end,'2027-10-10');
+assert(!find('pietzmoor-2027-05').bookingLink);assert(reading.every(item=>!item.bookingLink));
+assert(find('banff-2027-02-24').bookingLink.url.startsWith('https://banff-tour.eu/'));
+assert.equal(find('documenta').bookingLink.label,'Tickets');assert(find('documenta').bookingLink.note.includes('Flexible'));
+assert.equal(find('planetarium').months.join(','),'3,4,10');
+assert.equal(JSON.stringify(data),before,'Tests must preserve public data');
+console.log('Passed: Kunsthalle grouping 0/1/2/last undo, independent goals, new dates, fixed film evenings, flexible windows, official detail links, October Mosel and planetarium.');

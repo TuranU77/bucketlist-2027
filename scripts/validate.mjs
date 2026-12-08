@@ -61,3 +61,12 @@ for(const item of data.experiences.filter(item=>item.type==='reading')){
  assert(book&&book.author&&book.title&&!('pages' in book)&&!('totalPages' in book),'Reading must have no page counts');
  if(book.supplement)assert(!('pages' in book.supplement)&&book.supplement.optional===true&&book.supplement.url.startsWith('https://'),'Reading supplement must be explicitly optional');
 }
+
+for(const item of data.experiences){
+ if(item.progressGroup!==undefined)assert(typeof item.progressGroup==='string'&&item.progressGroup.length,'Explicit annual goal group must be nonempty');
+ if(item.offeredUntil)assert(/^2027-\d{2}-\d{2}$/.test(item.offeredUntil),'Invalid last offered day');
+}
+for(const entry of [...data.experiences,...data.calendarEvents])if(entry.bookingLink){
+ assert(['Tickets','Anmeldung','Veranstaltung'].includes(entry.bookingLink.label),'Unknown official detail action');
+ assert(entry.bookingLink.url.startsWith('https://'),'Official action requires HTTPS');
+}

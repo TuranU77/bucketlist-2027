@@ -91,12 +91,11 @@ function openCategory(category){activeCategory=category;renderCategoryList();$('
 
 document.addEventListener('toggle',event=>{const list=event.target;if(list.matches?.('[data-month-list]')&&list.isConnected){if(list.open)openMonthLists.add(Number(list.dataset.monthList));else openMonthLists.delete(Number(list.dataset.monthList));}},true);
 function renderProgress(){
-  const ids=[...new Set(items.map(item=>item.id))],total=ids.length,done=ids.filter(isCompleted).length;
-  const percent=total?Math.round(done/total*100):0,progress=$('#year-progress'),water=$('#progress-water');
+  const {total,done,percent}=PlannerState.progress(items,completedIds),progress=$('#year-progress'),water=$('#progress-water');
   progress.hidden=false;
   progress.setAttribute('aria-valuenow',String(percent));
-  progress.setAttribute('aria-valuetext',`${done} von ${total} Erlebnissen erledigt · ${percent} Prozent`);
-  progress.title=`${done} von ${total} Erlebnissen erledigt`;
+  progress.setAttribute('aria-valuetext',`${done} von ${total} Jahreszielen erledigt · ${percent} Prozent`);
+  progress.title=`${done} von ${total} Jahreszielen erledigt`;
   $('#progress-number').textContent=percent+'%';
   water.toggleAttribute('hidden',done===0);
   water.setAttribute('transform',`translate(0 ${done===total&&total?2:36-(total?done/total:0)*28})`);
@@ -135,6 +134,11 @@ function mapsHTML(item){
  const existing=new Set(item.blocks.flatMap(block=>Array.from(block.markdown.matchAll(/https:\/\/(?:www\.)?google\.com\/maps[^\s)]+/g),match=>match[0])));
  const places=PlannerState.locations(item).filter(place=>!existing.has(PlannerState.mapsURL(place)));
  return places.length?'<div class="place-links">'+places.map(place=>`<p><span>${escapeHTML(place.label)}</span><a href="${escapeHTML(PlannerState.mapsURL(place))}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHTML(place.label+' – In Google Maps öffnen')}">In Google Maps öffnen ↗</a></p>`).join('')+'</div>':'';
+}
+function bookingHTML(item,event){
+ const link=event?.bookingLink||item.bookingLink;
+ if(!link||!['Tickets','Anmeldung','Veranstaltung'].includes(link.label)||!/^https:\/\//.test(link.url))return '';
+ return `<p class="booking-link"><a href="${escapeHTML(link.url)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHTML(link.label+' – '+(link.note||item.title))}">${escapeHTML(link.label)} ↗</a>${link.note?`<span>${escapeHTML(link.note)}</span>`:''}</p>`;
 }
 function openDateEditor(){
  const item=items.find(i=>i.id===detailId);if(item?.type==='reading')return;const event=primaryEvent(item);
@@ -175,7 +179,7 @@ function openDetail(id,trigger,calendarEvent){
   const item=items.find(i=>i.id===id);if(!item)return;detailId=id;lastTrigger=trigger;
   calendarEvent=PlannerState.movedEvent(snapshot,item,personalDates[id])||calendarEvent;
   const route=snapshot.pages[1];
-  $('#detail-body').innerHTML=`<p class="detail-kicker">${item.place?escapeHTML(item.place)+' · ':''}${escapeHTML(calendarEvent?dateLabel(calendarEvent)+(calendarEvent.time?' · '+calendarEvent.time+' Uhr':'')+' · '+calendarEvent.status:item.date)}</p>${item.type==='reading'?'':'<button class="text-action" id="change-date" type="button">Datum ändern</button><div id="date-editor" hidden></div>'}${mapsHTML(item)}<h2 id="detail-title">${escapeHTML(item.title)}</h2>${bookCoverHTML(item)}<div class="completion-control"><button id="completion-toggle" type="button" data-completion-id="${escapeHTML(id)}" aria-pressed="${isCompleted(id)}" aria-describedby="completion-state">${isCompleted(id)?'Als offen markieren':'Als erledigt markieren'}</button><p id="completion-state" class="${item.type==='reading'?'sr-only':''}" role="status" aria-live="polite"></p></div>${dismissedIds.has(id)?'<p><button class="text-action" data-restore="'+escapeHTML(id)+'">Wieder in „Noch offen“ aufnehmen</button></p>':''}${calendarEvent?.personal?'<p class="personal-note">Persönliches Datum: '+escapeHTML(dateLabel(calendarEvent))+'. Die ursprüngliche Planung bleibt unten erhalten. '+(personalStorageAvailable?'Nur in diesem Browser gespeichert.':'Nur für diese Sitzung; Browserspeicher nicht verfügbar.')+'</p><details class="original-plan"><summary>Ursprüngliche Planung</summary><div class="prose">'+prose(item.blocks)+'</div></details>':'<div class="prose">'+prose(item.blocks)+'</div>'}${id==='dolomiten'?`<details class="route-details"><summary>Vollständiger Tourenplan: Etappen, Hütten & Alternativen</summary><div class="prose">${prose(route.blocks)}</div></details>`:''}`;
+  $('#detail-body').innerHTML=`<p class="detail-kicker">${item.place?escapeHTML(item.place)+' · ':''}${escapeHTML(calendarEvent?dateLabel(calendarEvent)+(calendarEvent.time?' · '+calendarEvent.time+' Uhr':'')+' · '+calendarEvent.status:item.date)}</p>${item.type==='reading'?'':'<button class="text-action" id="change-date" type="button">Datum ändern</button><div id="date-editor" hidden></div>'}${mapsHTML(item)}${bookingHTML(item,calendarEvent)}<h2 id="detail-title">${escapeHTML(item.title)}</h2>${bookCoverHTML(item)}<div class="completion-control"><button id="completion-toggle" type="button" data-completion-id="${escapeHTML(id)}" aria-pressed="${isCompleted(id)}" aria-describedby="completion-state">${isCompleted(id)?'Als offen markieren':'Als erledigt markieren'}</button><p id="completion-state" class="${item.type==='reading'?'sr-only':''}" role="status" aria-live="polite"></p></div>${dismissedIds.has(id)?'<p><button class="text-action" data-restore="'+escapeHTML(id)+'">Wieder in „Noch offen“ aufnehmen</button></p>':''}${calendarEvent?.personal?'<p class="personal-note">Persönliches Datum: '+escapeHTML(dateLabel(calendarEvent))+'. Die ursprüngliche Planung bleibt unten erhalten. '+(personalStorageAvailable?'Nur in diesem Browser gespeichert.':'Nur für diese Sitzung; Browserspeicher nicht verfügbar.')+'</p><details class="original-plan"><summary>Ursprüngliche Planung</summary><div class="prose">'+prose(item.blocks)+'</div></details>':'<div class="prose">'+prose(item.blocks)+'</div>'}${id==='dolomiten'?`<details class="route-details"><summary>Vollständiger Tourenplan: Etappen, Hütten & Alternativen</summary><div class="prose">${prose(route.blocks)}</div></details>`:''}`;
   const coverImage=$('.book-cover img');if(coverImage){const reveal=()=>{coverImage.closest('.book-cover').hidden=false;};coverImage.addEventListener('load',reveal,{once:true});coverImage.addEventListener('error',()=>{coverImage.closest('.book-cover').hidden=true;},{once:true});if(coverImage.complete&&coverImage.naturalWidth>0)reveal();}
   updateCompletionControl(id);
   if(!$('#detail').open)$('#detail').showModal();$('#detail').scrollTop=0;document.body.classList.add('modal-open');$('#close-detail').focus();
