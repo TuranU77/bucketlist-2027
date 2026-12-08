@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-08T15:41:37.045957Z",
+  "syncedAt": "2026-12-08T20:39:37.706877Z",
   "pages": [
     {
       "id": "page_7da21e14c7ec8191b3f186f713cf6b41",
@@ -834,7 +834,7 @@
         },
         {
           "id": "public-banff-2027-02-24-detail-2",
-          "markdown": "Berg- und Outdoor-Kurzfilme der Banff Tour 2027. **22 € Standardpreis gelistet.** Eine DAV-Ermäßigung kann nach den Bedingungen des Veranstalters gelten."
+          "markdown": "Berg- und Outdoor-Kurzfilme der Banff Tour 2027. **22 € Standardpreis, 20 € für Alpenvereinsmitglieder gelistet.** Es gelten die Ermäßigungsbedingungen des Veranstalters."
         },
         {
           "id": "public-heidebluetenfest-schneverdingen-2027-08-heading",
@@ -871,6 +871,46 @@
         {
           "id": "public-pietzmoor-2027-05-detail-3",
           "markdown": "**Anreise:** Hamburg → Buchholz (Nordheide) mit Metronom RE4/RB41, weiter mit RB38 nach Schneverdingen. Konkreten Fahrplan vor dem Ausflug prüfen."
+        },
+        {
+          "id": "public-affordable-art-fair-hamburg-2027-heading",
+          "markdown": "# November: Affordable Art Fair Hamburg"
+        },
+        {
+          "id": "public-affordable-art-fair-hamburg-2027-detail-1",
+          "markdown": "**18.–21. November 2027 (Europe/Berlin): ein flexibel wählbarer Besuchstag**, kein mehrtägiger Aufenthalt. Nicht gebucht."
+        },
+        {
+          "id": "public-affordable-art-fair-hamburg-2027-detail-2",
+          "markdown": "**Hamburg Messe, Halle A3 an der Lagerstraße.** [Offizielle Veranstaltungsseite](https://affordableartfair.com/de/fairs/hamburg/). Ein Direktverkauf für 2027 ist nicht verifiziert; Preise und Öffnungszeiten bleiben offen."
+        },
+        {
+          "id": "public-tister-bauernmoor-2027-10-heading",
+          "markdown": "# Oktober: Tister Bauernmoor"
+        },
+        {
+          "id": "public-tister-bauernmoor-2027-10-detail-1",
+          "markdown": "**29.–31. Oktober 2027 (Europe/Berlin), bevorzugt Samstag, 30. Oktober:** ein flexibler Eintagesausflug, ein Jahresziel. Kurze und lange Wanderung sind zwei alternative Varianten desselben Ausflugs. Nicht gebucht."
+        },
+        {
+          "id": "public-tister-bauernmoor-2027-10-detail-2",
+          "markdown": "**Kurz: rund 3,2 km, flach, ca. 55 Minuten.** Heide- und Schwingrasenweg, Aussichtsturm, zurück über den Hauptweg. Kein durchgehender Rundweg. [Route bei Visorando](https://www.visorando.com/de/wanderung-tister-bauernmoor/)"
+        },
+        {
+          "id": "public-tister-bauernmoor-2027-10-detail-3",
+          "markdown": "**Lang: NORDPFAD Börde Sittensen, 16,9 km, offiziell 5 Stunden 45 Minuten.** Entlang der Oste und zur Wassermühle, Aussichtsturm per Stichweg. [Offizielle Route, Karte und GPX](https://www.nordwaerts.de/aktiv-entspannt/tour/nordpfad-boerde-sittensen-100258931/)"
+        },
+        {
+          "id": "public-tister-bauernmoor-2027-10-detail-4",
+          "markdown": "**Start und Parkplatz:** Moorbahn Burgsittensen, Hauptstraße 70, 27419 Tiste. Mit dem Auto ab Hamburg via A7/A1, Ausfahrt Sittensen. Alternativ Metronom bis Tostedt, dann Bus 3860 bis „Tiste, Abzw. Burgsittensen“ und ca. 10 Minuten zu Fuß. [Anfahrt und Hinweise](https://www.tister-bauernmoor.de/anfahrt-hinweise.html)"
+        },
+        {
+          "id": "public-tister-bauernmoor-2027-10-detail-5",
+          "markdown": "**ÖPNV:** Der Bus fährt samstags selten; sonntags besteht laut aktuellem Fahrplan kein regulärer Betrieb. Die Verbindungen für Oktober 2027 sind noch nicht bestätigt. Letzte Rückfahrt und den Rückweg bei Dämmerung vorher prüfen."
+        },
+        {
+          "id": "public-tister-bauernmoor-2027-10-detail-6",
+          "markdown": "**Tipp:** Kraniche zum Sonnenuntergang beobachten. Für die lange Tour früher starten und den Turm ans Ende legen; genug Zeit für den Rückweg einplanen. [Tierwelt im Moor](https://www.tister-bauernmoor.de/tierwelt.html)"
         }
       ]
     },
@@ -1030,7 +1070,8 @@
       "bookingLink": {
         "label": "Tickets",
         "url": "https://tickets.documentasixteen.com/catalog/tickets/99639-tickets-2-tageskarte-alle-ausstellungsorte-der-documenta-sixteen-kassel-am-12-06-2027",
-        "note": "Flexible 2-Tageskarte · zwei aufeinanderfolgende Besuchstage während der Laufzeit"
+        "note": "Flexible 2-Tageskarte · zwei aufeinanderfolgende Besuchstage während der Laufzeit",
+        "dateBound": false
       }
     },
     {
@@ -2182,6 +2223,52 @@
       ],
       "replanEligible": true,
       "dateMode": "window"
+    },
+    {
+      "id": "affordable-art-fair-hamburg-2027",
+      "match": "November: Affordable Art Fair Hamburg",
+      "title": "Affordable Art Fair Hamburg",
+      "place": "Hamburg Messe · Halle A3 an der Lagerstraße",
+      "category": "Kunst & Kultur",
+      "month": 11,
+      "date": "18.–21. November 2027 · ein flexibel wählbarer Besuchstag",
+      "status": "Flexibles Suchfenster · ein Besuchstag · nicht gebucht",
+      "art": "kunst",
+      "word": "",
+      "description": "Ein flexibler Besuchstag auf der Affordable Art Fair in Hamburg, nicht gebucht.",
+      "locations": [
+        {
+          "label": "Hamburg Messe · Halle A3, Lagerstraße, Hamburg",
+          "query": "Hamburg Messe Halle A3 Lagerstraße Hamburg"
+        }
+      ],
+      "replanEligible": true,
+      "dateMode": "window",
+      "bookingLink": {
+        "label": "Veranstaltung",
+        "url": "https://affordableartfair.com/de/fairs/hamburg/"
+      }
+    },
+    {
+      "id": "tister-bauernmoor-2027-10",
+      "match": "Oktober: Tister Bauernmoor",
+      "title": "Tister Bauernmoor",
+      "place": "Moorbahn Burgsittensen · Hauptstraße 70, 27419 Tiste",
+      "category": "Draußen",
+      "month": 10,
+      "date": "29.–31. Oktober 2027 · bevorzugt 30. Oktober · ein Ausflug",
+      "status": "Flexibles Suchfenster · ein Besuchstag · nicht gebucht",
+      "art": "berge",
+      "word": "",
+      "description": "Ein flexibler Eintagesausflug mit kurzer oder langer Wanderung und Kranichbeobachtung.",
+      "locations": [
+        {
+          "label": "Start: Parkplatz Moorbahn Burgsittensen · Hauptstraße 70, 27419 Tiste",
+          "query": "Moorbahn Burgsittensen Hauptstraße 70 27419 Tiste"
+        }
+      ],
+      "replanEligible": true,
+      "dateMode": "window"
     }
   ],
   "calendarEvents": [
@@ -2905,6 +2992,28 @@
       "end": "2027-05-16",
       "kind": "primary",
       "status": "Flexible Vormerkung · nicht gebucht",
+      "timeZone": "Europe/Berlin",
+      "color": "green"
+    },
+    {
+      "id": "affordable-art-fair-hamburg-2027",
+      "experienceId": "affordable-art-fair-hamburg-2027",
+      "title": "Affordable Art Fair Hamburg",
+      "start": "2027-11-18",
+      "end": "2027-11-21",
+      "kind": "primary",
+      "status": "Flexibles Suchfenster · ein Besuchstag · nicht gebucht",
+      "timeZone": "Europe/Berlin",
+      "color": "violet"
+    },
+    {
+      "id": "tister-bauernmoor-2027-10",
+      "experienceId": "tister-bauernmoor-2027-10",
+      "title": "Tister Bauernmoor",
+      "start": "2027-10-29",
+      "end": "2027-10-31",
+      "kind": "primary",
+      "status": "Flexibles Suchfenster · ein Besuchstag · nicht gebucht",
       "timeZone": "Europe/Berlin",
       "color": "green"
     }

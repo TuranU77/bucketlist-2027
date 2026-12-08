@@ -138,7 +138,10 @@ function mapsHTML(item){
 function bookingHTML(item,event){
  const link=event?.bookingLink||item.bookingLink;
  if(!link||!['Tickets','Anmeldung','Veranstaltung'].includes(link.label)||!/^https:\/\//.test(link.url))return '';
- return `<p class="booking-link"><a href="${escapeHTML(link.url)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHTML(link.label+' – '+(link.note||item.title))}">${escapeHTML(link.label)} ↗</a>${link.note?`<span>${escapeHTML(link.note)}</span>`:''}</p>`;
+ const original=PlannerState.originalEvent(snapshot,item.id);
+ const shifted=event?.personal&&original&&(event.start!==original.start||event.end!==original.end);
+ const label=shifted&&link.label==='Tickets'&&link.dateBound!==false?`Tickets für den Originaltermin: ${dateLabel(original)}${original.time?' · '+original.time+' Uhr':''}`:link.label;
+ return `<p class="booking-link"><a href="${escapeHTML(link.url)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHTML(label+' – '+(link.note||item.title))}">${escapeHTML(label)} ↗</a>${link.note?`<span>${escapeHTML(link.note)}</span>`:''}</p>`;
 }
 function openDateEditor(){
  const item=items.find(i=>i.id===detailId);if(item?.type==='reading')return;const event=primaryEvent(item);
