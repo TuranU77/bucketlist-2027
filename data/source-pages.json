@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-08T20:39:37.706877Z",
+  "syncedAt": "2026-12-09T18:41:24.206158Z",
   "pages": [
     {
       "id": "page_7da21e14c7ec8191b3f186f713cf6b41",
@@ -911,6 +911,26 @@
         {
           "id": "public-tister-bauernmoor-2027-10-detail-6",
           "markdown": "**Tipp:** Kraniche zum Sonnenuntergang beobachten. Für die lange Tour früher starten und den Turm ans Ende legen; genug Zeit für den Rückweg einplanen. [Tierwelt im Moor](https://www.tister-bauernmoor.de/tierwelt.html)"
+        },
+        {
+          "id": "public-turbulentes-klima-2027-03-04-heading",
+          "markdown": "# März: Turbulentes Klima aus dem Computer"
+        },
+        {
+          "id": "public-turbulentes-klima-2027-03-04-detail-1",
+          "markdown": "**Donnerstag, 4. März 2027, 19:30–ca. 21 Uhr (Europe/Berlin).** Planetarium Hamburg, Linnering 1, 22299 Hamburg. Vorgemerkt, nicht gebucht."
+        },
+        {
+          "id": "public-turbulentes-klima-2027-03-04-detail-2",
+          "markdown": "Nils Brüggemann zeigt anhand von Animationen aus einem Klimamodell **Wirbel, Wellen und Strömungen in Ozean und Atmosphäre**. Dauer ca. 90 Minuten. **Regulär 12,60 €.**"
+        },
+        {
+          "id": "public-turbulentes-klima-2027-03-04-detail-3",
+          "markdown": "**Alternative am selben Abend:** der kostenlose Kunsthallenabend. Beide Einträge bleiben unabhängig voneinander bestehen."
+        },
+        {
+          "id": "public-turbulentes-klima-2027-03-04-detail-4",
+          "markdown": "[Veranstaltungsseite des Planetariums](https://podcasts.planetarium-hamburg.de/de/veranstaltungen-tickets/details/vortrag-turbulentes-klima-aus-dem-computer)"
         }
       ]
     },
@@ -2269,6 +2289,30 @@
       ],
       "replanEligible": true,
       "dateMode": "window"
+    },
+    {
+      "id": "turbulentes-klima-2027-03-04",
+      "match": "März: Turbulentes Klima aus dem Computer",
+      "title": "Turbulentes Klima aus dem Computer",
+      "place": "Planetarium Hamburg · Linnering 1, 22299 Hamburg",
+      "category": "Wissen",
+      "month": 3,
+      "date": "4. März 2027 · 19:30–ca. 21 Uhr",
+      "status": "Vorgemerkt · nicht gebucht",
+      "art": "wissen",
+      "word": "",
+      "description": "Nils Brüggemann zeigt Wirbel, Wellen und Strömungen in Ozean und Atmosphäre anhand von Klimamodell-Animationen.",
+      "locations": [
+        {
+          "label": "Planetarium Hamburg · Linnering 1, 22299 Hamburg",
+          "query": "Planetarium Hamburg, Linnering 1, 22299 Hamburg"
+        }
+      ],
+      "bookingLink": {
+        "label": "Tickets",
+        "url": "https://www.eventim.de/event/vortrag-turbulentes-klima-aus-dem-computer-planetarium-hamburg-planetarium-hamburg-22485137/"
+      },
+      "replanEligible": false
     }
   ],
   "calendarEvents": [
@@ -3016,6 +3060,18 @@
       "status": "Flexibles Suchfenster · ein Besuchstag · nicht gebucht",
       "timeZone": "Europe/Berlin",
       "color": "green"
+    },
+    {
+      "id": "turbulentes-klima-2027-03-04",
+      "experienceId": "turbulentes-klima-2027-03-04",
+      "title": "Turbulentes Klima aus dem Computer",
+      "start": "2027-03-04",
+      "end": "2027-03-04",
+      "time": "19:30–ca. 21:00",
+      "timeZone": "Europe/Berlin",
+      "kind": "primary",
+      "status": "Vorgemerkt · nicht gebucht",
+      "color": "blue"
     }
   ],
   "flexibleEvents": [
