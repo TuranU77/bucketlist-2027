@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T18:41:24.206158Z",
+  "syncedAt": "2026-12-11T20:42:23.600798Z",
   "pages": [
     {
       "id": "page_7da21e14c7ec8191b3f186f713cf6b41",
@@ -142,23 +142,19 @@
         },
         {
           "id": "f97fad02-174b-48b4-80ad-dde7ab58b8a4",
-          "markdown": "# September: Dolomiten-Durchquerung"
+          "markdown": "# September: Alta Via 2 Nord"
         },
         {
           "id": "450ea48a-f1ba-407c-a3e8-1802f063c0c8",
-          "markdown": "**Hauptfenster: 5.–12. September 2027.** Alternative: **22.–29. August**. Sechs Bergtage und fünf Hüttenübernachtungen vom Karerpass durch Rosengarten und Schlern nach Völs. Nichts gebucht oder in iCloud blockiert."
-        },
-        {
-          "id": "7233f4dd-56e2-4fa4-87ce-e428d815294a",
-          "markdown": "**Warum Anfang September?** Am Karerpass liegen die langjährigen Septemberwerte bei rund 88 mm Niederschlag und 9 Tagen mit mindestens 1 mm; August liegt bei 124 mm und rund 13 Tagen. Das spricht für September, ersetzt aber keine Vorhersage fürs Hochgebirge. [Amtliche Stationsdaten](https://www.provinz.bz.it/wetter/download/78100MS----Karerpass----Passo%20Costalunga-multiannual-N-monthly-precipitation-1987-2021.pdf)"
+          "markdown": "**5.–12. September 2027: Alta Via 2 Nord.** Die einzige geplante Dolomitenroute. Nichts gebucht."
         },
         {
           "id": "4c502d5e-13e5-455d-a473-a239d9681e52",
-          "markdown": "**[Dolomiten-Durchquerung: zum Tourenplan](https://chatgpt.com/space/page_5a9a716f8a408191a3ccbdaadbed714a)** · Santnerpass und Vajolet-Türme, Kesselkogel als optionaler 3.000er, Maximiliansteig als Gratfinale. Etappen, Hüttenpreise und Ausweichrouten stehen im eigenen Tourenplan. Die Verfügbarkeit der Hüttenkette und der passende Klettersteig-Anspruch bleiben zu klären."
+          "markdown": "**[Alta Via 2 Nord: zum Tourenplan](https://chatgpt.com/space/page_5a9a716f8a408191a3ccbdaadbed714a)** · Vorhandene Routeninformationen, Quellen und Anreiseplanung im Detail. Etappen, Anspruch und verfügbare Hüttenkette bleiben zu klären."
         },
         {
           "id": "a353800a-3a10-4748-ab4e-f3f26c9b27eb",
-          "markdown": "**Routenalternative im selben Zeitfenster: Alta Via 2 Nord.** 5.–12. September 2027, Brixen/Plose → Schlüterhütte → Puez → Pisciadù → Passo Pordoi. Rund fünf bis sechs Wandertage. Bevorzugte Flugvariante: Hamburg ↔ Bozen direkt, falls beide Flüge und die Anschlüsse passen. Noch keine Routenentscheidung oder Buchung."
+          "markdown": "**Alta Via 2 Nord, 5.–12. September 2027.** Brixen/Plose → Schlüterhütte → Puez → Pisciadù → Passo Pordoi. Rund fünf bis sechs Wandertage. Bevorzugte Flugvariante: Hamburg ↔ Bozen direkt, falls beide Flüge und die Anschlüsse passen. Nichts gebucht."
         },
         {
           "id": "995e7988-6fb8-45c2-9fa6-56b4dcc72d52",
@@ -931,95 +927,59 @@
         {
           "id": "public-turbulentes-klima-2027-03-04-detail-4",
           "markdown": "[Veranstaltungsseite des Planetariums](https://podcasts.planetarium-hamburg.de/de/veranstaltungen-tickets/details/vortrag-turbulentes-klima-aus-dem-computer)"
+        },
+        {
+          "id": "public-sonnenfinsternis-2027-08-02-heading",
+          "markdown": "# August: Sonnenfinsternis 2027"
+        },
+        {
+          "id": "public-sonnenfinsternis-2027-08-02-detail-1",
+          "markdown": "**Montag, 2. August 2027:** ein Jahresziel mit zwei alternativen Varianten. Die Reise ist vorläufig und ungebucht."
+        },
+        {
+          "id": "public-sonnenfinsternis-2027-08-02-detail-2",
+          "markdown": "**Fuengirola – Reiseoption Samstag, 31. Juli, bis Dienstag, 3. August 2027:** Totalität am 2. August ca. **10:47–10:50 Uhr Ortszeit (Europe/Madrid), 3 Minuten 10 Sekunden**. Playa Castillo ist ein möglicher Beobachtungspunkt, kein offizielles Event und kein Treffpunkt. [Zeiten und Totalitätszone beim IGN](https://eclipsescdn.ign.es/eclipse-total-sol-de-2-de-agosto-2027.html)"
+        },
+        {
+          "id": "public-sonnenfinsternis-2027-08-02-detail-3",
+          "markdown": "**Anreise und Unterkunft:** Direktflug Hamburg–Málaga als Option, anschließend Renfe C1 ab Flughafen nach Fuengirola. Drei Nächte in einer stornierbaren Unterkunft; Unterkunft, Flug und konkrete Anschlüsse noch offen. [Fuengirola und die C1 bei Renfe](https://www.renfe.com/es/es/inspirate/estaciones/estacion-fuengirola)"
+        },
+        {
+          "id": "public-sonnenfinsternis-2027-08-02-detail-4",
+          "markdown": "**Torremolinos an der C1** ist eine mögliche Unterkunfts- und Beobachtungsalternative innerhalb derselben Reise, kein weiterer Eintrag. Totalität dort rund **2 Minuten 41 Sekunden**."
+        },
+        {
+          "id": "public-sonnenfinsternis-2027-08-02-detail-5",
+          "markdown": "**Hamburg – Alternative ohne Spanienreise:** nur partielle Sonnenfinsternis am 2. August, **10:15–12:07 Uhr, Maximum 11:10 Uhr Ortszeit (Europe/Berlin)**. Kein fester Treffpunkt. [Lokale Zeiten für Hamburg](https://www.timeanddate.com/eclipse/in/germany/hamburg?iso=20270802)"
+        },
+        {
+          "id": "public-sonnenfinsternis-2027-08-02-detail-6",
+          "markdown": "**Augenschutz:** Während aller Teilphasen für direkte Beobachtung eine geeignete Sonnenfinsternisbrille nach **ISO 12312-2** verwenden. Das gilt in Hamburg während der gesamten Finsternis. Normale Sonnenbrillen reichen nicht; nicht durch ungeschützte Ferngläser oder Teleskope schauen. [Sichere Sonnenbeobachtung bei der AAS](https://eclipse.aas.org/eye-safety/safe-viewing)"
         }
       ]
     },
     {
       "id": "page_5a9a716f8a408191a3ccbdaadbed714a",
-      "title": "Dolomiten Durchquerung 2027",
+      "title": "Alta Via 2 Nord 2027",
       "url": "https://chatgpt.com/space/page_5a9a716f8a408191a3ccbdaadbed714a",
       "updatedAt": "2026-12-06T10:26:30.935260Z",
       "sequence": 4,
       "blocks": [
         {
-          "id": "6e761ed7-6b80-48fe-a466-7f4eb6ab2326",
-          "markdown": "**5.–12. September 2027 · Karerpass → Rosengarten → Schlern → Völs.** Sechs Bergtage, fünf Hüttenübernachtungen, ein 3.000er als Option. Das ist eine Durchquerung des Rosengarten-Schlern-Massivs, keine komplette Nord-Süd-Querung der Alpen. Zweite Wahl: **22.–29. August**, falls die September-Hüttenkette nicht klappt. Nichts gebucht."
+          "id": "240a3187-bf2c-4fc0-a2e2-61acef57a09d",
+          "markdown": "# Alta Via 2 Nord"
         },
         {
-          "id": "713d3371-8d82-496d-9da6-ad87ba613fa5",
-          "markdown": "# Warum diese Route"
+          "id": "95fcb3f4-3f19-448d-b544-6ed2f2fa1425",
+          "markdown": "**Septemberfenster: 5.–12. September 2027.** Rund fünf bis sechs Wandertage ab Brixen/Plose über Schlüterhütte, Puez und Pisciadù zum Passo Pordoi. Mehr steile Scharten, Geröll und gesicherte Passagen als auf der Alta Via 1 Nord. Der Tridentina-Klettersteig ist nicht nötig; der Normalweg durchs Val Setus bleibt anspruchsvoll. Die genaue Etappenfolge und Varianten erst nach Prüfung von Wegzustand, Anspruch und Hütten festlegen. [Etappen rund um Puez und Pisciadù](https://www.rifugiopuez.it/alta-via-2/) · [Normalweg durchs Val Setus](https://www.altabadia.org/de/tour/oadetail/oa/groednerjoch-pisciadu-colfosco)"
         },
         {
-          "id": "65a7d5a6-ecf6-4cb0-8465-c449cfbe0729",
-          "markdown": "Direkt unter den Vajolet-Türmen übernachten, am nächsten Tag über den höchsten Gipfel des Rosengartens zum Antermoiasee, dann über stille Hochtäler zum Rosszahnkamm. Drei sehr unterschiedliche Felsmomente statt sechs Tage am Drahtseil. Im Vergleich zum E5 passt das besser zu deinem Wunsch nach Dolomiten und Klettersteigen. Anspruchsvoll, aber ohne Pflicht zu einem langen oder technisch schweren Steig. Das gilt nur für die Route auf dem Papier, nicht für die tatsächlichen Verhältnisse."
-        },
-        {
-          "id": "6152b137-af51-4871-be92-9bca1f921e39",
-          "markdown": "# Die Etappen"
-        },
-        {
-          "id": "185f9d02-ef42-42e9-8954-72a3b186b2c2",
-          "markdown": "**So, 5. September · Anreise Hamburg → Bozen.** Mit der Bahn, als erste Variante über München und den Brenner. Eine Nacht im Tal einplanen, damit Verspätungen nicht direkt die erste Hüttennacht gefährden. Konkrete Fernzüge und Preise folgen nach Fahrplancheck."
-        },
-        {
-          "id": "52583b1a-55bf-412d-944c-798eaf0df323",
-          "markdown": "**Mo, 6. September · Karerpass → Rotwandhütte (2.283 m).** Ab Bozen mit Bus 180 Richtung Karerpass. Zu Fuß zur Hütte, als kurzer Einstieg über Weg 548; alternativ bei bestätigtem Liftbetrieb über Paolina und den Christomannos-Adler. Etwa **1–2 Stunden** je nach Zustieg. Am ersten Tag kein Klettersteig. [Rotwandhütte und Zustiege](https://www.rifugidelcatinaccio.it/de/schutz.asp?id=12) · [Busfahrplan 2027](https://suedtirolmobil.info/de/meine-fahrt/fahrplaene-2027)"
-        },
-        {
-          "id": "a9d0336e-2d19-4176-857f-42db39541a16",
-          "markdown": "**Di, 7. September · Rotwandhütte → Kölner Hütte → Santnerpasshütte (2.734 m).** Über den schmalen Hirzelsteig, dann den **Santnerpass-Klettersteig im Aufstieg (lokaler Bergführer: B/C; Eggental warnt vor Passagen bis C)**. Grober Planwert **4–5½ Stunden** ohne längere Wartezeit. Das ist die besondere Nacht: direkt bei den Vajolet-Türmen. **Ohne Santnersteig:** Bei geeigneten alpinen Verhältnissen von der Rotwandhütte über den Cigoladepass (ca. 2.550 m) auf Weg 541 zur Vajolet-Hütte. Dort am **7. September** (Augustvariante: **24. August**) übernachten und am Folgetag über Grasleitenpass und Antermoiapass auf Weg 584 zur Antermoiahütte. Freie Betten in Vajolet sind nicht bestätigt. Auch der Cigoladepass ist keine Schlechtwetterroute. [Karte und GPX bei Eggental](https://eggental.com/de/activity/viertageswanderung-rosengarten-schlern-2-etappe_5645) · [Hüttenwege beim SAT](https://www.sat.tn.it/vajolet/) [Hirzelsteig](https://www.suedtirol.info/de/de/erlebnisse-und-events/plp-erlebnisse/erlebnisse-suedtirol/pdp-erlebnisse.smgpoib8f45d1ca8e70a791cd8046b975408d2.rundwanderung-auf-dem-hirzelsteig.karersee) · [Santnerpass-Zustiege](https://www.santnerpass.com/de/anreise/) · [Bergführer-Topo](https://www.suedtirolalpin.com/bergfuehrer-suedtirol/santnerpass/klettersteig/klettersteig) · [Eggental zu Schwierigkeit und Verhältnissen](https://eggental.com/de/activity/santnerpass-klettersteig_45767)"
-        },
-        {
-          "id": "df052e42-9655-49c7-bcbf-e55332538fd4",
-          "markdown": "**Mi, 8. September · Santnerpass → Vajolet → Grasleitenpass → Antermoiahütte (2.496 m).** Der Königstag: **Kesselkogel (3.004 m)** bei trockenen, schnee- und eisfreien Verhältnissen und ausreichender Erfahrung über die Westseite hinauf und die gesicherte Ostseite hinunter. Die technischen Bewertungen schwanken; für die Planung bis **B/C** ansetzen. Der exponierte Gipfelgrat und der Abstieg zählen mehr als der Buchstabe. Grob **5–7 Stunden** mit Gipfel, je nach Tempo und Wartezeit. **Ohne Gipfel:** vom Grasleitenpass über den Antermoiapass auf Weg 584 zur gleichen Hütte, ca. **4–5 Stunden** insgesamt. Auch das ist ein hoher Pass, kein Gewitter- oder Schnee-Ersatz. [Hüttenwege](https://www.rifugidelcatinaccio.it/de/schutz.asp?id=4) · [Kesselkogel-Topo](https://www.bergsteigen.com/touren/klettersteig/kesselkogel-ueberschreitung/) · [Regionale Routenbeschreibung](https://www.seiseralm.it/de/dev/1EA9C6C839DFAB614DBE753FC34AC36B-klettersteig-auf-den-kesselkogel.html)"
-        },
-        {
-          "id": "52a24597-7c32-495b-a37e-d714357233b5",
-          "markdown": "**Do, 9. September · Antermoia → Donapass → Durontal → Tierser Alpl (ca. 2.440 m).** Ruhigerer Tag ohne Ferrata. Rund **3 Stunden** als Richtwert laut SAT; mit Pausen mehr. Die kurze Verbindung zwischen Weg 580 und 555 ist in den Wegbeschreibungen unterschiedlich ausgewiesen. Vorab auf der aktuellen Wanderkarte abgleichen. Den schwierigeren Laurenzi-Steig bewusst auslassen. Wenn die Weiterquerung nicht passt, ist der Abstieg Richtung Campitello über das Durontal eine Option, deren Zustand vor Ort zu prüfen ist. [Hüttenverbindungen](https://www.rifugidelcatinaccio.it/de/schutz.asp?id=4) · [Tierser Alpl](https://www.tierseralpl.com/de/)"
-        },
-        {
-          "id": "ed4b448c-4028-4a87-b1bf-7c8105459948",
-          "markdown": "**Fr, 10. September · Tierser Alpl → Schlernhaus (2.457 m).** Bei guten Bedingungen über den **Maximilian-Klettersteig (B)** und den Rosszahnkamm. Luftige, teils ungesicherte Passagen; nur mit sicherem Tritt und ohne Höhenstress. Grob **3–4½ Stunden** über den Grat. Bei Nässe, Wind oder wenn der Grat nicht passt, auf dem markierten **Weg 4** zum selben Haus, sofern dieser offen und sicher ist. Bei stabiler Lage optional noch auf den Petz. [Maximiliansteig](https://www.suedtirolalpin.com/bergfuehrer-suedtirol/maximilian/klettersteig/klettersteig) · [Normalweg zum Schlernhaus](https://www.suedtirol.info/de/de/erlebnisse-und-events/plp-erlebnisse/erlebnisse-suedtirol/pdp-erlebnisse.smgpoi3c282252d4fa2f75d7776b050b4247b6.viertageswanderung-rosengarten-schlern---3--etappe.tiers)"
-        },
-        {
-          "id": "431d1029-e3b5-4ef7-b468-6a9c8b1e79e1",
-          "markdown": "**Sa, 11. September · Schlernhaus → Völser Weiher / Völs → Bozen.** Über Sesselschwaige, Prügelweg und Tuffalm hinunter, grob **4–5 Stunden** bis Völs je nach Ausstieg. Im Zweifel die Route mit der Hütte abstimmen; Alternative bei geeigneten Bedingungen über den Touristensteig zur Seiser Alm und per Bahn/Bus talwärts. Bus 170 ab Völs Richtung Bozen; Talnacht als Puffer und **So, 12. September Rückfahrt nach Hamburg**. [Abstiegsvarianten](https://www.schlernhaus.it/wanderung-mit-uebernachtung/zustieg) · [Busfahrplan 2027](https://suedtirolmobil.info/de/meine-fahrt/fahrplaene-2027)"
-        },
-        {
-          "id": "af87752d-10a1-4d17-b0d5-9dd5e00fe3a6",
-          "markdown": "# Hütten und DAV-Preise"
-        },
-        {
-          "id": "d72f8037-f7ad-4cef-82db-04d739d4a133",
-          "markdown": "**6.9. Rotwandhütte:** 2026 waren es **58 € Halbpension für DAV-Mitglieder**; 2027 nicht als bestätigt ansetzen. [Tarif und Hütte](https://www.rodadivael.it/en/price-list/)"
-        },
-        {
-          "id": "426a76f1-f864-4dbb-ab65-b0ee38a06442",
-          "markdown": "**7.9. Santnerpasshütte:** 2027 im Mehrbettzimmer **115 € Halbpension**, Zweier/Dreier **140 € pro Person**, jeweils Hochsaison werktags. Die Hütte nennt **75 € nicht erstattbare Anzahlung pro Person**. Engpass wegen 45 Betten; zuerst die gesamte Kette prüfen. Wenn der Steig oder die Hütte nicht passt, ist das Rifugio Vajolet die alternative Hütte für diese Nacht; siehe Etappe vom 7. September. [Preise, Verfügbarkeit und Bedingungen](https://www.santnerpass.com/de/essen-und-schlafen/)"
-        },
-        {
-          "id": "8c2a7a88-a92b-4691-b8ba-80db84471241",
-          "markdown": "**8.9. Rifugio Antermoia:** 2027 offiziell **11. Juni bis 9. Oktober** offen. Das Buchungsportal nennt **65 € Halbpension für erwachsene Mitglieder**; der Tarif für DAV-Mitglieder ist noch nicht bestätigt. Anzahlung **40 € pro Person**, schriftliche Bestätigung nötig. Bei Absage am Anreisetag oder Nichterscheinen nennt die Hütte **90 € pro Person**. Konkrete Bettenverfügbarkeit noch offen. [Saison](https://www.rifugioantermoia.com/?lang=en) · [Tarife und Bedingungen](https://www.rifugioantermoia.com/Booking/index_en.php)"
-        },
-        {
-          "id": "d69a91cd-48dc-4ec8-8eed-6296d270890e",
-          "markdown": "**9.9. Tierser Alpl:** Laut Hütte 2027 **26. Mai bis 17. Oktober** offen. Halbpension im Lager **ab 99 €**, kein bestätigter DAV-Sonderpreis. Verfügbarkeit am 9. September noch offen. [Saison und Hüttenpreise](https://www.tierseralpl.com/de/)"
-        },
-        {
-          "id": "67e4d1fb-09bd-433b-8b9e-421807e12566",
-          "markdown": "**10.9. Schlernhaus:** 2027 **8. Juni bis 10. Oktober** offen. **58 € mit Frühstück** als Alpenvereinsmitglied mit eigenem Hüttenschlafsack; Abendessen extra. [Öffnung](https://www.schlernhaus.it/) · [Tarif](https://www.schlernhaus.it/schutzhaus-uebernachtung/preise)"
-        },
-        {
-          "id": "4bd899aa-30e9-48b2-b0d5-73fd936a7407",
-          "markdown": "**Budget:** Für fünf Hüttennächte mit Abendessen und Frühstück zunächst **ca. 400–500 € pro Person** als Planungsrahmen, kein Angebot. Fernbahn, zwei Talnächte, Bus/Lift, Mittagessen, Getränke und optionaler Bergführer kommen dazu. DAV-Ausweis mitnehmen und den Tarif je Hütte prüfen; es gibt keinen pauschalen Rabatt für alle. Für September ist noch kein durchgehender freier Bettenbestand bestätigt."
+          "id": "10b67c9c-9e54-4933-95cc-45a28a45d0a9",
+          "markdown": "**An- und Abreise:** Bevorzugt Direktflug Hamburg ↔ Bozen, sofern ein passender Hinflug am 5. und Rückflug am 12. September verfügbar sind. Hin mit Bahn nach Brixen und Bus 321 zur Plose. Zurück vom Passo Pordoi mit dem Saisonbus nach Canazei und von dort weiter Richtung Bozen; möglichst schon Samstag ins Tal. Bahn über München und den Brenner bleibt die Alternative. Flug, Busanschlüsse und passende Hüttenkette sind noch nicht bestätigt. Nichts gebucht. [SkyAlps](https://www.skyalps.com/de/flight-offers/destinations/bolzano-south-tyrol/) · [Plose-Bus](https://www.plose.org/anfahrt.html) · [Fassatal-Busse](https://www.fassa.com/de/anreise/sudtirolmobil-busverkehr)"
         },
         {
           "id": "8ac8c37e-bb87-4cb2-9be4-5b69a6034a41",
-          "markdown": "# September, Bedingungen und nächster Schritt"
-        },
-        {
-          "id": "6dc8ef0b-ba88-4862-a9e7-815d6cd1a35e",
-          "markdown": "**Zeitwahl:** An der amtlichen Station Karerpass (1.616 m) fällt im August im Mittel **124 mm an rund 13 Tagen**, im September **88 mm an rund 9 Tagen** (mind. 1 mm, Reihe 1987–2021). Das spricht für September, ist aber keine Vorhersage und lässt sich nicht auf den 3.000er übertragen. Dort sind Kälte, Wind und erste Schneefälle ernst zu nehmen. [Amtliche Niederschlagsdaten](https://www.provinz.bz.it/wetter/download/78100MS----Karerpass----Passo%20Costalunga-multiannual-N-monthly-precipitation-1987-2021.pdf)"
+          "markdown": "# Bedingungen und nächster Schritt"
         },
         {
           "id": "0cf23ad4-588d-4454-a61c-2e4ee6cb7ac7",
@@ -1027,19 +987,7 @@
         },
         {
           "id": "c8b30093-8cb4-4410-a9ee-4bb8b4a85511",
-          "markdown": "**Vor dem Buchen:** Wunschbereich B bis B/C. B ist die Basis; B/C ist optional und setzt ausreichende Erfahrung bei passenden Verhältnissen voraus. Die Hallen-5 ist keine Einstufung für den Klettersteig. Wenn selbstständige Erfahrung draußen fehlt, vorher einen kurzen geführten A/B- oder B-Steig gehen; bei Bedarf Santner mit Bergführer planen, Kesselkogel bleibt freiwillig. Gruppengröße, freie Hüttenkette und Stornobedingungen klären. Keine Reservierung und kein iCloud-Termin."
-        },
-        {
-          "id": "240a3187-bf2c-4fc0-a2e2-61acef57a09d",
-          "markdown": "# Alternative Alta Via 2 Nord"
-        },
-        {
-          "id": "95fcb3f4-3f19-448d-b544-6ed2f2fa1425",
-          "markdown": "**Dasselbe Septemberfenster: 5.–12. September 2027.** Rund fünf bis sechs Wandertage ab Brixen/Plose über Schlüterhütte, Puez und Pisciadù zum Passo Pordoi. Mehr steile Scharten, Geröll und gesicherte Passagen als auf der Alta Via 1 Nord. Der Tridentina-Klettersteig ist nicht nötig; der Normalweg durchs Val Setus bleibt anspruchsvoll. Die genaue Etappenfolge und Varianten erst nach Prüfung von Wegzustand, Anspruch und Hütten festlegen. [Etappen rund um Puez und Pisciadù](https://www.rifugiopuez.it/alta-via-2/) · [Normalweg durchs Val Setus](https://www.altabadia.org/de/tour/oadetail/oa/groednerjoch-pisciadu-colfosco)"
-        },
-        {
-          "id": "10b67c9c-9e54-4933-95cc-45a28a45d0a9",
-          "markdown": "**An- und Abreise:** Bevorzugt Direktflug Hamburg ↔ Bozen, sofern ein passender Hinflug am 5. und Rückflug am 12. September verfügbar sind. Hin mit Bahn nach Brixen und Bus 321 zur Plose. Zurück vom Passo Pordoi mit dem Saisonbus nach Canazei und von dort weiter Richtung Bozen; möglichst schon Samstag ins Tal. Bahn über München und den Brenner bleibt die Alternative. Flug, Busanschlüsse und passende Hüttenkette sind noch nicht bestätigt. Nichts gebucht. [SkyAlps](https://www.skyalps.com/de/flight-offers/destinations/bolzano-south-tyrol/) · [Plose-Bus](https://www.plose.org/anfahrt.html) · [Fassatal-Busse](https://www.fassa.com/de/anreise/sudtirolmobil-busverkehr)"
+          "markdown": "**Vor dem Buchen:** Anspruch, selbstständige alpine Erfahrung, Gruppengröße, freie Hüttenkette und Stornobedingungen klären. Die Hallen-5 ist keine Einstufung für den Klettersteig. Bei fehlender Erfahrung einen geeigneten Kurs oder Bergführer einplanen. Keine Reservierung."
         }
       ]
     }
@@ -1097,20 +1045,24 @@
     {
       "match": "September:",
       "id": "dolomiten",
-      "title": "Durch die Dolomiten",
-      "place": "Rosengarten · Schlern",
+      "title": "Alta Via 2 Nord",
+      "place": "Brixen/Plose → Schlüterhütte → Puez → Pisciadù → Passo Pordoi",
       "category": "Draußen",
       "month": 9,
       "date": "5.–12. September 2027",
-      "status": "Route noch offen",
+      "status": "Vorgemerkt · nicht gebucht",
       "art": "berge",
       "word": "",
-      "description": "Sechs Bergtage, fünf Hüttennächte. Vajolet-Türme, stille Hochtäler und ein optionaler 3.000er.",
+      "description": "Rund fünf bis sechs Wandertage auf der Alta Via 2 Nord. Genaue Etappenfolge, Hütten und Anschlüsse noch offen.",
       "listCategory": "Reisen",
       "locations": [
         {
-          "label": "Region Rosengarten · Schlern · Einstieg offen",
-          "query": "Rosengarten Schlern Dolomiten"
+          "label": "Region: Plose bei Brixen · genauer Zustieg offen",
+          "query": "Plose Brixen Südtirol"
+        },
+        {
+          "label": "Geplantes Ziel: Passo Pordoi",
+          "query": "Passo Pordoi Dolomiten"
         }
       ]
     },
@@ -2313,6 +2265,34 @@
         "url": "https://www.eventim.de/event/vortrag-turbulentes-klima-aus-dem-computer-planetarium-hamburg-planetarium-hamburg-22485137/"
       },
       "replanEligible": false
+    },
+    {
+      "id": "sonnenfinsternis-2027-08-02",
+      "match": "August: Sonnenfinsternis 2027",
+      "title": "Sonnenfinsternis 2027",
+      "place": "Fuengirola / Hamburg · zwei alternative Varianten",
+      "category": "Wissen",
+      "month": 8,
+      "months": [
+        7,
+        8
+      ],
+      "date": "2. August 2027 · Reiseoption 31. Juli–3. August",
+      "status": "Vorgemerkt · Varianten offen · nicht gebucht",
+      "art": "wissen",
+      "word": "",
+      "description": "Totale Sonnenfinsternis in Fuengirola oder partielle Beobachtung in Hamburg; ein gemeinsames Jahresziel.",
+      "locations": [
+        {
+          "label": "Möglicher Beobachtungspunkt: Playa Castillo · Fuengirola, kein offizieller Treffpunkt",
+          "query": "Playa del Castillo Fuengirola España"
+        },
+        {
+          "label": "Hamburg · Stadt, kein fester Treffpunkt",
+          "query": "Hamburg"
+        }
+      ],
+      "replanEligible": false
     }
   ],
   "calendarEvents": [
@@ -2376,21 +2356,11 @@
     {
       "id": "dolomiten-main",
       "experienceId": "dolomiten",
-      "title": "Dolomiten",
+      "title": "Alta Via 2 Nord",
       "start": "2027-09-05",
       "end": "2027-09-12",
       "kind": "primary",
-      "status": "Planungsfenster",
-      "color": "green"
-    },
-    {
-      "id": "dolomiten-alt",
-      "experienceId": "dolomiten",
-      "title": "Dolomiten",
-      "start": "2027-08-22",
-      "end": "2027-08-29",
-      "kind": "alternative",
-      "status": "Alternative",
+      "status": "Planungsfenster · nicht gebucht",
       "color": "green"
     },
     {
@@ -3071,6 +3041,29 @@
       "timeZone": "Europe/Berlin",
       "kind": "primary",
       "status": "Vorgemerkt · nicht gebucht",
+      "color": "blue"
+    },
+    {
+      "id": "sonnenfinsternis-2027-08-02-fuengirola",
+      "experienceId": "sonnenfinsternis-2027-08-02",
+      "title": "Sonnenfinsternis · Fuengirola",
+      "start": "2027-07-31",
+      "end": "2027-08-03",
+      "kind": "primary",
+      "status": "Reiseoption · vorläufig · nicht gebucht",
+      "timeZone": "Europe/Madrid",
+      "color": "blue"
+    },
+    {
+      "id": "sonnenfinsternis-2027-08-02-hamburg",
+      "experienceId": "sonnenfinsternis-2027-08-02",
+      "title": "Sonnenfinsternis · Hamburg-Alternative",
+      "start": "2027-08-02",
+      "end": "2027-08-02",
+      "time": "10:15–12:07 · Maximum 11:10",
+      "kind": "primary",
+      "status": "Alternative · nur partiell · kein fester Treffpunkt",
+      "timeZone": "Europe/Berlin",
       "color": "blue"
     }
   ],
